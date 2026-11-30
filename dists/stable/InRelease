@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Mon, 30 Nov 2026 02:02:39 +0000
+Date: Mon, 30 Nov 2026 11:53:53 +0000
 MD5Sum:
  d8d6f8b9f3a92482d4765422551a2cdc 181066 main/binary-amd64/Packages
  f506889408a8bffc63471f12ce12d050 43353 main/binary-amd64/Packages.gz
@@ -62,17 +62,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsM2UAACgkQ17Re0nue
-u2ONfhAAyjioGDRjyegKjUgL4Jj0UJ7AOC0nyy0NErA+CK1yBTnWeu6ezwS2kPkG
-5+qhRJID9+a4cAxfIDQIpSYPK6aX8Dxg0+IZzy73e3NZ+G1Wd9XmIb15Id9bGXpA
-MT7GJoa+hAvnSUxJK9+QV+0ilqZVFc7mRIq4kC1/U0cOvpSH8QnJ0FmyLq7de6pi
-9Ul1yVlScu64H9C5mZnQiJqHrIvtO2mhhgJ8rn5lcrF8Mipaz5pmuAoDiI+qgtlu
-hgf/Jl+LPWvfbqLDxYpY8w/nx6TyHwkVf1iIh9UHURkgsNrxzaYdMcv2AFlCwOI5
-2UjamHo4lUATSOy7/uTjxVpGtUG+3s0s2b+Flni/vYMz3WJa0zGauV1rwh8R/NTf
-1zE6FI3fpCzL4bov8PACE53XRh4sYDTJQwi8kN0uvzXy6cDlEWPe5BvMpNNyfDNl
-GuI5T/vKrCaGDOD7+kWuMrk3CfH0Nt9tXVTd2fTOFrNTBkLtuGf6ajPtn88wEvLR
-Dcxd8OV1h3gfbNxCjrtwHBQoPwaRLo8Dt2c4fNtBWQF+Ciz4q2PBhstH8+tRdNZ1
-OoXnb+RUnedePBDeFRVm4xLs7bV4KoTA4yvLO9bJxKPmrdbQ9Pn3ztgyG5PTBvWb
-/yFH/Isz7FGdipZXzkzxZqqrUFkcGW1Z78L938/BDjsd0pSyyDc=
-=Lvgk
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsNY9IACgkQ17Re0nue
+u2Oi4RAAj++1Wp/WSTRpl8Begc432ogTHfpmPagZmCvsjo1UpxjTQv6NYLPdoAtl
+4/udjenYcWH38mAg2d4mCilki0g/Td/AaJodllp1b6XSfLBO2Wlv2/+i4eDav+Cq
+nJQ0y0OSR4t6NU/wzpTkKYSeoLjhVwO9x9ixfL4cyzALJikjnwpc/tgNYU7SpFDq
+uvhTTDypj+cCvTQkC3h8woJICgau42oEuuEHOO4QFGsU5DXOFeCqlmsm7VBhdLmB
+zDvNGvf4fr80mXZqlgBS+kXeFEFG3G/pu6vu1f7sL00Fp731dNOOBn/4irbYQOk0
+osU9F9uxpWNKmYbRihsaquip4Posp9pTYveFB+zLNlODp1A/pGoPrFQpOqv1poYt
+X39kojPMqAEe0CaEPNT8YixNAr4Wttx732iDHgqXE74BrVluC9V7I+HDSJTBwEKF
+YoWhp7VxOlF3ecyM3PLu90V3knwufqgP0i7NExRH4Tj7Fz3t3F6uYLU+jvG+KIY3
+fPeid/cGGrtzuozg8oO6nYzf1DgrNG7NMeOvzYl+f32HBvyZ57PVhKRYbKQTRr+v
+WzBjnQpYcEQC7n20fpnHbg6tkTMuJvpNdaPvH+Hgyb/c4yezrMpZrMQSuNp8HzO8
+QBqyElHQyyKvabcWbywa8/LonwxrfT5vu5u8+ADIccaIqT9VsX4=
+=h5LH
 -----END PGP SIGNATURE-----
