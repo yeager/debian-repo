@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Mon, 30 Nov 2026 11:53:53 +0000
+Date: Tue, 01 Dec 2026 02:38:34 +0000
 MD5Sum:
  d8d6f8b9f3a92482d4765422551a2cdc 181066 main/binary-amd64/Packages
  f506889408a8bffc63471f12ce12d050 43353 main/binary-amd64/Packages.gz
@@ -62,17 +62,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsNY9IACgkQ17Re0nue
-u2Oi4RAAj++1Wp/WSTRpl8Begc432ogTHfpmPagZmCvsjo1UpxjTQv6NYLPdoAtl
-4/udjenYcWH38mAg2d4mCilki0g/Td/AaJodllp1b6XSfLBO2Wlv2/+i4eDav+Cq
-nJQ0y0OSR4t6NU/wzpTkKYSeoLjhVwO9x9ixfL4cyzALJikjnwpc/tgNYU7SpFDq
-uvhTTDypj+cCvTQkC3h8woJICgau42oEuuEHOO4QFGsU5DXOFeCqlmsm7VBhdLmB
-zDvNGvf4fr80mXZqlgBS+kXeFEFG3G/pu6vu1f7sL00Fp731dNOOBn/4irbYQOk0
-osU9F9uxpWNKmYbRihsaquip4Posp9pTYveFB+zLNlODp1A/pGoPrFQpOqv1poYt
-X39kojPMqAEe0CaEPNT8YixNAr4Wttx732iDHgqXE74BrVluC9V7I+HDSJTBwEKF
-YoWhp7VxOlF3ecyM3PLu90V3knwufqgP0i7NExRH4Tj7Fz3t3F6uYLU+jvG+KIY3
-fPeid/cGGrtzuozg8oO6nYzf1DgrNG7NMeOvzYl+f32HBvyZ57PVhKRYbKQTRr+v
-WzBjnQpYcEQC7n20fpnHbg6tkTMuJvpNdaPvH+Hgyb/c4yezrMpZrMQSuNp8HzO8
-QBqyElHQyyKvabcWbywa8/LonwxrfT5vu5u8+ADIccaIqT9VsX4=
-=h5LH
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsOMyoACgkQ17Re0nue
+u2PD8hAAwchh8r+OL9TK4GoEYlrOKZgm7TFC6XGICc5gH30yhNAx/wOXVaMlbVT7
+vV8KyIq3F0SJ8gLQEYmIc52yVECwKvpCRghzdHpTY8tVrIqgu3skRAtVK5CdRhQ6
+5mLfZnH8IB18WOYY9DS/kDHErTO6cbFkc8MYSREd5vtjMmAyd2cWUZbj/w8xNiKS
+8L7bM8h+SCzIir/eVz4ZglQCJROWDz7cnYf4stb6vgHyz8TxjnLwYBNCokhziAyT
+7UN+VfqvZ9tB6b3Mo8pycOqikJzh7G25WLBEWZqV1tuubV8ctnBgFMskFNeeRBcQ
+Kv2HYADfPBpA6j/G2GfIxS4HbuF0aQ87Fc2B4FmEdwEXOh/46qWcfGN1XtioM4OQ
+15NLF4pl7/67S4iV6eGv1Qzx5BataFTGBZ8w7J1KU/5HB9Yo5OVcpxWG7XTq6wy+
+BUcvdUWvb/xUnWiZOHyFU36bM+DRicJkOjnv0tMabYOmTsYikkuIMEClr5eGxZGg
+BcFJJqCi4uSH2/jOrho2hnRwaPGuuODe+EjsSUCCKMx1Cjk/y5BT1KSrJ6VQ//Y0
+naZJLRYSyyGIm7LihCWNrSe9EcZooxgyjYCWYecpkmt4VCo5P/9YLPcbZ4msaZAa
+IeFTWgpNCLafPmpCeTcsvvaTAF/1hri0tkk+hsrRaQ6SAMa6KMo=
+=viu6
 -----END PGP SIGNATURE-----
