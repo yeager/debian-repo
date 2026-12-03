@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Wed, 02 Dec 2026 17:37:37 +0000
+Date: Thu, 03 Dec 2026 19:42:35 +0000
 MD5Sum:
  d8d6f8b9f3a92482d4765422551a2cdc 181066 main/binary-amd64/Packages
  f506889408a8bffc63471f12ce12d050 43353 main/binary-amd64/Packages.gz
@@ -62,17 +62,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsQV2EACgkQ17Re0nue
-u2MxoRAA0bg+4ITa9R7iqi46HHy65tRpDU99ZIZgk04yUMt3n/EfV7ACBcMXI5V1
-9ETLqa/FE9cyf/PW0ZxllOfmpfM+7dm0UNQNdBkgLfqw0vWrT4x7jfuuu05ZfNlu
-2MrxkNalI/WAoE5jeddnB7974xRl2QTwKGX6jIbuwbmiVd2DQLpzDrKMxAGFmKWi
-5ZnNZMha6Ir+WLS+vElk/vEkVAK+kSWq80qr/zM99RrIPy3onvlb50s8St4Vbhh+
-BJ3TkoPvtmLuO8Hjk0gNpbxN0WJWw6+4JLzUWjcPh7QPT1u1J+H3BWkgqQ8JMbqq
-ReiUyM4Z0s9YCbKdxQvmY2vmydjV7Usp2pI8Tk+TdjvSpk39bzhjtgujUgM+B5dC
-qJ0qFWmFZJX1is4QvYs1lIBidlWLUUtTabwc/4wR88Lg0ZcPDtrfaHkoc/C49Qqq
-F+fLD/Et4dFZy+FRm0PhWNjuRJDkCPApTTQ3KPXs8xaeSYevyRBBmz+oGcTJ81Ie
-b3wDij7itjNhZZadhwXTIsbkGXXiypWuC7t5QGIzVxTUKeoSSM2gMGLZiIqasAiA
-U4JEmZhfr0A3miSr72AWX/nuO7hN2RyVJ72CMZSod/cxG7A12WQefeDtdS3f4McZ
-C5t/PJlCs4OGmofDpkJ2jmeMspUnLWPfh0hJNbg2sPPaH75QfqE=
-=lS16
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsRxisACgkQ17Re0nue
+u2OMCA//S6H2FlcPExXIqPZws17OlFjWpYsneRkmIehbrlhwMTW100Krcx6xGKO1
+WEi8Uy56Z7/O+0/s8DJUs7VVSBF8f/fOquMKA2Za5u8UM5eYZed9wZnZAtd4Ew5I
+oCTApaMkncRpfUBVf99F634XKKkf4vlLAVEfaTHLXif43w/7vnzHJlIDAZXt182s
+MjgyhPHAX/YgKp8UEdSn2HZhEdri7vSyjk5SJ8FbesgQ5xgKh1sx+N5kBsviDOKY
+h8W2Xz+rpTjJHEeXh8bZY8D6H3UD5UrTBQlq/wTdMjiUwhlwyfmAEb/hTLbX/9Ti
+p30o8wLmoVEflni1qbZbdoPP7YAKB/Zr9p52r0TUs1REUpxeTb8+BQN0Ady0rVKC
+6/R7iBKvMu4cU2+ohJVPZclTmHbdj3+DoS+GnIIg/9ZjmLdeVPKvmc1WYjIuK3b0
+Pw3en9Y78oo6XercLxwcBTBns1UInrJ8DaKMG7seKprvdn9D71MZIWB7wh8ewRf7
+8LJGRVV5f9aELHNga1/MCf1ljkj0R59tgl9S5YvZMx/naG7YDfXuW0dWpwQ5GF36
+pNoZ6KyVfLNRKWP9tsdkYWsLe+rkpsC7HwWuYLSfw9akbrdyVWF4ljG2RZLdPI38
+bv3S2mRTr+eKfvMDn2/R9asqnOC5ARidJQMflV5eeWc1v+SThEM=
+=G4xa
 -----END PGP SIGNATURE-----
