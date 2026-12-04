@@ -2589,6 +2589,21 @@ Priority: optional
 Homepage: https://github.com/yeager/obd2-viewer
 Description: OBD2 diagnostic data viewer and logger
 
+Package: obd2-viewer
+Version: 0.3.0
+Architecture: all
+Maintainer: Daniel Nylander <daniel@danielnylander.se>
+Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
+Filename: pool/main/o/obd2-viewer/obd2-viewer_0.3.0_all.deb
+Size: 482500
+MD5sum: 6fe8c2e172a99b69681aacc2f9fef51e
+SHA1: c02c6a408baa88bd67dc6fba36ddcd1816eb0396
+SHA256: 21c4fefa9ff8f6c6321c65b5bbc7dd3cce53aa50f4ef978d319593842d2cd997
+Section: utils
+Priority: optional
+Homepage: https://github.com/yeager/obd2-viewer
+Description: OBD2 diagnostic data viewer and logger
+
 Package: ordbyggaren
 Version: 0.2.5
 Architecture: all
