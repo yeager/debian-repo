@@ -91,3 +91,12 @@ pins and verifies the source files before building both package formats.
 
 `po-translate` 1.6.1 bevarar pluralformer och lämnar katalogen oförändrad när
 en översättningstjänst misslyckas eller ändrar platshållare.
+## Install OBD2 Viewer
+
+OBD2 Viewer 0.3.0 is a GTK 4 OBD-II diagnostic viewer with a local demo mode, Swedish translations, vehicle records, and scan history. Install it after setting up the repository:
+
+```bash
+sudo apt install obd2-viewer
+```
+
+The DEB installs the GTK application. Demo Mode works without an adapter; physical adapter support requires python-OBD to be installed for the system Python.
