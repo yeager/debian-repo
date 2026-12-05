@@ -216,14 +216,6 @@
     "sha256": "54183d92cb50de9a850720dfb56bfa6e8ac3dff4c7a684d9d41b735bfdf3852c"
   },
   {
-    "repo": "yeager/hunspell-sv",
-    "tag": "v2026.11.16",
-    "name": "hunspell-sv_2026.11.16-1_all.deb",
-    "size": 1306654,
-    "url": "https://github.com/yeager/hunspell-sv/releases/download/v2026.11.16/hunspell-sv_2026.11.16-1_all.deb",
-    "sha256": "980e09b08760d25605dccee199b1c87ed350bb4fee37b78fd9a96f7f7850af5e"
-  },
-  {
     "repo": "yeager/iphone-import",
     "tag": "v0.1.0",
     "name": "iphone-import_0.1.0_all.deb",
@@ -806,5 +798,13 @@
     "size": 482500,
     "url": "https://github.com/yeager/obd2-viewer/releases/download/v0.3.0/obd2-viewer_0.3.0_all.deb",
     "sha256": "21c4fefa9ff8f6c6321c65b5bbc7dd3cce53aa50f4ef978d319593842d2cd997"
+  },
+  {
+    "repo": "yeager/hunspell-sv",
+    "tag": "v2026.12.05",
+    "name": "hunspell-sv_2026.12.05-1_all.deb",
+    "size": 1320474,
+    "url": "https://github.com/yeager/hunspell-sv/releases/download/v2026.12.05/hunspell-sv_2026.12.05-1_all.deb",
+    "sha256": "2bd2d782646a6ae55c724a18327d7d06b40039ddef1d2a226e0271494537b447"
   }
 ]
