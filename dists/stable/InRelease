@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Fri, 04 Dec 2026 19:17:32 +0000
+Date: Sat, 05 Dec 2026 01:56:28 +0000
 MD5Sum:
  14bdffadfbf96a0d588f8431502c8456 181613 main/binary-amd64/Packages
  9a2f9df081138ba0062698e637e95f73 43467 main/binary-amd64/Packages.gz
@@ -62,17 +62,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsTEcwACgkQ17Re0nue
-u2NHbw//TvRMzROzEBT+WgqN5YHKvta93puS6r8g1qC6b+UVHW7/H3JoAHPmuHDM
-1iBrNH5/fWZUfeo5udLosAyajgmNabv6reumFAMbUn4ntdrj+DVU8DxOIUJcj8Gg
-w9s84E0krffFdo6M3kh4xorkXaMd10BsRjTXZE+97ScdkIv6atSKd1W05jUWocI3
-kcyFdLWghqXoin/K7RjgF6Y/Q+heAZZA1tooF+7UupHfpgNZnVh5J/8FbOI7go3c
-BlT3qKFrYc4tlQCgQ+fUy9CUdyfuEYtbg2isz0rMdOgD2ASeG3SEUhs/jcoAp9Jy
-JYCajK2YM2KZHndinqRmt21xTtvL4itcYRmBVf/eL2gdKFQY0cTFX/ifKnx557ns
-UUB2SVBKnbRi3mD0mIsIpOGwpOTgxa84DEtWjOag4JQtGG4/juthpL/r+QqihKmu
-U6aMbKAbMmpmUz0qq5DplEVxLT2c53ne/VTBtAJ9TQ2DIG4SQ20I6ElQcP8FYpEN
-+UNMrgnt1xnK2w1QNNwgTnXuKapDpnisVYuFHkY4bT8n8RA7AlVjpAFezz9x3yBj
-cktP+EKUtk6Ix5bVmHH0xptn5Nr7rf0fMc/gpMyW4VNLvh/hdloSaparveL8gMoe
-JPYabvdl8VT72854QW8WbZPq45pd6JGaNaomV4jtSJvZkp25V/8=
-=iS8G
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsTb00ACgkQ17Re0nue
+u2M7ow/7Be6TxuZJHKobNTYWL0GncdQu33U34MrZOd+oFRRmrIqJndqAWXTJD5IW
+kq+wPwyINPEeERfZj7fQuvYgVhKiXfxrLob2Yl+3eVR1KL7XXhYENh3dkEUJS02a
+6sHOEdV7Rq35a4IT6XaJm9nC6SWUyMMODeqhKzDrs/krep3ExWDdqcjVh8jHir0A
+r+SvG94ttLFL0WEgnGoCsrTK1mBNtEY/L/HVzjsLdrX8eAbzWDIcUHrEzVD46QmT
+wjvNkFxjkhI6kNy6oTa7eypo09tE9u5aLL75N+W+sbFhCyy/jNQH+nLK28/i4khO
+5LELTOC0wRs2gEDJWdWRiuSfa6WSlGEmOcwcIkEjALZ0CJXpmTbo7hYuW+nJJp0b
+069VwJpX548SfYmfa7pTb9RYYLIFQfjRsK5n3K4ev2TtSNda07y/bn1WHkcdXaLZ
+iR4bSom3PHtvGjB+NSgInfgE7Mahhn6Ct7DEXvmwu7BbnbpY2lxosJPvySgQXTIa
+uIfJN7oagHeZkVEh0xJRBiW5cq7pnC//ca55fSyfTb+Rb8FPfM6NqcihaiudIRPJ
+8zrzUuhBoxNPrR6xXyxHw4mhCTt1oEsP1P49Fjic7T6szGjIH0t0hFwlbWRRGOTa
+UanmL0jV4nlT0JOLFx+kK+3eOSDIxWCBwO3tkn+i8s101Q5Tjms=
+=zCDv
 -----END PGP SIGNATURE-----
