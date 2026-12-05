@@ -1494,6 +1494,33 @@ Description: Swedish dictionary for Hunspell
  The historical supplementary dictionary is included as an example and
  still requires its corresponding affix file.
 
+Package: hunspell-sv
+Version: 3:2026.12.05-1
+Architecture: all
+Maintainer: Daniel Nylander <github@danielnylander.se>
+Installed-Size: 6496
+Depends: dictionaries-common (>= 1.0)
+Suggests: hunspell
+Breaks: hunspell-sv-se (<< 1:6.1.0~rc2-3)
+Replaces: hunspell-sv-se (<< 1:6.1.0~rc2-3)
+Provides: hunspell-dictionary, hunspell-dictionary-sv
+Filename: pool/main/h/hunspell-sv/hunspell-sv_2026.12.05-1_all.deb
+Size: 1320474
+MD5sum: fb0e24574823e6ccc97663ee35ff87fe
+SHA1: 1d9ef74b6528b510c163d2e64f11e757c95d01ab
+SHA256: 2bd2d782646a6ae55c724a18327d7d06b40039ddef1d2a226e0271494537b447
+Section: text
+Priority: optional
+Multi-Arch: foreign
+Homepage: https://github.com/yeager/hunspell-sv
+Description: Swedish dictionary for Hunspell
+ Swedish spelling dictionary with affix and compound rules, including
+ vocabulary for software, information technology and modern Swedish.
+ .
+ The main sv_SE dictionary is installed for Hunspell-compatible applications.
+ The historical supplementary dictionary is included as an example and
+ still requires its corresponding affix file.
+
 Package: ilskehanteraren
 Version: 0.1.0-1
 Architecture: all
