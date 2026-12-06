@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Sat, 05 Dec 2026 19:25:25 +0000
+Date: Sun, 06 Dec 2026 01:47:29 +0000
 MD5Sum:
  f65fdaaa09ef36ce30115b1c2114e9e5 182675 main/binary-amd64/Packages
  e90f5f99fac6bc21a1d086652e40a7f5 43618 main/binary-amd64/Packages.gz
@@ -62,17 +62,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsUZSUACgkQ17Re0nue
-u2N4ahAAkYr6Q/L9dPzEbOQacSWKYwcu3ToMZ3Tlqwm5y6PhESuIm0jJXEGTh9Mc
-jRVIiLSlQARipPyouBPHIlq/JRSZS9LrGwORDr2ySqiBqdTHPR8VOKuI8XhZhJlg
-OQ7qsQcg4Ht4/jN4cvXfP7Uu8R0wZldo4rR2mi8dKj2vrp0KtrNLG0Kg28Zfth8Y
-/SxaXNK/Zl00lJ8JANq7rw8VGalySlJIwFDKuW2YcJNCOJeShI7/ttWF+pqptG5e
-RmK9awQ2bfCZKg84NVQ9lYNP12OEaVWFWTbmU/AKXtOETtVSgxH6VrhBSWl9QD5S
-xYbh3jL2PnpNcTfu3wDj4z2FxoYGMUn3dOX/cTD/XoV1FEn6KP0vrHMwjBVZvCr3
-C5RT7e7OAHTA+lGsHGp9mxN56tK1nOAZr17Ge+18OafG+CwMauVo2ndwqC8A6UOa
-3ULnVMgcH9UGMSQ1C1cBh0GsjfkqvR/QNG0r1lzLNgJCtRekKBUxEegSOqGkyeJ5
-B7HTJxRTLKD+/FT4708dBa0SyziKCfAykfrbLkjng+/8xjU8lCYM8ErKDEqxAGBL
-XOEPFsu/U3nDvk2/9bKQTMX5BcXD9m3ast4NeuLnl4fi7ek7P3On/PSxmZ8paS71
-eony0gKihqFAT6C3o/6SrbhzKsnZVFEbgXVxNDaq+ttYlTFlhOU=
-=c/u3
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsUvrIACgkQ17Re0nue
+u2NrihAAjDxF/sxFJMWAcp+qanmgwVyPVFAXEsJqvZRGJ55CLdYqBj6OEQiHM4cR
+rw6WxopnrPLOg3Z4yN53/c0rp1QqZJvzv4CENgpX1BohpiHrsn+TQPpnUjOy5jAG
+dQjVBB95NCe4dpEk+3ak0gS+lR1twwrwpMXnOM+HNG1d0JmGo3RksPFe7Z+UxPDe
+pAaThFiKKPrDN/H1Hww0+wFoYknVpyZOpaoLg2a7obwFmBa7SDeayRlGDtJncTEw
+EG9CS4JAP8xLkZu/jGpGlnNPSNHAx0pONIo0YWiJnx+60yLQKaTIJHD5mhe+VUXr
+OADWhF4ccmfeWwooXlV4vk24HsLBfh/uyJsyoM8Uo+q6pat/hM8AhsWjZZgQhFc4
+v1WreojTuTa+zIlWgW+G2R3QOFix3UBsC6LYK5hAJfZvWqG6KjA6pZz/IOOoYzuH
+GCRB7YoNHCmQN1LhnlbmWNBQ/Pcfj9AtP5nld9Yu7Ip4FPZdQop7YbqwegWtNayn
+r3FZDpu5OHarPRcYWCn4COaAr7rt5BAYVYYAopMyye/AEHno7dFajm3JJzBz2j8p
+il1luwhSVv8xXmorHpJa9bKXsNv24NiLbPGuhAzA6+3tTr3VbtnxmaTsd6qhRlVz
+E3rDBW1k1+BvkytuUvGnlUn3Z60miqiEUaIeWSF3SN0df28trEI=
+=Vzw1
 -----END PGP SIGNATURE-----
