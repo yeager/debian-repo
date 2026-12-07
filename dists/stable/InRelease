@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Mon, 07 Dec 2026 01:57:04 +0000
+Date: Mon, 07 Dec 2026 11:47:00 +0000
 MD5Sum:
  f65fdaaa09ef36ce30115b1c2114e9e5 182675 main/binary-amd64/Packages
  e90f5f99fac6bc21a1d086652e40a7f5 43618 main/binary-amd64/Packages.gz
@@ -62,17 +62,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsWEnAACgkQ17Re0nue
-u2NEQhAAxRjBnsFGeJcSXXQm2G3ABiRNzm1iyb1QqCWsDZ+VHWEIP0QoYjvxrPqV
-mGkHumOD5Woprrfubc8X8MYlpu/6lcpUVJMMqoTnbRbsph5kj8K1jrw+f8sYBYka
-QDw+sOQvH+CZMakALnCqP4VQmI/TbigrbZF0vjEkLwyshO5UZKRnxg13OCfzhEoi
-lxIbB85Wo1nKL8WMl7hn4xuNJNeiM6Hwdk53tQeJlVs1vil1XhTinsB7ibnyal7n
-rIJw4ZGMjCHLDlkDA1+MKTp8v9M/KesT6uN+4VREu6mlTsPZOWdjQf5UpJaOpdXU
-gfbdLL+s9xBVgbWOnAg5xaC038ipPI55LK6DUf5Id1PS9AvvEPPcxeESp3N1y4DL
-485W9fDeUBQG1NWDMHgytZsbdgfmvSR14Gx2Xwxn3OPIbL6lC/DS53P5N3G6ZPvW
-jQzkBV1Z+LlYxkdv4SklD424Kja0yiXs7PK2PToRCla5aP2W2cQeqP6KeDb4KZyB
-uch2GklfOv8Ro6NNBHs3fOCVa3LEviwpQi+unyPzcpfNsNmWvFZeeabBvpChtetM
-vPMDWaFNSh+4TPFDNP4V+X6DmA7MZbqnbLuPSqe0DctbEoZ6rDBvAEaEtL+ncOah
-XUmiPyFHuUyH8El09yKLNVwe9/oHPFyJR2oyW7MtAo794pnQFG4=
-=yqfD
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsWnLQACgkQ17Re0nue
+u2OPlxAAzIlZ9AxTLMN/Xkh/ibVDwAIwAn7hcGRHxHIk+opyRVnsBEYxvtkPyBEP
+UflcC6+AuljMe6Miy52TJjVMXX0Cf0aYXagJdK0Wr5v3ZjzwHS9f1eAram0Ly+i3
+3xSaGBx1UmuxBsdL2sBTMPgdaghfV5+/Qz0qU1AG+xcna9iSZxM/jjMh+jLKJ3WQ
+r1QsfvnQMTGBbKJZoEJYZT0vRrbrbM1R6lGJYKOlUKw0QBemJ6sXHnHnbAEdsoBT
+jH4eI7/hzh2azqPm8P67SXiZPI0YiETWIDiW/vlgoQ7NQCroG9MBHkWbtEEfWYEm
+rtU+ET8H1B3UsbA+I8tsP+XJyaKv0v+b1DFA0suAPNFG3eOrDpU8eDuPdquutLc1
+tA24Nx0GqJB5tEp3Kt+p8wF1hyOVpI8r+ZM1SGZybjEWZBSzWtZSL/peHfMqRvyR
+HQjuk60eSsWFoCoET3Wtdm/Xt903VNo3LMN6CoOd9Xutc3+HzY0Rg/QA4ZL+miNW
+GNQRA4sqt4eHNo1z2pgdhjY+aP8XmgVDh4ngbLoYxNLJtfel7QkN5gnoH/FvKcMQ
+7JkCTjifAXCtjH3swcntPPp/ll1eqq2IcYCNNHoszkxD0KtpfEp0WLnrJEwMNXom
+1aKoBjkLdR5g8UdPqMJKG2rBIpWo/xGdZ0fZCT/opLFKDWvriDs=
+=gpN6
 -----END PGP SIGNATURE-----
