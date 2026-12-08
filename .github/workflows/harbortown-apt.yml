@@ -1,0 +1,68 @@
+name: Publish Harbor Town Rollabout APT index
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Published Harbor Town Rollabout version
+        required: true
+        default: "0.1.10"
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      VERSION: ${{ inputs.version }}
+    steps:
+      - name: Verify the mirrored package and generate the APT index
+        run: |
+          set -euo pipefail
+          [[ "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          tag="harbortownrollabout-v$VERSION"
+          file="harbortown-$VERSION-x86_64.deb"
+          source_digest=$(gh api "repos/yeager/harbortownrollabout/releases/tags/v$VERSION" |
+            jq -er --arg file "$file" '.assets[] | select(.name == $file) | .digest')
+          mkdir -p "$RUNNER_TEMP/harbortown-apt"
+          cd "$RUNNER_TEMP/harbortown-apt"
+          gh release download "$tag" -R "$GITHUB_REPOSITORY" -p "$file"
+          printf '%s  %s\n' "${source_digest#sha256:}" "$file" | sha256sum -c
+          test "$(dpkg-deb -f "$file" Package)" = harbortown
+          test "$(dpkg-deb -f "$file" Version)" = "$VERSION"
+          test "$(dpkg-deb -f "$file" Architecture)" = amd64
+          dpkg-scanpackages . /dev/null > Packages
+          gzip -n -k Packages
+          {
+            echo 'Origin: Yeager'
+            echo 'Label: Harbor Town Rollabout'
+            echo 'Architectures: amd64'
+            echo 'Acquire-By-Hash: no'
+            date -u '+Date: %a, %d %b %Y %H:%M:%S UTC'
+            echo 'SHA256:'
+            for index in Packages Packages.gz; do
+              read -r digest _ < <(sha256sum "$index")
+              printf ' %s %16d %s\n' "$digest" "$(stat -c %s "$index")" "$index"
+            done
+          } > Release
+      - name: Sign and publish the APT index
+        env:
+          APT_SIGNING_KEY: ${{ secrets.APT_SIGNING_KEY }}
+          EXPECTED_FINGERPRINT: C7982569D1DCC5468A072D94D7B45ED27B9EBB63 # gitleaks:allow
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/harbortown-apt"
+          export GNUPGHOME
+          GNUPGHOME=$(mktemp -d "$RUNNER_TEMP/harbortown-signing.XXXXXX")
+          trap 'rm -rf "$GNUPGHOME"' EXIT
+          test -n "$APT_SIGNING_KEY"
+          printf '%s\n' "$APT_SIGNING_KEY" | gpg --batch --import
+          gpg --batch --yes --local-user "$EXPECTED_FINGERPRINT" --clearsign --output InRelease Release
+          gpg --batch --yes --local-user "$EXPECTED_FINGERPRINT" --armor --detach-sign --output Release.gpg Release
+          gpg --batch --verify InRelease
+          gpg --batch --verify Release.gpg Release
+          tag="harbortownrollabout-v$VERSION"
+          gh release upload "$tag" -R "$GITHUB_REPOSITORY" --clobber Packages Packages.gz Release Release.gpg
+          gh release upload "$tag" -R "$GITHUB_REPOSITORY" --clobber InRelease
