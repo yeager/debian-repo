@@ -1419,6 +1419,24 @@ Priority: optional
 Homepage: https://github.com/yeager/ha-l10n
 Description: Home Assistant translation status dashboard
 
+Package: harbortown
+Version: 0.1.10+apt1
+Architecture: amd64
+Maintainer: Daniel Nylander <yeager@users.noreply.github.com>
+Installed-Size: 484000
+Depends: ca-certificates, curl, fontconfig
+Filename: pool/main/h/harbortown/harbortown_0.1.10+apt1_amd64.deb
+Size: 515778
+MD5sum: 4cb2b665512e88a4b97122f3cdff698c
+SHA1: 44162596479cc43dc39fe3aeb49d501d377096de
+SHA256: 7739e54349e0516211666a46d04e83dc89405a533f92337a88519c96781fd744
+Section: games
+Priority: optional
+Homepage: https://github.com/yeager/harbortownrollabout
+Description: Harbor Town Rollabout driving game
+ This package installs the verified game from the Debian repository's
+ release assets. Initial setup downloads approximately 434 MB over HTTPS.
+
 Package: hardware
 Version: 0.2.1-1
 Architecture: all

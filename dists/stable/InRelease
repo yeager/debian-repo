@@ -8,11 +8,11 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Tue, 08 Dec 2026 13:27:51 +0000
+Date: Tue, 08 Dec 2026 19:51:27 +0000
 MD5Sum:
- f65fdaaa09ef36ce30115b1c2114e9e5 182675 main/binary-amd64/Packages
- e90f5f99fac6bc21a1d086652e40a7f5 43618 main/binary-amd64/Packages.gz
- d08d1631bfd967f6baf396131980c734 36932 main/binary-amd64/Packages.xz
+ a996adf5357791cfa3bd6d1084811560 183387 main/binary-amd64/Packages
+ 5cc298d4a3d024d3b2f9a4bcefbd7ae4 43916 main/binary-amd64/Packages.gz
+ 7da5c03e1aab99bf49fc985ffcfd7092 37156 main/binary-amd64/Packages.xz
  b6856a6bb361d9b5e369530ec5af8502 43434 main/binary-amd64/l10n-lint_1.19.0-1_all.deb
  12f9e70f2d6dfd72623ece08babde330 51848 main/binary-amd64/libvisio-ng_0.6.0-1_all.deb
  8615e071e357a25e72360e2128b47be0 177246 main/binary-arm64/Packages
@@ -27,9 +27,9 @@ MD5Sum:
  5edb2922bf2043b6de40ab17ecad81b0 19188 main/binary-i386/Packages.gz
  81534340f14f729bf083b470f758954e 17092 main/binary-i386/Packages.xz
 SHA1:
- 3fc05a95b2ba6100c2e291f66745f57382a094b6 182675 main/binary-amd64/Packages
- 1f705c6a862d36b6dbe06557af198429340d827c 43618 main/binary-amd64/Packages.gz
- 09ffffa6da6b044da3269f32060ab484d96e84af 36932 main/binary-amd64/Packages.xz
+ 98dfaf9c9835d4acc328e4e6b8fd0902c93995dd 183387 main/binary-amd64/Packages
+ bb09a733c26471df647d201cc93a0463e3fcce78 43916 main/binary-amd64/Packages.gz
+ 8ae18082cf4fc43b04ac2af83efd91b62e7eebf4 37156 main/binary-amd64/Packages.xz
  398cf2ab95d0d663e28fa4387a0e90d67fa09c9d 43434 main/binary-amd64/l10n-lint_1.19.0-1_all.deb
  3fd61803430d7b45c75490585917102d36a6aff5 51848 main/binary-amd64/libvisio-ng_0.6.0-1_all.deb
  0cc6ff1a754cbb81a02d9ed0eb0df1f9d7289c47 177246 main/binary-arm64/Packages
@@ -44,9 +44,9 @@ SHA1:
  410b97217f96f64386eec832106339ec654ac2e0 19188 main/binary-i386/Packages.gz
  ee9bec651be6a7b297070d77d78555fb8de6a573 17092 main/binary-i386/Packages.xz
 SHA256:
- 79286fb6fe8fd1c9400fa1cddbf0a4871e3b0085dbd6611e51f73d1839dcb407 182675 main/binary-amd64/Packages
- ccda8f23ee8d9599ae88e8dcfedb0d76511b079300c96a231a7b522036fae44d 43618 main/binary-amd64/Packages.gz
- d76e413eed15fe68dcf561ceb9339807c6e10aa3a516f6e8b99ccddd65946efb 36932 main/binary-amd64/Packages.xz
+ 64849e8083b24bb83375d217f5dca444c452b172ffd07b292bf5317f1332003d 183387 main/binary-amd64/Packages
+ 269c384683c1eab53a1a41c82a03bd4323970690549aa17e892a08022fa5ce3c 43916 main/binary-amd64/Packages.gz
+ e52dc3f7037e867e365e10ecc1ab7f7cb7d3c5ef19555ccfd57c5163650a39c0 37156 main/binary-amd64/Packages.xz
  f1cdee32ac14a6051278408bf980122c686a750f5734c04c5f64c1cc080b2d2f 43434 main/binary-amd64/l10n-lint_1.19.0-1_all.deb
  85e5e470c6bb960e4cb2b2097fde5952f1c8834f82a97e568919ee990570ef75 51848 main/binary-amd64/libvisio-ng_0.6.0-1_all.deb
  f28034a589fd84a46b19a9250765a27baea723930fe87f6a29dece6795839c7f 177246 main/binary-arm64/Packages
@@ -62,17 +62,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsYBdgACgkQ17Re0nue
-u2MzMA/+O3n0P4Aa/H14eCoHfAXipSTyAhHD7q8+Prpbh4psnCK23uktoPyQMzNt
-Khc0bwrLxg32IeIJURXJYbE6eyeV3ttwOhXzPqOh6jKGIvj2CJzARRTXTbkB0rxP
-J+M5JlrHjTy9k0qXWhwGdW8vI4xzczb88QJwA4RMi/KppqIMMo/Isi4LQAKYk3ZB
-1N/e9yobkT0lb9m+9En75Ph+m71wiws40VQom1D+lgwmYBniSWCBKZ8gVJLp26Tg
-X4peCZptk9dX6cz9xOTS06YWw4LDfx/xV2wjYrgqamU5THDf6+5Vdu17x9KLf3mG
-PvvvV/9dSr5PQve6lYXgQr4Tg/F/xbbcodl1Qy7lXzCe+XvY0cxI6uRfhQxien8v
-YEKTjo0DBQygQurso+8VBopc0Z5yRaQtBIpG3FhOe4EYvEnWOKRrPQwDpPGpTp21
-bSCplb6W3a5yK3wjphRGwJqCUdxlrWQXitwQTGA2Rgdj82GmxIyZbHTi+vbs0yS0
-6bWPtFe25XP6WlfYWZbU1bjmJGiKghQSxOozf+C0z/Wi3QrA1ulPe1obRpaMiAXD
-FPrPUkHTdrjr8kzX1iQAStmylKsjF2j/1p+4+RbKL6qmbf/Nczpzqv6LBHgYfqka
-LDoG21ReswLI5QsTVLhYGCB44sYVZuBGgIO89IEZ1Y9kg0vsexE=
-=WCWK
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsYX78ACgkQ17Re0nue
+u2OaAxAAzhLzafH3gP10go7+HtsUnFxfyApPYEs3XA1WUiNciZv32bnJX3AZliUl
+6txr959u9QqUqUcccYbYt+nBg5HWqiMiT0ku61MnmUYH3x9k5o/MybTizesQTIAQ
+8aJoym6N3nIBr3BdO2SbJqkaLu5g/8aVBYKgtV8xOUzFVpB8izWVkBrWSBEOmC5/
+DYa9QEq0J34PKfLzKnKa/RM9RPIEkHZqibRVrAyIvylM9wz+sduQrHac0LpW8Hs3
+JDabmqFuxKfKx097N1KlEiK0G6U8w1BI4azKuxVLjeTwOY99/aUoVMvrdgk71kA0
+61rQ/DfQqEEnoLLiUPPUAdt1t2uPA6dBKTvoSsq+9HOdolOfFI5cYmSncIExtHGS
+mFPpqouqIVw+x6InBrvIpuEUWq/Er7QAcfmFNFNWs7DyFKFZc3MjvKN1srpJpWX4
+XQ+37Mdcj9zLQdoAFlnpCRNa7bD9zzmbwK62H60QqmNhGPGqgVPyYx8QEPJPXZkW
+DI2irkPbk3m83348TndgngXUHb426N1cHtHE8hFFANuqDdC9Lb+CbAFAemQi3SdK
+tKhlAbYhD0Dl7Gbu7+gLhE6HR/lTrYmiDZs7YAdHCHdixb6/4p1nLZOqLqlrKUcu
+/4akRFkhzVwpnOfKpgbJQ2Q7xOEwn/yi6wYZ1gPkfulEkAK2Qis=
+=bC6t
 -----END PGP SIGNATURE-----
