@@ -34,6 +34,23 @@ sudo install -m 0644 /tmp/yeager-repo-key.asc /usr/share/keyrings/yeager-repo.as
 sudo apt update
 ```
 
+## Install Harbor Town Rollabout
+
+Harbor Town Rollabout is available for Debian and Ubuntu on amd64. Its signed
+APT index is published in this repository's release assets. Add the separate
+source below even if you already use the main Yeager APT source. Both sources
+use the same signing key.
+
+```bash
+wget -qO /tmp/yeager-repo-key.asc https://yeager.github.io/debian-repo/yeager-repo-key.asc
+sudo install -m 0644 /tmp/yeager-repo-key.asc /usr/share/keyrings/yeager-repo.asc
+echo 'deb [arch=amd64 signed-by=/usr/share/keyrings/yeager-repo.asc] https://github.com/yeager/debian-repo/releases/download/harbortownrollabout-v0.1.10/ ./' | sudo tee /etc/apt/sources.list.d/harbortown.list
+sudo apt update
+sudo apt install harbortown
+```
+
+This source selects version 0.1.10. See [the release in this repository](https://github.com/yeager/debian-repo/releases/tag/harbortownrollabout-v0.1.10).
+
 ## Install Signal Lantern
 
 ```bash
