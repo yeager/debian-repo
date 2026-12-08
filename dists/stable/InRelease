@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Tue, 08 Dec 2026 02:20:37 +0000
+Date: Tue, 08 Dec 2026 13:27:51 +0000
 MD5Sum:
  f65fdaaa09ef36ce30115b1c2114e9e5 182675 main/binary-amd64/Packages
  e90f5f99fac6bc21a1d086652e40a7f5 43618 main/binary-amd64/Packages.gz
@@ -62,17 +62,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsXaXUACgkQ17Re0nue
-u2PQyg//TCgjFDUndl1gSd6cs5yYD+rifmM8bzcsC3trF5VCK7Lh1+scgm4UKhoq
-2+frIrLHu44TvS9ouVcI70CalGz2zxm0l+zwOBq5bXMDIw+1dq6Qbe8a85WkAo6C
-DqSIIRHdRn20sym5e4xhyw2R891i02cUZnmd6hWFvMZBa6rZURUOv56fJsiRggcV
-rsiM+9KONEn9pYvqAN1gmLcpqAf95tz5s+hgerjphbGtx892WsQnD2W1mljS53Zr
-7TcZRPlnl8kOT/16PEK3+ePutHfRR+0Dmgtx5IdeGiq5aa8s/BfwQ9oKfexgWA2Z
-eyYHJuQ+kYy0IJHc1cPyFapLaCmJ5tE9V00WtQFBdA1sjSlVVT+I4VBtOJlAlQDf
-uDurKdMhgvs21L0HIk/ZuPTUI0Tl3dnWjA8osREmMx0ANfFNLMPHYcZG/CJn8DW3
-SzFkGKr1f+gdAnApN7ITksEMpTKAJFDFuD43A3Se9tBs/DACUGOiSRaAV9CUAB0p
-H+cq5d2QsIaw97cQeLf44imyBUnYF0y4PjnMoJ3qiX+vhqNBMd01Le1+q2eb9tPQ
-jHvQnf0dj+aIzKoxTs3Kqyw0X+wJ2Nla+39cR0E4zaNTTQuv3ySyqJr50usfDf0R
-lNwRkLTSyQNsmkY6g9sWQoNMb1MwpbcKj8SJOeYUsm2wb7vpwI8=
-=Wl77
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsYBdgACgkQ17Re0nue
+u2MzMA/+O3n0P4Aa/H14eCoHfAXipSTyAhHD7q8+Prpbh4psnCK23uktoPyQMzNt
+Khc0bwrLxg32IeIJURXJYbE6eyeV3ttwOhXzPqOh6jKGIvj2CJzARRTXTbkB0rxP
+J+M5JlrHjTy9k0qXWhwGdW8vI4xzczb88QJwA4RMi/KppqIMMo/Isi4LQAKYk3ZB
+1N/e9yobkT0lb9m+9En75Ph+m71wiws40VQom1D+lgwmYBniSWCBKZ8gVJLp26Tg
+X4peCZptk9dX6cz9xOTS06YWw4LDfx/xV2wjYrgqamU5THDf6+5Vdu17x9KLf3mG
+PvvvV/9dSr5PQve6lYXgQr4Tg/F/xbbcodl1Qy7lXzCe+XvY0cxI6uRfhQxien8v
+YEKTjo0DBQygQurso+8VBopc0Z5yRaQtBIpG3FhOe4EYvEnWOKRrPQwDpPGpTp21
+bSCplb6W3a5yK3wjphRGwJqCUdxlrWQXitwQTGA2Rgdj82GmxIyZbHTi+vbs0yS0
+6bWPtFe25XP6WlfYWZbU1bjmJGiKghQSxOozf+C0z/Wi3QrA1ulPe1obRpaMiAXD
+FPrPUkHTdrjr8kzX1iQAStmylKsjF2j/1p+4+RbKL6qmbf/Nczpzqv6LBHgYfqka
+LDoG21ReswLI5QsTVLhYGCB44sYVZuBGgIO89IEZ1Y9kg0vsexE=
+=WCWK
 -----END PGP SIGNATURE-----
