@@ -44,7 +44,7 @@ sudo apt install harbortown
 ```
 
 The installer downloads and verifies about 434 MB from this repository's release assets.
-The full package is also available for [direct download](https://github.com/yeager/debian-repo/releases/tag/harbortownrollabout-v0.1.10).
+The full package is also available for [direct download](https://github.com/yeager/debian-repo/releases).
 
 ## Install Signal Lantern
 

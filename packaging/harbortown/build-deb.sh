@@ -2,16 +2,26 @@
 set -eu
 
 umask 022
-version=0.1.10
-package_version="$version+apt1"
-digest=075ab6bd2022446d43f2a503cc579bfe72e5b09a4fbab5e8310ce0f3df9bad5b
-url="https://github.com/yeager/debian-repo/releases/download/harbortownrollabout-v$version/harbortown-$version-x86_64.deb"
 official_deb=${1:?pass the official harbortown DEB}
 output=${2:?pass an output path}
+digest=${3:?pass its SHA-256 digest}
+url=${4:?pass the mirrored release URL}
+case "$digest" in *[!0-9a-f]*) exit 2 ;; esac
+test "${#digest}" -eq 64
+case "$url" in
+    https://github.com/yeager/debian-repo/releases/download/harbortownrollabout-v*) ;;
+    *) exit 2 ;;
+esac
 printf '%s  %s\n' "$digest" "$official_deb" | sha256sum -c
 test "$(dpkg-deb -f "$official_deb" Package)" = harbortown
-test "$(dpkg-deb -f "$official_deb" Version)" = "$version"
 test "$(dpkg-deb -f "$official_deb" Architecture)" = amd64
+version=$(dpkg-deb -f "$official_deb" Version)
+printf '%s\n' "$version" | grep -Eq '^[0-9]+\.[0-9]+\.[0-9]+([+]apt[0-9]+)?$'
+case "$version" in
+    *+apt*) package_version="$version" ;;
+    *) package_version="$version+apt1" ;;
+esac
+dependencies=$(dpkg-deb -f "$official_deb" Depends)
 
 work=$(mktemp -d)
 trap 'rm -rf -- "$work"' EXIT
@@ -29,7 +39,7 @@ Architecture: amd64
 Maintainer: Daniel Nylander <yeager@users.noreply.github.com>
 Section: games
 Priority: optional
-Depends: ca-certificates, curl, fontconfig
+Depends: ca-certificates, curl${dependencies:+, $dependencies}
 Installed-Size: 484000
 Homepage: https://github.com/yeager/harbortownrollabout
 Description: Harbor Town Rollabout driving game
@@ -49,7 +59,7 @@ set -eu
 
 umask 022
 state="\${DPKG_ROOT:-}/var/lib/harbortown"
-release="$version"
+release="$package_version"
 install -d -m 0755 "\$state"
 work=\$(mktemp -d "\$state/.install.XXXXXX")
 trap 'rm -rf -- "\$work"' EXIT

@@ -39,6 +39,22 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y dpkg-dev gzip xz-utils gnupg
+      - name: Mirror the latest Harbor Town DEB
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          scratch=$(mktemp -d)
+          trap 'rm -rf "$scratch"' EXIT
+          mirror=$(bash scripts/mirror-harbortown.sh deb "$scratch")
+          IFS=$'\t' read -r file digest base <<< "$mirror"
+          ver=$(dpkg-deb -f "$scratch/$file" Version)
+          if [[ $ver != *+apt* ]]; then ver="$ver+apt1"; fi
+          target="pool/main/h/harbortown/harbortown_${ver}_amd64.deb"
+          if [[ ! -f "$target" ]]; then
+            mkdir -p "$(dirname "$target")"
+            sh packaging/harbortown/build-deb.sh "$scratch/$file" "$target" "$digest" "$base/$file"
+          fi
       - name: Import packages and rebuild indexes
         run: python3 scripts/import-release-debs.py
       - name: Sign indexes with the repository key and verify
