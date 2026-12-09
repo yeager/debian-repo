@@ -5,7 +5,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Wed, 09 Dec 2026 08:19:31 +0000
+Date: Wed, 09 Dec 2026 12:57:15 +0000
 MD5Sum:
  601ebb8f2dc91596cb3ef40810f08af9 184388 main/binary-amd64/Packages
  a9b47d80e9d9f84ed037fc35502aace0 44172 main/binary-amd64/Packages.gz

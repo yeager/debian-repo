@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Wed, 09 Dec 2026 08:19:31 +0000
+Date: Wed, 09 Dec 2026 12:57:15 +0000
 MD5Sum:
  601ebb8f2dc91596cb3ef40810f08af9 184388 main/binary-amd64/Packages
  a9b47d80e9d9f84ed037fc35502aace0 44172 main/binary-amd64/Packages.gz
@@ -62,17 +62,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsZDxMACgkQ17Re0nue
-u2MiAg/9GNuPCXfUO5HQwS+32uo944FYJWghs7dCWktcKpFZHnxhw+IAE7gll185
-EVgPbvDTT6BHcx6dY2ZYxs76k3BIaHDI9xBl/Q3sAZmE0/H8QQUEJtpVAGTnESQH
-ixWrWzh84ZJ5MoxugTC6plYsa9nB1X1jv7iMYI7fNiL2x8pfkwwuWxoZDMA+ssDq
-QIxVimRqFFVSpPg/ALVkBbSwH9thvY6MAHFipt2HigYKCkg2OVmtmZt/QYy3VG8w
-u+6KFfABJkjPVRnKCXJinTPn/zunFe4FCmXDh4FG/XS60o+yTROrR/eknwi6CQpw
-hwYiPuvm7YdlPgeApcERa2QWZ17R/mkxoeVxCqGyRQHoNJsMXq4nX28WuN4tKElp
-ZNkdRW1h1tXtqtBWE3QJXjIzkdR9694OiRKW6EEO27zTCwfkepNJQqsHdWMOZYPM
-UVaQsGDH/DqgBQ+a2wDxUiyDu6PpYmamc4K6I6yvCB7m/EDWcM1NeHHcJ9OVFqn+
-wylk8Ft2T5JQ3hUFsMoL0ztpZeFA40mdcPhYJmaLVUn+7mN7bX59yVRq6WCYQu0Z
-lOO1O7CmHU3kHLKFsAnu8S7zcVwQcL6HxQgOiBycP8Gs3+slTrk4Wag+PYRSMN+q
-AELJvIRgx5kENA0xa5qckpbTxPAmJsNOflkZ5dHAVu2/Uts9UaQ=
-=Q2UG
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsZUCwACgkQ17Re0nue
+u2P1IRAAyvro6xkxLn5E86fEoB+VpgyShTFfSdpHOsUymm4gKHtVPXr/9NfJfLnA
+arq6RqRtXqDe01+GCpoif6dwcB2D7fa85BZoPpjB3839iafPM1vUs9qINxZNvsLb
+nS+ix+ZvQ3qMvCkSf4+sHeNOlqrzRBiMiGQvCmOhfqFthZ8BcCN7IMOiVjhhHtt/
+W4aLLqMqm5Wx0v/ax72Qf4oFr3StT7dVQQQw5DZM4c45Z1VcKlr16BjejsRewfgi
+1PbaXcstVGy5/wGFt5W9qIvkTmFESIp5nDSES0s8V7u7WjdXwCqEHyL4SGVAT2ZJ
+zLmr11cwlvVyWpiy8+1urYa085R1STAiSeWrZlcS6sXLxZn24itNEsToEpSLyaf7
+QN65mh9XWelLPSflzGvedr+pEeuQJjCE+9wfcxuSBcePRFD+vSWLBtkQllEgIpgP
+OYgKBQ2KbNzbIX/MBldwN3pOagXBME/p/hRFK11bROwXevw9ECB7/wZ5nvHySVYu
+k35f8a3AXyYeI9pZsphvcnoteGzNggSy0tFwZe+uAD1OVwtyxzBIvST1sAxiz+KD
+QZhNTlGW+kXpSRA1fj28WaK88U6aWe3qsul5uqtsZUAhZxG7ztdV34YXGfdUjN03
+ITCZNRap30UZcJ/CbZiFNtjj7xlkTdh0LNDjsajh8y2/KGM6NN0=
+=ttt3
 -----END PGP SIGNATURE-----
