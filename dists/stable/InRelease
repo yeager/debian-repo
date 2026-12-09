@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Tue, 08 Dec 2026 19:51:27 +0000
+Date: Wed, 09 Dec 2026 00:51:41 +0000
 MD5Sum:
  a996adf5357791cfa3bd6d1084811560 183387 main/binary-amd64/Packages
  5cc298d4a3d024d3b2f9a4bcefbd7ae4 43916 main/binary-amd64/Packages.gz
@@ -62,17 +62,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsYX78ACgkQ17Re0nue
-u2OaAxAAzhLzafH3gP10go7+HtsUnFxfyApPYEs3XA1WUiNciZv32bnJX3AZliUl
-6txr959u9QqUqUcccYbYt+nBg5HWqiMiT0ku61MnmUYH3x9k5o/MybTizesQTIAQ
-8aJoym6N3nIBr3BdO2SbJqkaLu5g/8aVBYKgtV8xOUzFVpB8izWVkBrWSBEOmC5/
-DYa9QEq0J34PKfLzKnKa/RM9RPIEkHZqibRVrAyIvylM9wz+sduQrHac0LpW8Hs3
-JDabmqFuxKfKx097N1KlEiK0G6U8w1BI4azKuxVLjeTwOY99/aUoVMvrdgk71kA0
-61rQ/DfQqEEnoLLiUPPUAdt1t2uPA6dBKTvoSsq+9HOdolOfFI5cYmSncIExtHGS
-mFPpqouqIVw+x6InBrvIpuEUWq/Er7QAcfmFNFNWs7DyFKFZc3MjvKN1srpJpWX4
-XQ+37Mdcj9zLQdoAFlnpCRNa7bD9zzmbwK62H60QqmNhGPGqgVPyYx8QEPJPXZkW
-DI2irkPbk3m83348TndgngXUHb426N1cHtHE8hFFANuqDdC9Lb+CbAFAemQi3SdK
-tKhlAbYhD0Dl7Gbu7+gLhE6HR/lTrYmiDZs7YAdHCHdixb6/4p1nLZOqLqlrKUcu
-/4akRFkhzVwpnOfKpgbJQ2Q7xOEwn/yi6wYZ1gPkfulEkAK2Qis=
-=bC6t
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsYph0ACgkQ17Re0nue
+u2MErBAAuDEI+zeX1Ym+gg2L4DjQqYD6543CH+4VYCQFpI/TL5qhc+B7u1XVZqm7
+y9aK88/W9wQbuMySnIUxjkkihZwN4yZKbsPL7bhRzXMXNGyCQlxy3tbFzd1dW0Cf
+skfTHkaS4b/zpJG75nE+RGwguAqhG9F7ylDxgxt36XAGdSge1YXVlZi+Hxy8Otft
+q8UPymI0vWC4bzrTiHUnjwAmvoDbmOefKXf/7ueZDCvu5pvvkIaJfdX3dBpRmzDS
+lTj/iuQjUl3mliwzPx9iaquWDx7F2OHRl6y1JJkgnyqnEDUiJMGEtfB/Ie1rZo2v
+EDkM+xdq7AWASSrfHQuz3aBITaOEMkhU9Sb9DwWMe5OMcuFPG/MaffEuUfAZLdmU
+agoO+FarLhcQNJXsALM6/wn5nFuRydf2mCS3sySO4xugeEw+eNePk+oxTMworZ2x
+W+aZD/AFjJVpuNVfLN/DLddDOR57HQeg6utu0cJdZPkE8Q0oGMWwwaQ6z0UIuVyX
+g/+U2NcEEy2oMO/guWNXSDMeK+uILp4rLRCRKHvca73MyhgbJej0kuM3mVU9tEzi
+xM5uqKtBFqrhLxec7sKrwHcOxQLKUwDmmT6kZXBYhi7bxz2o2zVUYuUQCLgAiXII
+qnV2mP11Zz/ho0FkMgD1gdd8X1WSnax818a7vLMz9toPpphKS/c=
+=knz5
 -----END PGP SIGNATURE-----
