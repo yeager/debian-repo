@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Wed, 09 Dec 2026 19:45:01 +0000
+Date: Thu, 10 Dec 2026 04:20:23 +0000
 MD5Sum:
  e3ce023e8e6f07223bc4f02e5efb7fd1 185387 main/binary-amd64/Packages
  ce044dcf4d13fe64fd5e19f0625dee99 44297 main/binary-amd64/Packages.gz
@@ -62,17 +62,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsZr70ACgkQ17Re0nue
-u2NUOA/9EJugsE7alx0RF3RZMUKCy1vFdHHB8Nf/UH1AtFUhoHpu9M5XdM0qkaiC
-QrTgmr9bNmzj7QIYMvvhrs+NlUYqUG+vFJA2BQ6GyuAx/I3rNX8AtkPm176CiLV/
-qIkk/p8LfzkLgaYPEOoE4BfzOenlug2464K87UG34HR11rLBy4DrYzMxexqa0tXz
-wXD9/KnxhrC3scJlmi6SCSyBodmsjezHzpDeXXM0f54kTJopwfbpnuwlJQxmGeSd
-5l2fEqCTDHlJILq1o5RloSrmXCGcKfKwfqiCi71kELa2Ov9uQo7/Ils7+5L63jGU
-x4U8lwdmK+WTf3ZagerNqQjCXniAwMAraJLe2bB9Wv872maMDrnYgoWmVrDWcAp+
-M7LF6keDVaAFOIUSnGY3mD/jPbVzL4tJw+w69Gyu2GVzyGKIIqVH6TDKto+6czOZ
-Lowu0CNUBdmGjj8oHItfQUfIW8SfF/0FDgpm2hF3zGpHO9Z5NmN5ijxU7Iz4HHx3
-xJkpzsC2PA6ZOENK732Fo6BRAPUCGEBwk/44Sdl2BkPHr6CpY+KHn4Nytwas3eqY
-p4dGdw8Gq9bW60jo49odn5AQeE4v20uBzsImWZ6QUa9CFMf8V+rLrbfsCZ7l26bL
-C6umnWEfEKP550Q8kh56IlSZriC6olcvzODmE/XLoDQZuUKUty4=
-=KiUj
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsaKIgACgkQ17Re0nue
+u2Pu/w/9Gvd+IJV/P2AeFOe/kGZ8nsQVHbyHwl+NYtCDrxAWb/ICLbEwv6uT1RM0
+A6oLNu63T9x8rlEV/Za3IRX9hYsnUZQWvdc1fwN3uZ8QPkd+5fyE3uaXx/i3WVkt
+VcIqnKMp1iwLIE0FpD2wyCPfFI18JMQU6ZCwYBcrgEK06T/kjUMJQosrnsbwt3ge
+IWdvvJGJgO9iYK4q+9O3bBotJGen432wB5OdcQIF387Q4PIjXzkXtHZ6lA/fhXYC
+fk7d2k3IpopIlRToLjXg+4rgqq3r6ugXcOhWSpcT+f2YeUGW/e6/+LHdHiG1Oaue
+RK4563STj8giKbl/kci11ot8q8HrgvHnn9i4J7g2ZbwcD803M2Eknh1S8v44cyFz
+EH3r6ZcGl5ymd2yuiC0pNVAQ/sXY0RZUZBtzofrVvpDafVw1d2mRwd7sCpjGyruH
+XrBG0XtbIKqAvlT9kQB9gGMWj1Auq/Z4WZKTmqu6JKaAw5jhYQNLbrYhdrfyRMp2
+fzRB+LtFoSmYqb0aSFOGGgxuevlLrfuFnOw93VHKH6MmNBgZky37jpmTLewp05Az
+O9fhZcuMa1io69C4K6x3ve5fwnobbdmqnsofS/xdFDtaiDHxCcDtu95Zm2O8TSeX
+k4Z/9WIAodUK1poNznvi+er3LuFaKrvlxOutQMh5TqxqnyxH+SQ=
+=8HJO
 -----END PGP SIGNATURE-----
