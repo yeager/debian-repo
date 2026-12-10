@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Thu, 10 Dec 2026 04:20:23 +0000
+Date: Thu, 10 Dec 2026 19:55:27 +0000
 MD5Sum:
  e3ce023e8e6f07223bc4f02e5efb7fd1 185387 main/binary-amd64/Packages
  ce044dcf4d13fe64fd5e19f0625dee99 44297 main/binary-amd64/Packages.gz
@@ -62,17 +62,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsaKIgACgkQ17Re0nue
-u2Pu/w/9Gvd+IJV/P2AeFOe/kGZ8nsQVHbyHwl+NYtCDrxAWb/ICLbEwv6uT1RM0
-A6oLNu63T9x8rlEV/Za3IRX9hYsnUZQWvdc1fwN3uZ8QPkd+5fyE3uaXx/i3WVkt
-VcIqnKMp1iwLIE0FpD2wyCPfFI18JMQU6ZCwYBcrgEK06T/kjUMJQosrnsbwt3ge
-IWdvvJGJgO9iYK4q+9O3bBotJGen432wB5OdcQIF387Q4PIjXzkXtHZ6lA/fhXYC
-fk7d2k3IpopIlRToLjXg+4rgqq3r6ugXcOhWSpcT+f2YeUGW/e6/+LHdHiG1Oaue
-RK4563STj8giKbl/kci11ot8q8HrgvHnn9i4J7g2ZbwcD803M2Eknh1S8v44cyFz
-EH3r6ZcGl5ymd2yuiC0pNVAQ/sXY0RZUZBtzofrVvpDafVw1d2mRwd7sCpjGyruH
-XrBG0XtbIKqAvlT9kQB9gGMWj1Auq/Z4WZKTmqu6JKaAw5jhYQNLbrYhdrfyRMp2
-fzRB+LtFoSmYqb0aSFOGGgxuevlLrfuFnOw93VHKH6MmNBgZky37jpmTLewp05Az
-O9fhZcuMa1io69C4K6x3ve5fwnobbdmqnsofS/xdFDtaiDHxCcDtu95Zm2O8TSeX
-k4Z/9WIAodUK1poNznvi+er3LuFaKrvlxOutQMh5TqxqnyxH+SQ=
-=8HJO
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsbA7AACgkQ17Re0nue
+u2PTHg/+KNmcvqnoSjbFVLpVtJ3rvj4HRxAB55/zaBFlsA0Iqk6ce0+QdHVJZtGz
+IN5nFjjvmWRHhr/IBMesvth9ERaW5VmHznGLcvUlAlTVe9lFzZ5+AplWfBkJwgk5
+q2f9Id7P+biqKvCrHJn1zxAHUwU7uv2/eBxYpJmkzE5kWVOGG0ylYYSBzWGNc6i7
+RlMgAa7ldpj5xE38KGVbBpdS8nplSLFf7+rS8rtkkTRGiCy2wvlw1/Mb19XIoPUQ
+grrD3w+FQCR8ggFz3bhlUI4aORLfFj2KQtqJG7Pbeei9iIcofXflMdIRg0DKMJIg
+q1FBOpgE7ERURRYnX6P34Yx0a9IMI0ozcGf06+Ij9qUz5L0O6MvM9iauGvgbl3jf
+Y7nW7+y/gUQsn1y4o7Oku7kVG8ozzQqo2uWvc24uaF0GMt4kdKPYmr+/4MmH4hls
+wZr3HwcKIyTAC9BNFsKZh/vG0GIW5q4FBg5UNbuoBknz6IWmVZSuII8ulHN5d9v9
+vs3ojy1XCBkCMZScFoiexakM6pQQuLdM1+gdsMbupzsQDgvPVmgKL+BLBChIjf3/
+KUZapCOyVOrSot+RSeZe/69GtnScFYDrwbw40AjcD5up8K20x1/sdedEjw89Vjnr
+msCZAW87Wr2gSp2e5s2EjCOtIMBAgVrS5STUYa3ErwD4arrkmzw=
+=5gwj
 -----END PGP SIGNATURE-----
