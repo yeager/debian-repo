@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Sat, 12 Dec 2026 01:56:08 +0000
+Date: Sat, 12 Dec 2026 04:21:33 +0000
 MD5Sum:
  d9c5584b8c64f670fea33b167b36d1f3 186386 main/binary-amd64/Packages
  ac2d461e5e604218a229186cf2a0fb28 44407 main/binary-amd64/Packages.gz
@@ -62,17 +62,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmscqbgACgkQ17Re0nue
-u2NZXg/8CSsMJaxcXEfmRcaqy38EdhluNhPGNwfwePc8AFa35K9MKu+LsWh7OQOD
-5dzs8deQtIT4HlEB11SOdhp26N5ou0iX49j4a1Qvgbw91iOePCCkujPvOUqv2L+w
-tzCr0GjsfDzLEC9OUa19Ear1SmWjty8eyLjD+5qlEiHmBzrpjpMZCm6I35z7yKQp
-hcqgky2pflFBnUvF6c1ycOCgg1ui/NqZF8Y0SHTWFETwDTAyaJnbIVCT4jSWypBw
-5qwh2uLUomDGyMWGOVB/FU09vaysD8t27GGSv8m5uqCK94/81ihTt3Oo97NGatza
-NV7cu19huM9jxyExSisleL37LcOWsKBS0gvWpz8KtkllVIMDLsKNkEgq9DrXnb9B
-zvEk6UAZgJ26+XadtAhlMFDk5C2c0fxEmncev1CPocGwUUfQqKT9zpwRXHrbvgwX
-a1TcIJb5St64ghg0NyxoeUj/iMYDkysv9qBXx+KyCKUVmnrdTg4KNI+V3++dJu5E
-uIl+OTI1Inc26EV8afBrbzqEbI1HJPr45Su6KYzWvnSmuSibEzZ2yH2I85qeL79Q
-6CLr7YiKLYx/9JxlNIRBrY6Tptgezp/aW8JJUC8bciFux9FWBhmfhOTSojVYwrTU
-8praafCa2iEnLI8aHvil5kGClx2+1hFwgm8WOj+CxJdr5tieFG0=
-=VHRu
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmscy84ACgkQ17Re0nue
+u2M6ThAAroqQYQNJRV6ur2Zm799DxVRXKzK6hRyy4VEF9hUhw8gpgcnSHtSqZ+Nj
+xC8ByJ9aokRdXK9ns0ifRc8bFVwI8n9gDSS/M+sfF6Ycn8HatDMwTvyuxzAAevfU
+2baj2oMf/atp2S2y3m3BiQ1/82T6r9uPXoUS7JZDgrIkIwx0ZI6woE2jinCUcDc9
+cwP4chjVrhNDq753TEaSoRpEKf52v71I+9FsWARqGfAC381K+3k8ewf6bFdy4VMM
+n2TsFKEgAkTuVmY4p8CYmG0cdBSs6qCOM5f2LTmTpHFlnnMclGDBJYCzPOYZpO1B
+wxm37FhULz50pXAT1vfdih8ohH2SGHsNhScmLfjrDLlRLZsGQ+N3nRZAnH53VEQc
+TBhZW1EbwB0hqDgMB6wZFirAtkwbWw8ItDl8BIqFH2K/wWpu01jWDR53TCn6pk10
+qvJWN4vN78xiOTGlCcs73BU4XJPogpyb7S2izoyLKjxEmXsHt3Jdg4iTAS0MsmiV
+JiIuXnGBpNfnVTYL3TgS9tDJEb+T9y7LRoTWCPOMdYL0VkGrZ5C7hZbLsnRPF+uQ
+tDrLXRVb0CeX0salhy6mP37fG1oOlVcd5agImh8XO9WtsBDd3hvUog1RmrXTwrDp
+ilyc9BoNb5ohLalJ3BtolmrNngDUIx/Wyfsa2q9+baEZulcWwfY=
+=MpkH
 -----END PGP SIGNATURE-----
