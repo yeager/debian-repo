@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Sat, 12 Dec 2026 04:21:33 +0000
+Date: Sat, 12 Dec 2026 19:54:24 +0000
 MD5Sum:
  d9c5584b8c64f670fea33b167b36d1f3 186386 main/binary-amd64/Packages
  ac2d461e5e604218a229186cf2a0fb28 44407 main/binary-amd64/Packages.gz
@@ -62,17 +62,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmscy84ACgkQ17Re0nue
-u2M6ThAAroqQYQNJRV6ur2Zm799DxVRXKzK6hRyy4VEF9hUhw8gpgcnSHtSqZ+Nj
-xC8ByJ9aokRdXK9ns0ifRc8bFVwI8n9gDSS/M+sfF6Ycn8HatDMwTvyuxzAAevfU
-2baj2oMf/atp2S2y3m3BiQ1/82T6r9uPXoUS7JZDgrIkIwx0ZI6woE2jinCUcDc9
-cwP4chjVrhNDq753TEaSoRpEKf52v71I+9FsWARqGfAC381K+3k8ewf6bFdy4VMM
-n2TsFKEgAkTuVmY4p8CYmG0cdBSs6qCOM5f2LTmTpHFlnnMclGDBJYCzPOYZpO1B
-wxm37FhULz50pXAT1vfdih8ohH2SGHsNhScmLfjrDLlRLZsGQ+N3nRZAnH53VEQc
-TBhZW1EbwB0hqDgMB6wZFirAtkwbWw8ItDl8BIqFH2K/wWpu01jWDR53TCn6pk10
-qvJWN4vN78xiOTGlCcs73BU4XJPogpyb7S2izoyLKjxEmXsHt3Jdg4iTAS0MsmiV
-JiIuXnGBpNfnVTYL3TgS9tDJEb+T9y7LRoTWCPOMdYL0VkGrZ5C7hZbLsnRPF+uQ
-tDrLXRVb0CeX0salhy6mP37fG1oOlVcd5agImh8XO9WtsBDd3hvUog1RmrXTwrDp
-ilyc9BoNb5ohLalJ3BtolmrNngDUIx/Wyfsa2q9+baEZulcWwfY=
-=MpkH
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsdpnEACgkQ17Re0nue
+u2PR/w//UEYK2UPrju4sa8cSp+/S+LZpRdcVZft20imFiVegHLpa8Rr9dCDAnvN1
+iLZK9mniBCL/g3t9LWGuQtoAeNnZampQ2gmkj2zKIAx4hEV2UkT3lnrQefjiNuu3
+0uk6oBV5fNpLWG4nfl4jiQHAnkDsg1iKBirDHaETWvAdZTrclmk8HFS/t57EQ7GI
+5O5xyPKwjnaxbNyPbDm2VzMAyGVpEqfW0ZkEDPPzEV4tyQcGBoiNUWBc+Gaaldke
+bdMPmwsFp7hMjkHC7Lzq5cq+DN7Xqf/i1noCC9tI+M11XmRk5vpNLdKHtnhxoUf+
+gdf6CDBmlWAL4fvMq1shR0R7XeNPuAwEqYcixbATFsefohXmsvSURaCGWcqNKWwk
+zYf32Z9/qKSuOlnH0zPscsWCip2df6aLBUYvGYkusNMYgXK23CN4m7xClHTB7hXV
+GKBDMLLHgX6gd+5Wd6hawnxpUnazTKe33Qt+sFToQzl13mZLL4USUkuZSLX/Y3o7
+/xWK6LRLc/hO3hFbA9hv0i+LRP4jsBuWZuxoE3zsmnVBgsJX8BrdMoeNKu6Hpal3
+Llx6e142axoUcEoIHyyF7hh3poODGagyy6B/6Qwg6kWoKmaDIRHV7UhQV3EG5wNe
+0cxNETfkOJX4EaUYnC87YzdsxeIrU9H9S/cBQcxSiGRz+Gu8Lnw=
+=LF+w
 -----END PGP SIGNATURE-----
