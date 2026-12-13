@@ -1491,6 +1491,24 @@ Description: Harbor Town Rollabout driving game
  This package installs the verified game from the Debian repository's
  release assets. Initial setup downloads approximately 434 MB over HTTPS.
 
+Package: harbortown
+Version: 0.3.2+apt1
+Architecture: amd64
+Maintainer: Daniel Nylander <yeager@users.noreply.github.com>
+Installed-Size: 484000
+Depends: ca-certificates, curl, libc6 (>= 2.35), fontconfig, fonts-dejavu-core, libx11-6, libxcursor1, libxext6, libxi6, libxinerama1, libxrandr2, libxrender1, libgl1, libegl1, libgles2, libvulkan1, libwayland-client0, libwayland-cursor0, libwayland-egl1, libxkbcommon0, libasound2t64 | libasound2, libpulse0, libdbus-1-3, libudev1
+Filename: pool/main/h/harbortown/harbortown_0.3.2+apt1_amd64.deb
+Size: 515922
+MD5sum: 0517ba5c3b03cfd6c5f056b12a2c6b3c
+SHA1: fe1666bcbec4c62a80612f31aeba518d09232fdc
+SHA256: b69ebe86646159f941d02ae04daf95583f4bf5519660991e41c89b910c6b187d
+Section: games
+Priority: optional
+Homepage: https://github.com/yeager/harbortownrollabout
+Description: Harbor Town Rollabout driving game
+ This package installs the verified game from the Debian repository's
+ release assets. Initial setup downloads approximately 434 MB over HTTPS.
+
 Package: hardware
 Version: 0.2.1-1
 Architecture: all
