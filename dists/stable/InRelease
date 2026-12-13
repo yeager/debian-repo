@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Sat, 12 Dec 2026 19:54:24 +0000
+Date: Sun, 13 Dec 2026 08:46:09 +0000
 MD5Sum:
  d9c5584b8c64f670fea33b167b36d1f3 186386 main/binary-amd64/Packages
  ac2d461e5e604218a229186cf2a0fb28 44407 main/binary-amd64/Packages.gz
@@ -62,17 +62,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsdpnEACgkQ17Re0nue
-u2PR/w//UEYK2UPrju4sa8cSp+/S+LZpRdcVZft20imFiVegHLpa8Rr9dCDAnvN1
-iLZK9mniBCL/g3t9LWGuQtoAeNnZampQ2gmkj2zKIAx4hEV2UkT3lnrQefjiNuu3
-0uk6oBV5fNpLWG4nfl4jiQHAnkDsg1iKBirDHaETWvAdZTrclmk8HFS/t57EQ7GI
-5O5xyPKwjnaxbNyPbDm2VzMAyGVpEqfW0ZkEDPPzEV4tyQcGBoiNUWBc+Gaaldke
-bdMPmwsFp7hMjkHC7Lzq5cq+DN7Xqf/i1noCC9tI+M11XmRk5vpNLdKHtnhxoUf+
-gdf6CDBmlWAL4fvMq1shR0R7XeNPuAwEqYcixbATFsefohXmsvSURaCGWcqNKWwk
-zYf32Z9/qKSuOlnH0zPscsWCip2df6aLBUYvGYkusNMYgXK23CN4m7xClHTB7hXV
-GKBDMLLHgX6gd+5Wd6hawnxpUnazTKe33Qt+sFToQzl13mZLL4USUkuZSLX/Y3o7
-/xWK6LRLc/hO3hFbA9hv0i+LRP4jsBuWZuxoE3zsmnVBgsJX8BrdMoeNKu6Hpal3
-Llx6e142axoUcEoIHyyF7hh3poODGagyy6B/6Qwg6kWoKmaDIRHV7UhQV3EG5wNe
-0cxNETfkOJX4EaUYnC87YzdsxeIrU9H9S/cBQcxSiGRz+Gu8Lnw=
-=LF+w
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmseW1IACgkQ17Re0nue
+u2N8QA//etJ+uqSj3gsvMM9HK0X0vi+5t885zJwaUhtYtyteLP1qCdP/RgW7k8dC
+XDqEQthQ4dxWRxKoDkjtm3XoBBIfeLJhYkltMXKCuqOnzWOsX8O9GggD6UXVBYob
+xB0pldfEab56qXvCfjK2YGYUBmuyCCHcp0AutrH81iQL2e2XJRO0vzNjDXNGPQTm
+2xZhdG4jNTBkmYEaUW/kc49Sc6rYRJcloyKzTcYDr0eR7ssxCvQRpdBjYyGiZfkN
+0fabb8SGIe7dUM3xHASwxewTnLUGkUoVb80UBlyCu8/VZuLSrbBoAYqyTrXFB6r2
+YdsVTp8Y3YBzT/sEu4Gj/E7NMQyUhAaygeFa8nTuvDScLVSZZNy6qVmvlOoN82xk
+GL7slVZNWYORVpOnnZ9P7VQTFUO05UBxn2gOD2slKo6v0Mk/rvamrMSr8Z5bXjQU
+uF88fwsD6YLBt/McEKFoS16ZbCSFQi1QtEkGyfcB+rXfL7+f1ZL+naTMizzIhWb3
++5ZKrlTPzmzX+tssFv+Kw9DQ6wXgAFTOjb1P6H6LhwCOnZtG0Hci5K+CFiuqRgUu
+W7a31LvD3eZCChGgeEjwcj50TQ1AGcUizmisud48Yg/Rr3sQAYs8RBN4nCwiNZOL
+56sde2EaCUbRJXO4zPHoDIgqkYnOo07D8q9PkVYCEj8hpJbOzIQ=
+=9e+x
 -----END PGP SIGNATURE-----
