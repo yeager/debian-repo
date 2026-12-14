@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Mon, 14 Dec 2026 01:00:32 +0000
+Date: Mon, 14 Dec 2026 01:08:07 +0000
 MD5Sum:
  596354ec1c8a2b56d1de8d1bc57c0f37 188384 main/binary-amd64/Packages
  07bd5d0abbb354c08137344775d55fa3 44653 main/binary-amd64/Packages.gz
@@ -62,17 +62,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsfP7EACgkQ17Re0nue
-u2NlGxAAoBaf0mSn3Mi/IpZLngZIFW013+DCXZnyfvmBnwBudNMnb1DXT4dZDegG
-w2QsoirlYEg6ZcFFSzCU/qk5pDghvlnHIYq2wmvCyftlrLh1G9seLyBMfoSoOjJa
-vSHSZNoyKV/dkIg5eiDEQAfMmHifYEGmIwum9XTyv4NroqEGXgVrS2Sm/ZE5jOey
-IsM2CkzkNQDVmC3nKZzN0WgdnJXHgg7GILSmf1X4Jxd4uhXfX/17s767vvVhofNH
-mLbVEdxteW6kKrqiXawvjVPZSAMbk/NvHsFndYcsacyj+LeaynTuDzkidr4U0hWv
-zVZLZ5huM3aG/9JjCvU2YQLXiqKpm5g5ZSJIaS7+59XVJgjWjLi9xEWhXxgslwGc
-sC2tPF6KtNMwWbrG+8ILaGzNRk2aqFo/CqPL5xRtq/6pXlm+MQ1ITY0PBOYrEuZ/
-JJr7URGi67ATtOGQInAfKhHoKFHpNWYQyyJZz7rjMwrGluJaKIsaCREYYOg2ijGQ
-ozIKSWn4G1zzLXcNg2K2xEtoqCpSOux76Nt8pVcxymFY/aVbOhLfzhqzxYWkCIgx
-4qg+A0AZ0K2XV4AO/Alswc8pL6+MVqVtIXMd7bd6lpD++/dfiUKGO7ZjIvLc2FHa
-KwqoZaVspjYujxIX2LylIBEm/Ik/4Wb8qBU8TGaJgyT5vUWMIDQ=
-=5ns7
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsfQXgACgkQ17Re0nue
+u2PdcA/6AtYu10Ud90CG0amPVaszD6WYqPYEiUWtsUjSLo6/i4QIj8sQP2A49slI
+6dcW0fWf7pZ+Y04n2+Cm1clbyB3v/KVJP+5omiDUhPrr/CbsW6qCg+XMlOPKs5jB
+tWQU0kXjcn+AFKrV22A5ljr6S9/x5PNCqkbzKnVhsxL6qT1VSngeyM16i2aTZg12
+HNuow4q0knjEGdKOh6b+1gKkvo8G2fNSBTS/UtpkqOdHOPVMVn5BhjqCTqu8+2D9
+WMa6X+W8eLOoulW1PSAwZrG6pBdBcT0tn241OlvTpHtNracswfE8HJTVoFAvU310
+ksH3//KfT2uX8t723OROVWrOIaWCkU2aJhaKV7p3OKZk81LfYMYgrY+rDBaXwHYg
+SWmjh+DlfvhMoVRpnT9w+oUJewgsf8Vsnm3rQM7G85k5Cpw3s+XAtwhZv7Xsp1qB
+9fqvz21xZYrGnmZuhtJ0//krQWYSOlsg28JWjyf69SDdqsY6KZO5woR5Lp4aFNaS
+ZGF0qSzkUhb+RkVVsdn7Zo2BtTAixSSq2eeHaqypTypG55cJFLU8dFKTRGftJJ6e
+IOMZ0YXpRPD8cSfX3ew833GcNk9qLD2C7N+TUlPKhEImwKgWM3hZzT3cmM32lXPg
+lP0QBK015dTaJVrvXK07cRNuBDWvsOfzYthJujoYTlDrjOUsRSQ=
+=J1vm
 -----END PGP SIGNATURE-----
