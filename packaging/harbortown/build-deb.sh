@@ -22,6 +22,12 @@ case "$version" in
     *) package_version="$version+apt1" ;;
 esac
 dependencies=$(dpkg-deb -f "$official_deb" Depends)
+installed_size=$(dpkg-deb -f "$official_deb" Installed-Size)
+case "$installed_size" in ''|*[!0-9]*) echo 'Invalid upstream Installed-Size' >&2; exit 2 ;; esac
+test "$installed_size" -gt 0
+download_bytes=$(stat -c %s "$official_deb")
+test "$download_bytes" -gt 0
+download_mb=$(( (download_bytes + 999999) / 1000000 ))
 
 work=$(mktemp -d)
 trap 'rm -rf -- "$work"' EXIT
@@ -40,11 +46,11 @@ Maintainer: Daniel Nylander <yeager@users.noreply.github.com>
 Section: games
 Priority: optional
 Depends: ca-certificates, curl${dependencies:+, $dependencies}
-Installed-Size: 484000
+Installed-Size: $installed_size
 Homepage: https://github.com/yeager/harbortownrollabout
 Description: Harbor Town Rollabout driving game
  This package installs the verified game from the Debian repository's
- release assets. Initial setup downloads approximately 434 MB over HTTPS.
+ release assets. Initial setup downloads approximately $download_mb MB over HTTPS.
 CONTROL
 
 cat > "$pkg/usr/bin/harbortown" <<'LAUNCHER'
