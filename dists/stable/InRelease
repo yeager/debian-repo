@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Mon, 14 Dec 2026 04:07:29 +0000
+Date: Mon, 14 Dec 2026 15:51:30 +0000
 MD5Sum:
  f40f252ef5c4db3940bd693c741d36b8 189383 main/binary-amd64/Packages
  89503023d83195b8937b3cea3ea06f75 44772 main/binary-amd64/Packages.gz
@@ -62,17 +62,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsfa4EACgkQ17Re0nue
-u2PpcA//X3VfmVLzAP+eDp71YKRj8LAo+IKZnDV2ktx+qhvelD7r45563ALDWjxy
-vPYrZVTGZCuD6bgEzs8fxIKWT6aAS4bGosTkLFJznpyxIvvpee4ApkOryeRtvOo8
-MS6x8NCtkjn+UFUR9L5PmMS3Xk4QbQ4enz2AE3o9yaEw2jSj5dPu3XHHVlCm2CIV
-D5PnSIgS6bq6lk4ffga8O/y8JwseTX94RCSiVLYYNXhz+jKyePsvWSYIhNpmYlYb
-rx6s6eJ9SQc6fcLr3BhlmDTaGZFn9U48bFrgCXJ3+a+E7eeZ4KmXzLP/dWKxTDRs
-G8La87m1Fq35kYlOkU6n6gYeZxXRk7PDzW4ZvaGELlfeTNBqxPmz/w0U8Ckczkeh
-6DYUtgieF2vRSco0vIfYcAwaBWxbrJUqyhAyrS9WMYPSO7/XrhcfhV6X4lLG1vsx
-SFvVTNh1xLUBNu7UHPUeTZsf9Cd3SzyEKMOVbfL8ROmzRqVENF4EJlWxGw7Hj+hE
-qVqUwJPygLYYepHmXc/TZbUS5cPibDFSWIj4mrM84J3qbjjsBF+9mj3bVui5Mn/7
-VzJv2z4JJc3cmfQOudUVHQy5nnq7wqwBHWkoUVj0BV1RYpCjoSIfQgH8d5jQzGRr
-6DwdeTMcXlDzV5JOu4q882F9ho6b9JIU3hIqL2ysJxN6Pps1huo=
-=U62n
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsgEIIACgkQ17Re0nue
+u2OJMhAApsTVIz6qyi4Z3EquMZZoPZSm8yqRznbPgHcsoGlBUdIbtzMmBjKMjO+z
+yX//30gPya/zm1PGtD2BuC9q9sJoWNzc6gFtTatVPgTdflGWY2kZ9DR4At4VHWxy
+g1Rig8HTURTciO1NJnKtARPtq7S2RFDUmCR1eXxrYm7N5sfPO4jdDmKOI5+seHzL
+Yl9j7HrMBiLENd9ti+ZuFNLCD9r4bxflEf+gK1MnmikMwtRZekCwJITEURur5dny
+CEadPzE/jSrPzM0H+XLmTIh7rGW4wlucQ5twRf4Ebr00hnZIfVgSlRjvnMuQ1Ddk
+G/qKpW+7+06n6ii9eZGYkzAJ8+mHi2AlxIkmeQPZQL/yBOrkMoym7Ywt4UoH/jxA
+QH0nudgN37oNVB5opAp5WO0vuWvs2WXQixwtbiVly9vPmEm0+sS8Sxya5zIlWa3H
+lXhlBIseTNlOdCFqkIPXjiL3qJ6xu57s9BYkEUb5B6ZUsTF/Iarla5yW4F6aqWuD
+J5Mrg/Oe+nI3zqqLOXpTPcS3HDdLkrlx3xqLuPcDINBprBwDIWQcgpDmVGN8Pi84
+cUjWTg0QyIT6NzgdW80KOKl1mjUxnJyk1PKSWrYUJnqrVG7ephSIyRHsI9ntUbua
+D6+WgHbH4Ct8CKZVQhLeudOFBH4MPHFKDjP1Qh7wxjGPcecEs2U=
+=bcFq
 -----END PGP SIGNATURE-----
