@@ -2029,6 +2029,20 @@ Description: Linter for localization files (.po, .ts, .xlf/.xliff, .json, .arb, 
  common issues: missing translations, fuzzy entries, placeholder
  mismatches, and more.
 
+Package: l10n-lint
+Version: 1.23.37-1
+Architecture: all
+Maintainer: Daniel Nylander <daniel@danielnylander.se>
+Depends: python3 (>= 3.11)
+Filename: pool/main/l/l10n-lint/l10n-lint_1.23.37-1_all.deb
+Size: 256190
+MD5sum: 46cfee9619e9b6b4827f080d0aa5ce74
+SHA1: f26d8217b460ac228f2b5c6f9450020da2d7e790
+SHA256: 6577d32a2b9b9d6495eb19ccaa0fa3fa7174e84225dab0a08bafa4df821e372f
+Section: devel
+Priority: optional
+Description: Swedish localization l10n-lint
+
 Package: l10n-preview
 Version: 0.1.2-1
 Architecture: all
@@ -4106,6 +4120,20 @@ Priority: optional
 Homepage: https://github.com/yeager/swedish-tm
 Description: Swedish translation memory for open source software
  Built from upstream commit 359390fce7a17db50de4722db14331cb9e9735b2.
+
+Package: swedish-tm
+Version: 20261215-1
+Architecture: all
+Maintainer: Daniel Nylander <daniel@danielnylander.se>
+Depends: python3 (>= 3.10)
+Filename: pool/main/s/swedish-tm/swedish-tm_20261215-1_all.deb
+Size: 77226694
+MD5sum: af41036cd62b3ea04c75e930e613932e
+SHA1: bf1d5930d00989f2b30940bf34e61c1f89c7ceee
+SHA256: bb1f129f12d31573147cd562f9ffa78fca8e0a62ef225a969f939081599915ae
+Section: devel
+Priority: optional
+Description: Swedish localization swedish-tm
 
 Package: sysinfo-gtk
 Version: 0.1.2
