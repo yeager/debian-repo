@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Mon, 14 Dec 2026 15:51:30 +0000
+Date: Tue, 15 Dec 2026 12:50:41 +0000
 MD5Sum:
  f40f252ef5c4db3940bd693c741d36b8 189383 main/binary-amd64/Packages
  89503023d83195b8937b3cea3ea06f75 44772 main/binary-amd64/Packages.gz
@@ -62,17 +62,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsgEIIACgkQ17Re0nue
-u2OJMhAApsTVIz6qyi4Z3EquMZZoPZSm8yqRznbPgHcsoGlBUdIbtzMmBjKMjO+z
-yX//30gPya/zm1PGtD2BuC9q9sJoWNzc6gFtTatVPgTdflGWY2kZ9DR4At4VHWxy
-g1Rig8HTURTciO1NJnKtARPtq7S2RFDUmCR1eXxrYm7N5sfPO4jdDmKOI5+seHzL
-Yl9j7HrMBiLENd9ti+ZuFNLCD9r4bxflEf+gK1MnmikMwtRZekCwJITEURur5dny
-CEadPzE/jSrPzM0H+XLmTIh7rGW4wlucQ5twRf4Ebr00hnZIfVgSlRjvnMuQ1Ddk
-G/qKpW+7+06n6ii9eZGYkzAJ8+mHi2AlxIkmeQPZQL/yBOrkMoym7Ywt4UoH/jxA
-QH0nudgN37oNVB5opAp5WO0vuWvs2WXQixwtbiVly9vPmEm0+sS8Sxya5zIlWa3H
-lXhlBIseTNlOdCFqkIPXjiL3qJ6xu57s9BYkEUb5B6ZUsTF/Iarla5yW4F6aqWuD
-J5Mrg/Oe+nI3zqqLOXpTPcS3HDdLkrlx3xqLuPcDINBprBwDIWQcgpDmVGN8Pi84
-cUjWTg0QyIT6NzgdW80KOKl1mjUxnJyk1PKSWrYUJnqrVG7ephSIyRHsI9ntUbua
-D6+WgHbH4Ct8CKZVQhLeudOFBH4MPHFKDjP1Qh7wxjGPcecEs2U=
-=bcFq
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmshN6IACgkQ17Re0nue
+u2O5OBAAw5u0D69HH1WxJ/j/E3PWb/HS8dB8Br2ys4Uqp1lHFjWQlU6eDeGcAUyu
+L/bnY0HJBOj2N97sNMgh+Ms6xOfaw6x7fj1oJqWpr3i7yd7bCCRVdDvmiWIBygDD
+iebb7MPLYKks4cdk98c7raxuT2CAaYMsIlCiIAM16M18W3+wtNsjyZwmHnF3fiPl
+vQVRV2QhQmGynPdQa7y65KMPmZ3AUaqJxm8yhbXPj2+bTi0kgM07SmiX0g19h7Di
+NtKnlzbw1PVpvXCVHoyWNeKF8zdAuSRJJoRgHxomepUFDm7/4jaW2cPtx1SYi5Qa
+QHMvH2UiaXj+hPR613QS09LsSNwTvfT05JBEf1IGGRlyZsuRFTer+rHZbmFTJY96
+yCq4hrTVOqU6+ovQO3vma7ms7K/4at6t/RCmxtlyTkD9hDMiJEyICRBLCUAVtiMK
+AZEemcySKA67TgJHmJH4W+yaqxmw2Grjk/5ukJwncpMEqlpcMwtxGDI0j2tbTifi
+53woJ61H83nZOJ0xAZtBH03MkojTT9Dd9vlcsevVq651rOR9dn28ioAz2vghrL3d
+R8E3sAlk35/nkmWG6wVmibYiCdr7S7nlSgcrvY3H38KgfmTz5XQ1Icp5zTeWQ9Cn
+x5dBUD4NOKCqr8h32lyBO/DHnGHRQqm5X2mR/edIMEQvm9VrAfw=
+=ML+H
 -----END PGP SIGNATURE-----
