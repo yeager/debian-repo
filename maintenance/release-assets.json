@@ -806,5 +806,21 @@
     "size": 1320474,
     "url": "https://github.com/yeager/hunspell-sv/releases/download/v2026.12.05/hunspell-sv_2026.12.05-1_all.deb",
     "sha256": "2bd2d782646a6ae55c724a18327d7d06b40039ddef1d2a226e0271494537b447"
+  },
+  {
+    "repo": "yeager/l10n-lint",
+    "tag": "v1.23.37",
+    "name": "l10n-lint_1.23.37-1_all.deb",
+    "size": 256190,
+    "url": "https://github.com/yeager/l10n-lint/releases/download/v1.23.37/l10n-lint_1.23.37-1_all.deb",
+    "sha256": "6577d32a2b9b9d6495eb19ccaa0fa3fa7174e84225dab0a08bafa4df821e372f"
+  },
+  {
+    "repo": "yeager/swedish-tm",
+    "tag": "v1.1.35",
+    "name": "swedish-tm_20261215-1_all.deb",
+    "size": 77226694,
+    "url": "https://github.com/yeager/swedish-tm/releases/download/v1.1.35/swedish-tm_20261215-1_all.deb",
+    "sha256": "bb1f129f12d31573147cd562f9ffa78fca8e0a62ef225a969f939081599915ae"
   }
 ]
