@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Wed, 16 Dec 2026 06:40:21 +0000
+Date: Wed, 16 Dec 2026 18:08:44 +0000
 MD5Sum:
  830de87115e9bcbd6a1df034992f0104 191292 main/binary-amd64/Packages
  d78e53ad47b98090ab614c9c81e744b7 45145 main/binary-amd64/Packages.gz
@@ -62,17 +62,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsiMlYACgkQ17Re0nue
-u2Pj4xAAnCiHl7/s3eTqhhmg23rnosd13ADHwgLpwwbCdjI9BfnuzpVowZXmqiwq
-CBOep9M2rCRYxYhIB3fOkcE7uOdRRPmBREcfhA0uoMkSqWwXiqdIxOLX3oUxHV4g
-bJEwyP7O3j6VUy+sUJP1E4KNdbf3wjNtf7izh/t8aOH33EFA7ICKev5WQlBXAhk4
-IMU+ffwpizbTVVrYDGztKpYLp8YsoqxT55UmkE1dOWIQMEhj0N/STNjXUwLIqpfO
-2b9AKa1+o8p2UKjQNyTXrpWfO6C+e3DlJA8lvJ+XOddjqkUQ+YpkcsWiP62Qc00c
-vUMS5EsXhqkFuJJFeIfS0mP6ZEncPd3tC2k5/YuX5YoErz08A2F6mxCFxsQPj1tj
-tYjC3XqwokNvU6P1zIKxjDntr30it/cUy+367LHTkdhMEJ8O5MhITVfTmY2b/YKU
-sZOAjcyXktqrpKeRII2bX+ei8Qs4eS300rFN5OJMKjwoFutiFtMDYGmq/rwdYnf2
-nsUkQA21V4SHxlY/N2nAYWsJDZREtcpX0/zzKjZijbAw2c243RfZsS3V2+1snrCL
-dwhoumxoTaHhp+XSrdQooaImj2gj+jQboMkzJUA2WqH60xriiErAshMPGvg0pZct
-gkwfGkHB+VSIU9lrVVPLxkbBsP3Ay+wvMHtpTvOX25oZrrGxq0E=
-=mdBr
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsi060ACgkQ17Re0nue
+u2N18xAAkyb25FMXqLLIxouUNDH9wEgtXPqkR2wgF2DBfu7HMdSsI8H7o5PoYzyx
+WN76vu4KIxeRuun47t6oqQ/06TEdj52nMbodfXpiCKXcjH6cB8Z7y64mBLwjwjJZ
+Suuf4wEMGDpmae/xkIl2S+1kLcz6cQDqh5S8651ZbZoAit+Vf7jL8N2H9P5f8US9
+zdOTu/K3udCmCu1zad/ABMpeVz+4Pp1qxH2KAC2o1dCK11Qp2Ly62QScU0Bk8Jtx
+q0IqNOcpO4kEQ0IbwYe163cyuTttN8x1FcMdyhI7A4pwn6JB9oxDXaN1y8LkCLmE
+SY6Ru0gcnUzo7uw4OdiCo0tjVbQDOFsyBAlbfVMqJcBjx0qdIRZ2bMQItpvJG4+K
+Xa2Pnx0qbUK0OmTYDn1CnpRM+Qx2XyOjcLOPKJBXBW/uKKQNxEFjKxidZKZwfuzS
+Q5ymnE0/UIq+rgPNSSwG/5x+gpFZP0AwrG7eLNc4pTeZRyOZNpqHi720cqKk37Wx
+mHxnK09+RN4BrJ4e1/SHaNDPkP3o94ZCpwvyBcqrccOedUzAp0EHtueRCXXWfW5z
+nTA+hgKraFv7/9SHmuPLIbNFOmfrDJxL+brcFG5CUvGGI9fKjmEzCoVooI7mf4tf
+fmQJA8lrnAClOsvdL8p4zETtPJ9SrjGNrMbk4B0eLfJ8wdfbvQE=
+=yO+G
 -----END PGP SIGNATURE-----
