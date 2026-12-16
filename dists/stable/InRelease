@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Tue, 15 Dec 2026 19:30:37 +0000
+Date: Wed, 16 Dec 2026 06:40:21 +0000
 MD5Sum:
  830de87115e9bcbd6a1df034992f0104 191292 main/binary-amd64/Packages
  d78e53ad47b98090ab614c9c81e744b7 45145 main/binary-amd64/Packages.gz
@@ -62,17 +62,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmshlV4ACgkQ17Re0nue
-u2PKbxAA0s3eXsTyPQWrVcssawbvQq6jUEYLBYCGtTeYZYpsgf+/TSuB1VdOmOYe
-QljENqz4/Rgpc5920EDQAaM8o3KlGbfnUVNm0+VGwyfGSghistVsiilZZJhnw6ki
-wTx8LDl9HWud2Em7Z5lQqNxz79TIaN4Wmep3M0Kv/E2k69HB8+3DhSBoRlPukpU+
-NrPzwj2G/7u2h4CP80GFssdjGu2c1gWwOXPv+zCvzp+fKcKRHadrpenZSR5omAhQ
-6hyaYu+FgkkojSTZdU+4otUHGy6t+29YtstD6eV1cxS3x8w300tQsv9E9GyKlgK+
-+g010aFyuQbFG17p0ActN0Ar4akRMW9KD0v6sBjhdYlReJgy4OlV02mGUuoyxyd0
-GKGK6UX8wLhqtMoMy+DCxsX5C0T/Wjx8hg9QQ8NxM0UVjm56/frlKkG+1YUP8Lk1
-OD84UE5q6dyMvEcThxjij90uqEtNf2q578j9c4xOXTPKHZsGI1UYWspYLyfzhdRl
-jZomjiu8fPEtR0uhq/wwpEKalgRqcg5i4PWOfO/Au0sswZh9oxrhWCZcRE8Bqm9m
-SABffFNiT8GNipcsoLwyC6MWQwkTSLrMM+ZkP935rExFR69ez7nMYQ5fJda3dW20
-dF2hueql+iDL4gjgc7CCeYGoxGI0tqad7rxL7kS3636V5LwFJ9E=
-=tjnF
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsiMlYACgkQ17Re0nue
+u2Pj4xAAnCiHl7/s3eTqhhmg23rnosd13ADHwgLpwwbCdjI9BfnuzpVowZXmqiwq
+CBOep9M2rCRYxYhIB3fOkcE7uOdRRPmBREcfhA0uoMkSqWwXiqdIxOLX3oUxHV4g
+bJEwyP7O3j6VUy+sUJP1E4KNdbf3wjNtf7izh/t8aOH33EFA7ICKev5WQlBXAhk4
+IMU+ffwpizbTVVrYDGztKpYLp8YsoqxT55UmkE1dOWIQMEhj0N/STNjXUwLIqpfO
+2b9AKa1+o8p2UKjQNyTXrpWfO6C+e3DlJA8lvJ+XOddjqkUQ+YpkcsWiP62Qc00c
+vUMS5EsXhqkFuJJFeIfS0mP6ZEncPd3tC2k5/YuX5YoErz08A2F6mxCFxsQPj1tj
+tYjC3XqwokNvU6P1zIKxjDntr30it/cUy+367LHTkdhMEJ8O5MhITVfTmY2b/YKU
+sZOAjcyXktqrpKeRII2bX+ei8Qs4eS300rFN5OJMKjwoFutiFtMDYGmq/rwdYnf2
+nsUkQA21V4SHxlY/N2nAYWsJDZREtcpX0/zzKjZijbAw2c243RfZsS3V2+1snrCL
+dwhoumxoTaHhp+XSrdQooaImj2gj+jQboMkzJUA2WqH60xriiErAshMPGvg0pZct
+gkwfGkHB+VSIU9lrVVPLxkbBsP3Ay+wvMHtpTvOX25oZrrGxq0E=
+=mdBr
 -----END PGP SIGNATURE-----
