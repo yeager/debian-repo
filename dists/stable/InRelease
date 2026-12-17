@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Thu, 17 Dec 2026 17:02:31 +0000
+Date: Thu, 17 Dec 2026 19:09:54 +0000
 MD5Sum:
  84c2c3c192b57c65aab686e624fb5cf5 195132 main/binary-amd64/Packages
  1f02f0967f65f4ccc7f063d957a3c2a0 46121 main/binary-amd64/Packages.gz
@@ -62,17 +62,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmskFagACgkQ17Re0nue
-u2N2lBAArwKdzGcwaBh8yQvFnkXp/9VjgpFna0YO4AUb3gjitQlhFGCWPLiW7fv1
-XL9qyBcRSB+Kn4B8a7uA8RU/GMhLHyNKmHRP7PV0JxKrnF9jZ8gLDkZYEVk8OxI2
-qEpE5vGkESEgGAkxNU6iBZaSe/6RmALC5bfUDFx6O2W/xG6VYHU15om7eBsyghG/
-OxQVEDV4TX/8lxaxDa/eNozu7onAny6UfN9mRi1RJWj+bZ4pYNf6n84m3mxlAJ8D
-NxieMvZeS71DDbKFpVTfrTq8Vq31NxmE/1OUrNfoD0arKZrse4nO2j9e2g9MHp9L
-TpJ/AchExgFYgdl1bHLEVwxYsoPD8ypThPwU/XfxP56Mo7d4UROhgV5XpGYZFKDx
-wdQ1f2TaOZmmHQ4yddBUoYBS8BImaaYIEVXM0dm/hQLkrNjsvRJ+1jUTQTqDpYLl
-FPSmJL8i5uXUU1RtyKdpN+OZcqC/TwWtSlRPd/WiQIZmb+FwDGzm7/9XYhQ+/vYi
-Dh/uUdJT1YhaeC4zH3ojkRBE2aMUgMpyibCHpQebOEtXZ8vValRX5bc7WNXDfiTs
-vV8FK0M1IAPOhey+gsCyMQLHmDtf1Hfop+7HHn0m/4IrnUJpUhJcjSgeKkqDdU7R
-Hr1wfldNcg/Cw6J6aVzGf70ARay8Ka/e/2hOyAw9K5DHzyv1T40=
-=2vbI
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmskM4IACgkQ17Re0nue
+u2NRhBAAkHZZjF95EDHzsM+yir8qMsOjrfGlg0dkMb/A7q0s+k6UUvLv/yrweSHo
++nKH+hCvXU2CeT4TmZKKf6p1f0Bt/c0OkZqq3vh0NyI35wJAyTuUAwiGfObtkMIj
+zbQOzU4zdozmgd60athiPzg0oUeWbS4q0q7GBElbfVWUkrkTBTu3HiTKRhswhqwL
+6YWnmC4xRkZ7D9tzGtbZcu7tnoJR1QBcxjYIwl2t1mzzkUBCm51/471aHCgM4wQR
+HY036Tw06CRw1DD+ZnrPgRIvkhQOZfufls1fGZ39VUz/UtREoF9Xo9uHCoT5pekR
+yVO9QEMu5NCi4t+AMvicODYvoKyRYfUQaQYGHTGwMLAnOgWbUIiyiB5ju2GPANVh
+MMvB+hOW9jcleUXiWafeLy1hEbMWWU/EyiPUQVAdyu6xvWn608OxO1cEF+jCjP4n
+w5aCAa0u70IogHp85xd1M0CkjyY62ZV6oIdu7jEYr+SJcRRJ+qmdop7uUW5jvvAZ
+kDEvz1Ww8NsetZgyGm5dgBdYOIbGEGG7VECS19WpPWHi0RTh7SKqUx/dKTr9QFJG
+LdZi/uZah5BlrmNJ3ScRqZIG/eQ602WFqnfDAOw/Flm3DVIp8YIcQigLOglfKY9B
+y5U+ewkSC4x4/JpbBmun/ccpUS3PcoX3hi++S+rCK1vmyPhThyg=
+=FrK0
 -----END PGP SIGNATURE-----
