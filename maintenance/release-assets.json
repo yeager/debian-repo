@@ -870,5 +870,13 @@
     "size": 29186616,
     "url": "https://github.com/yeager/swedish-foss-terminology/releases/download/v1.1.4/swedish-foss-terminology_20261217-1_all.deb",
     "sha256": "3b25a48b3e33ec69f3872266bfceaed3aa5e40140ce95bdc1d25ed0f52e59690"
+  },
+  {
+    "repo": "yeager/swedish-tm",
+    "tag": "v1.1.37",
+    "name": "swedish-tm_20261217-2_all.deb",
+    "size": 40047344,
+    "url": "https://github.com/yeager/swedish-tm/releases/download/v1.1.37/swedish-tm_20261217-2_all.deb",
+    "sha256": "f17c5b2a83fbc2aacb251179338bc33da5bd5cfce4b9bea75e06df6bee802476"
   }
 ]
