@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Thu, 17 Dec 2026 20:03:11 +0000
+Date: Thu, 17 Dec 2026 20:45:42 +0000
 MD5Sum:
  d8177cf03aa3ae9c4aa991500c7e0f4e 113834 main/binary-amd64/Packages
  4ea870ad83b015ab292d7573ac0c6a4a 30413 main/binary-amd64/Packages.gz
@@ -56,17 +56,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmskQAAACgkQ17Re0nue
-u2PD0xAA0ZBbKCvjHbQl3TfEPSNJtbWL/Ozx3XhCEN86VEoA9fXoFKWk5SWfFbdq
-mtiWkYdvf3ItPyeEQitOKkhssoXk6qocWUW0iFpQCn1KtehRHlkSGknWd2riykev
-3iBNfMZ3x4M/xhsuna9+6yZBkXAzJCUTC23Br0oQ9Lk+G7djylt3JI5UZv3i1zkh
-YvhOYUmHzeQca2O8wD/htUAv0OKl59y7mGzZMxHUyudo+sSduxgbHmMqtRUCCku1
-5D3h9oZYgZaqWEhWj2EGuW82qeeZo2s4cUoIXIlsVM0xlj5NtAFL1qvElDBgttmE
-YtNk6jXYUJS5MPrZ2iXWT023ZIAGKxV6NO6AzkbczEauuJHStGiRwngbFayfnrxw
-j82T/YgTClJLI2CpUZW9kxFi20qRoc5gXaZeAu6mR+qfrGwdnIG02CXlEb2KQLAT
-jXbkh+jpzubyt8MTA4bbgAQ0fSCBSuL0qt3EpyZvto/SJQwCx5h387oEYO1wCKde
-S3ddJcITb1z+XxlidXenqBQC6bt1N6eBpORXGhFMSHS8ejOGAqwSGguvHJWu9Ynq
-fqJgx66gfzsRaSpNaJpUqGO153mG5MayTi7XSUfYCG+5rEWOobJhi+To5NemyXDo
-FseoB49b18b8K9cDw3QpLs28XbAx7njM2wvgWweBpYM/vbFedrk=
-=QQlX
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmskSfcACgkQ17Re0nue
+u2O0xA/+Mtq8VaMzmifKjIZIT62yAhDam1Xaci9t8px2eJ5Xu39C2WJ1tKN+6TMr
+7JvhuC9Bh2q88CU3Amrw/DDFfmWpx+LF6OYL0Smi+9ttqaqz3XtE65tAod/Bc86n
+6fg7okBOF5qlh8pSx/T2qqmGF+kvhUKDTVQWQFLkou2Yqb4j23Mmpdp0+0GjgFQk
+u5iz0+tuZXxDueu74KTdHNIizL25CKKyytQ2f/QfFI7fJrmv7KcEUOxkA7EgugFu
+RSXLWvml0ZK6Rk9YfsCFbmeUZK+zyoux0RJ9MzvT1GE6Y2pVoblgRGYYrt8nhUPs
+J6ij79mX8OmlJbnwfx+EzIiHx//FnVv+FSJ369Vj+H5b62K2c875+n2zHqd4LXXp
+msltzy2JHfavZ3ScPTRmYJrN/M2XGFRxuAwvL78Y3pxeKsuu/HtfH3S5dIF+2Ppu
+JQta9ZUmjVs1OmOVTIgxIncMzN1jAuryCCC2O4lyuOi77Vm5gjDQgjAcVA4e9aJc
+2c0L4X9emVHllnrXtTpxLUwC7xzKUhNP8sWj51EtUWa5AUte/V1fUzTQwWM69NLK
+aqjCQqYRgMQ5bk9H3Z+nGJuqCbu1eMyCTIaCyXvKvLv8CyT6CjJsQRsLnSfjJdf1
+XbpFKTySJGPl9gttckRhprbA4mJHf4zQHmR5xdyKuV6V3JyxCa0=
+=4d5Q
 -----END PGP SIGNATURE-----
