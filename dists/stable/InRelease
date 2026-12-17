@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Thu, 17 Dec 2026 00:21:44 +0000
+Date: Thu, 17 Dec 2026 06:14:16 +0000
 MD5Sum:
  830de87115e9bcbd6a1df034992f0104 191292 main/binary-amd64/Packages
  d78e53ad47b98090ab614c9c81e744b7 45145 main/binary-amd64/Packages.gz
@@ -62,17 +62,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsjKxkACgkQ17Re0nue
-u2P7ow//Q/LLcsWxYkiYpwBsqwamJwiSGG/nycyf3oyEIs6amsgxVrUonKY7zVRR
-bm11hy//7DjeYMPAbw1UtgDw6GheoUBtO56v1UQz2gwkX+nmpUtsmeLnr0XTqs6y
-ckczhWqbv4zIBfm9/mJ7m4JEl3h2to/OTYEqHvP0yGqBKESJLkRpc2LZLt1V5Nu+
-QrCETR42HnPkvakbh7122LKFP2D2Q91gsZCG9UPtsMlmjFTm3sqQtYJUD8bRjWju
-AwMw6Wo8g1KZL65N7wgYJxLCH1eb0Ob49MIjeB+DPoASWI6XgcTGitTv2jgwmOzF
-ySS/hNji2qpKZrrRiN8IoszcnLUxjbfBLAd3cY1ffZcCfbF1jwgEmQLXNtOMl7Nv
-rZTJFAhk48yxbvaceAqR5rVpJqvFrvdLdLS/0KtAVWAAzN4M5THHPSYMLBxmc9Dt
-zKMHmWzSntbHxFsUAcUjwm0jQDmDtf/rpwF4TnOnHkdYbAnGORwggXfwBANzoc9X
-bKYSQ6jWEEy5env3uD7qKvmyL+FN6N6GaPbRNRVJ/ATPSeTcMJ+EJG74gMkh++ZM
-Sk9qrtHJ9KEUVdI4zcSiNcnJPvBIK195bmxARa5DkFvVsPVfdN7DE5uhbaJIYsFc
-uDwRH17f/yBnXtR/WRJo+Ul6jveA6cSecsNagikS2rKmE9pi8nk=
-=zOxY
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsjfbgACgkQ17Re0nue
+u2NuFQ//TiBvQdfzrMP8VAbTqo0DWjGuENAzEoMuuQR7KLYph51NCth/WmevqE/x
+HZMhc8mn29ca+CzaPwhWv+L0h7WQ74UaqKmZ51+Pjv1dTXy1zYfYWoBYsYholIvE
+pVvHiZwRDK+Azi41i9Uh1IRGeXFKZA8uZDLgXnmb089Fy3Yz54EL+DNsq938y5Qy
+kO5DmrCymGe+q33elupU404pQWigzPwG2sn2xrIQBAtCB/FMU7/HOmuKHPoylExq
+PQUDm/ykjh/NFFFAgtYngXrjU4NV4UNfkQ30N9vinnBnaVy+acPqsmICToZlkV7U
+fOVoWtiugvVGswPQFWQ4VlSZahN6CJ8CBESYpkwbHFmQ3NmBA+2HHDVL83CfKpXl
+LQrreiU39q4AIPFwuwbqz7dlCZ7OUMjkqNOjf6pLyy6NLssmLHUKmlR/6QQ5o92M
+gKRP3lZ+GTt9VrwnT785Sz84d5MK3fZdQn0RA2B3s10KCStYVG5FlApSS8dm4lOB
+PQLSk4Qvup7WqEykZShns6AikUAdEumvDB0m6LKaqNkEXy8X46GyraHahuSJMY3b
+VVDXyIBh0G4tn24moeqv+t5Ffu95FbR86A5D/V+Z6EOTDH40lHikSXzzFHBgIWbU
+rzDgAp9A/VgJmCti4fHLUmUj7NmskgQkSa0c2c8dMkinHrYYUZE=
+=4JP2
 -----END PGP SIGNATURE-----
