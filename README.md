@@ -78,32 +78,17 @@ sudo apt install ubuntu-start ubuntu-l10n wifi-analyzer apt-changelog-viewer
   generated artifact before publishing; larger package archives need a separate
   package host.
 
-## Svenska språkverktyg
+## Swedish language tools
 
-The following packages are available for direct download. They are built from
-the repaired upstream sources and work on any architecture with Python 3.10+:
+```bash
+sudo apt install ordverk svlang hunspell-sv aspell-sv swedish-tm swedish-foss-terminology po-translate
+```
 
-| Package | Version | Download |
-| --- | --- | --- |
-| svlang | 0.3.0-1 | [DEB](https://yeager.github.io/debian-repo/pool/main/s/svlang/svlang_0.3.0-1_all.deb) |
-| hunspell-sv | 3:2026.12.05-1 | [DEB](https://yeager.github.io/debian-repo/pool/main/h/hunspell-sv/hunspell-sv_2026.12.05-1_all.deb) |
-| swedish-tm | 20260918-1 | [DEB](https://yeager.github.io/debian-repo/pool/main/s/swedish-tm/swedish-tm_20260918-1_all.deb) |
-| swedish-foss-terminology | 20260918-1 | [DEB](https://yeager.github.io/debian-repo/pool/main/s/swedish-foss-terminology/swedish-foss-terminology_20260918-1_all.deb) |
-| po-translate | 1.6.1 | [DEB](https://yeager.github.io/debian-repo/pool/main/p/po-translate/po-translate_1.6.1_all.deb) |
+The mirror keeps the newest version of each package per architecture.
+Imports compare package metadata using native version ordering and remove
+superseded release pins. Upstream GitHub release assets are unaffected.
+See [the active release manifest](maintenance/release-assets.json) for pinned downloads.
 
-Install a downloaded package with `sudo apt install ./PACKAGE_FILE.deb`.
-The translation memory and terminology data are installed under
-`/usr/share/swedish-tm/` and `/usr/share/swedish-foss-terminology/` respectively.
-The svlang package includes both lexicons and fixes false unknown-word reports
-for words that are absent from the frequency list but present in a lexicon.
-
-Source commits and package SHA-256 checksums are recorded in
-[`maintenance/swedish-tools-20260918.json`](maintenance/swedish-tools-20260918.json).
-The [shared RPM/DEB build recipe](https://github.com/yeager/rpm-repo/blob/main/packaging/build-swedish-tools.py)
-pins and verifies the source files before building both package formats.
-
-`po-translate` 1.6.1 bevarar pluralformer och lämnar katalogen oförändrad när
-en översättningstjänst misslyckas eller ändrar platshållare.
 ## Install OBD2 Viewer
 
 OBD2 Viewer 0.3.0 is a GTK 4 OBD-II diagnostic viewer with a local demo mode, Swedish translations, vehicle records, and scan history. Install it after setting up the repository:

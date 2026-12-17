@@ -71,6 +71,7 @@ for path in deb_paths:
 imported = 0
 verified = 0
 asset_identities = set()
+pinned_names = {}
 skipped_conflicts = []
 for asset in ASSETS:
     name = asset["name"]
@@ -90,6 +91,7 @@ for asset in ASSETS:
         raise ValueError(f"SHA-256 mismatch for {asset['repo']}:{name}")
     identity = metadata(temp)
     asset_identities.add(identity)
+    pinned_names.setdefault(identity, set()).add(name)
     old = existing.get(identity)
     if old:
         if sha256(old) != sha256(temp):
@@ -113,10 +115,53 @@ for asset in ASSETS:
     existing[identity] = target
     imported += 1
 
+# Preserve each architecture, including Architecture: all, independently.
+def newer(left, right):
+    result = subprocess.run(["dpkg", "--compare-versions", left, "gt", right])
+    if result.returncode not in (0, 1):
+        result.check_returncode()
+    return result.returncode == 0
+
+latest = {}
+for package, version, arch in existing:
+    key = package, arch
+    if key not in latest or newer(version, latest[key]):
+        latest[key] = version
+
+retired = set()
+for identity, path in list(existing.items()):
+    package, version, arch = identity
+    if newer(latest[package, arch], version):
+        print(f"Retiring {path.name}")
+        retired.update(pinned_names.get(identity, ()))
+        asset_identities.discard(identity)
+        path.unlink()
+        del existing[identity]
+
+# Differing legacy builds may also exist beside the old flat index.
+for path in deb_paths:
+    if path.is_relative_to(POOL) or not path.exists():
+        continue
+    package, version, arch = metadata(path)
+    if newer(latest[package, arch], version):
+        path.unlink()
+
+if retired:
+    remaining = [asset for asset in ASSETS if asset["name"] not in retired]
+    (ROOT / "maintenance/release-assets.json").write_text(
+        json.dumps(remaining, indent=2, ensure_ascii=False) + "\n"
+    )
+
 for arch in ("amd64", "arm64"):
     index_dir = ROOT / "dists/stable/main" / f"binary-{arch}"
     index_dir.mkdir(parents=True, exist_ok=True)
     all_packages = subprocess.check_output(["dpkg-scanpackages", "--multiversion", "pool", "/dev/null"], cwd=ROOT, text=True)
+    if arch == "amd64":
+        # The flat repository includes all architectures.
+        (ROOT / "Packages").write_text(all_packages)
+        for suffix, tool in (("gz", ["gzip", "-n"]), ("xz", ["xz"])):
+            with (ROOT / f"Packages.{suffix}").open("wb") as stream:
+                subprocess.run(tool + ["-9c", str(ROOT / "Packages")], stdout=stream, check=True)
     package_stanzas = []
     indexed_identities = set()
     for stanza in all_packages.split("\n\n"):

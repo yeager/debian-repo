@@ -69,6 +69,17 @@ jobs:
           actual=$(gpg --batch --with-colons --list-secret-keys "$EXPECTED_FINGERPRINT" | awk -F: '$1 == "fpr" { print $10; exit }')
           test "$actual" = "$EXPECTED_FINGERPRINT" || { echo "Signing key fingerprint mismatch" >&2; exit 1; }
           sed -i 's/^Architectures: amd64$/Architectures: amd64 arm64/' generate_release.sh
+          {
+            echo "Date: $(LC_ALL=C date -Ru)"
+            echo "SHA256:"
+            for file in Packages Packages.gz Packages.xz; do
+              printf ' %s %s %s\n' "$(sha256sum "$file" | cut -d' ' -f1)" "$(stat -c %s "$file")" "$file"
+            done
+          } > Release
+          gpg --batch --yes --local-user "$EXPECTED_FINGERPRINT" --clearsign --output InRelease Release
+          gpg --batch --yes --local-user "$EXPECTED_FINGERPRINT" --armor --detach-sign --output Release.gpg Release
+          gpg --batch --verify InRelease
+          gpg --batch --verify Release.gpg Release
           bash generate_release.sh > dists/stable/Release
           gpg --batch --yes --local-user "$EXPECTED_FINGERPRINT" --clearsign --output dists/stable/InRelease dists/stable/Release
           gpg --batch --yes --local-user "$EXPECTED_FINGERPRINT" --armor --detach-sign --output dists/stable/Release.gpg dists/stable/Release
@@ -80,7 +91,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add pool dists/stable generate_release.sh
+          git add pool dists/stable generate_release.sh Packages Packages.gz Packages.xz Release InRelease Release.gpg
+          git add -u -- ':(top,glob)*.deb'
+          git add maintenance/release-assets.json
           if git diff --cached --quiet; then
             echo "No repository changes to publish."
             exit 0

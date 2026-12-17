@@ -1,30 +1,6 @@
 [
   {
     "repo": "yeager/apt-changelog-viewer",
-    "tag": "v0.1.5",
-    "name": "apt-changelog-viewer_0.1.5-1_all.deb",
-    "size": 11606,
-    "url": "https://github.com/yeager/apt-changelog-viewer/releases/download/v0.1.5/apt-changelog-viewer_0.1.5-1_all.deb",
-    "sha256": "e65172c4444bd1049f8b5f1b7f7bc56239dad8f03f8e43e2e94951b408a8059c"
-  },
-  {
-    "repo": "yeager/apt-changelog-viewer",
-    "tag": "v0.1.6",
-    "name": "apt-changelog-viewer_0.1.6-1_all.deb",
-    "size": 11688,
-    "url": "https://github.com/yeager/apt-changelog-viewer/releases/download/v0.1.6/apt-changelog-viewer_0.1.6-1_all.deb",
-    "sha256": "eb089719e5ee28fd6734bbed8b86b53b599852b8c4aca3d0e3c3709cade38213"
-  },
-  {
-    "repo": "yeager/apt-changelog-viewer",
-    "tag": "v0.1.7",
-    "name": "apt-changelog-viewer_0.1.7-1_all.deb",
-    "size": 11822,
-    "url": "https://github.com/yeager/apt-changelog-viewer/releases/download/v0.1.7/apt-changelog-viewer_0.1.7-1_all.deb",
-    "sha256": "5bfcd7f70f570e66bfeca55df52ac932133cb0935892b20372f8c7c625c21274"
-  },
-  {
-    "repo": "yeager/apt-changelog-viewer",
     "tag": "v0.1.8",
     "name": "apt-changelog-viewer_0.1.8-1_all.deb",
     "size": 12038,
@@ -56,36 +32,12 @@
     "sha256": "2c1ef95ff431f4ca1feb50a7e8c029b4de8926d3946e46231b81b71dbf81c8e4"
   },
   {
-    "repo": "yeager/bildschema",
-    "tag": "v0.3.5",
-    "name": "bildschema_0.3.5-1_all.deb",
-    "size": 224190,
-    "url": "https://github.com/yeager/bildschema/releases/download/v0.3.5/bildschema_0.3.5-1_all.deb",
-    "sha256": "a99f2dddf59c3d24c7da5899ec537d7a16bd3e0026f246ec81b9c0225864f273"
-  },
-  {
-    "repo": "yeager/bildstod",
-    "tag": "main",
-    "name": "bildstod_0.4.5-1_all.deb",
-    "size": 29034,
-    "url": "https://github.com/yeager/bildstod/releases/download/main/bildstod_0.4.5-1_all.deb",
-    "sha256": "5347400e33fba1e2ca68742d588886936c61062dd93aca6b7b25604cea35b058"
-  },
-  {
     "repo": "yeager/cert-watch",
     "tag": "v0.1.4",
     "name": "cert-watch_0.1.4-1_all.deb",
     "size": 9886,
     "url": "https://github.com/yeager/cert-watch/releases/download/v0.1.4/cert-watch_0.1.4-1_all.deb",
     "sha256": "44510c4fd306ac55646597532b8e3c5dd5e8d35d4a2edb13a7d55679dca04e35"
-  },
-  {
-    "repo": "yeager/cldr-viewer",
-    "tag": "v0.1.4",
-    "name": "cldr-viewer_0.1.4_all.deb",
-    "size": 10614,
-    "url": "https://github.com/yeager/cldr-viewer/releases/download/v0.1.4/cldr-viewer_0.1.4_all.deb",
-    "sha256": "8e9052b2a8d56ce5e9a9cefa3f06dcffd9abd2d4ad91cb7568e2162299df08cc"
   },
   {
     "repo": "yeager/commonvoice-status",
@@ -112,44 +64,12 @@
     "sha256": "768bef20cee9ec6332fbed429a5c3e38f45c813fa839c1a68f5ed5a2912f6206"
   },
   {
-    "repo": "yeager/desktop-editor",
-    "tag": "v0.1.2",
-    "name": "desktop-editor_0.1.2-1_all.deb",
-    "size": 13572,
-    "url": "https://github.com/yeager/desktop-editor/releases/download/v0.1.2/desktop-editor_0.1.2-1_all.deb",
-    "sha256": "31d0beb0205e5af19980bf759245e3b41983fcdba270e23dfbc337852a818e6c"
-  },
-  {
-    "repo": "yeager/elementary-l10n",
-    "tag": "v0.1.2",
-    "name": "elementary-l10n_0.1.2-1_all.deb",
-    "size": 14950,
-    "url": "https://github.com/yeager/elementary-l10n/releases/download/v0.1.2/elementary-l10n_0.1.2-1_all.deb",
-    "sha256": "0cb829f179b05d625a65ff4df82c8c3d27bacce9ac5d0d67521b3de728795abd"
-  },
-  {
     "repo": "yeager/fedora-l10n",
     "tag": "v0.2.10",
     "name": "fedora-l10n_0.2.10-1_all.deb",
     "size": 14540,
     "url": "https://github.com/yeager/fedora-l10n/releases/download/v0.2.10/fedora-l10n_0.2.10-1_all.deb",
     "sha256": "6a5454454a123043564d9725f606004d448d96631addb03e7c6291e080da58ca"
-  },
-  {
-    "repo": "yeager/firestaff",
-    "tag": "v3.0.421",
-    "name": "firestaff_3.0.421_amd64.deb",
-    "size": 67696902,
-    "url": "https://github.com/yeager/firestaff/releases/download/v3.0.421/firestaff_3.0.421_amd64.deb",
-    "sha256": "bca48362efc53c601c3e31499e417c106f5136c8e396db03e7167e965397ad40"
-  },
-  {
-    "repo": "yeager/firestaff",
-    "tag": "v3.0.421",
-    "name": "firestaff_3.0.421_arm64.deb",
-    "size": 65622934,
-    "url": "https://github.com/yeager/firestaff/releases/download/v3.0.421/firestaff_3.0.421_arm64.deb",
-    "sha256": "b4afbf5cdcfe1cd4d04f242b758fcd07f959167826171996ff840dedb24baee6"
   },
   {
     "repo": "yeager/firestaff",
@@ -176,22 +96,6 @@
     "sha256": "c73eb459feda49bd221a4b614459475fd2b0993cd186914f842d4a7d8d7afeb9"
   },
   {
-    "repo": "yeager/font-preview",
-    "tag": "v0.1.2",
-    "name": "font-preview_0.1.2-1_all.deb",
-    "size": 11818,
-    "url": "https://github.com/yeager/font-preview/releases/download/v0.1.2/font-preview_0.1.2-1_all.deb",
-    "sha256": "582f27378f2a0e0d1eae7ec60a3646a90eb2ef0207e5beae8bbbda794c694585"
-  },
-  {
-    "repo": "yeager/github-l10n",
-    "tag": "v0.2.0",
-    "name": "github-l10n_0.2.0_all.deb",
-    "size": 11628,
-    "url": "https://github.com/yeager/github-l10n/releases/download/v0.2.0/github-l10n_0.2.0_all.deb",
-    "sha256": "fa47ce1f843b5d988f1bd80e51042782e3803418ff915bdfd671411981796e98"
-  },
-  {
     "repo": "yeager/gnome-cloud-sync",
     "tag": "v0.4.2",
     "name": "ubuntu-cloud-sync_0.4.2_all.deb",
@@ -206,22 +110,6 @@
     "size": 18584,
     "url": "https://github.com/yeager/ha-l10n/releases/download/v0.2.5/ha-l10n_0.2.5_all.deb",
     "sha256": "59ca2915f229992dd85090dc5d9860915cc5fb2ae26232bf1acdfafc5a8e9da4"
-  },
-  {
-    "repo": "yeager/hardware",
-    "tag": "v0.2.1",
-    "name": "hardware_0.2.1-1_all.deb",
-    "size": 296830,
-    "url": "https://github.com/yeager/hardware/releases/download/v0.2.1/hardware_0.2.1-1_all.deb",
-    "sha256": "54183d92cb50de9a850720dfb56bfa6e8ac3dff4c7a684d9d41b735bfdf3852c"
-  },
-  {
-    "repo": "yeager/iphone-import",
-    "tag": "v0.1.0",
-    "name": "iphone-import_0.1.0_all.deb",
-    "size": 18288,
-    "url": "https://github.com/yeager/iphone-import/releases/download/v0.1.0/iphone-import_0.1.0_all.deb",
-    "sha256": "0861970a90e0285cb4e76952825828fc41c247e8eabd741fd891ba1a435d1e7f"
   },
   {
     "repo": "yeager/iphone-import",
@@ -240,68 +128,12 @@
     "sha256": "9b5a95d4af5ec17d9d68b3ab00841e4ab0c5c0fc0c3768de128b40268f2f5bc0"
   },
   {
-    "repo": "yeager/l10n-glossary",
-    "tag": "v0.1.2",
-    "name": "l10n-glossary_0.1.2-1_all.deb",
-    "size": 14582,
-    "url": "https://github.com/yeager/l10n-glossary/releases/download/v0.1.2/l10n-glossary_0.1.2-1_all.deb",
-    "sha256": "25473ac9dcbbf1d412817efbd2f3942f90493e3f38a52f5c335f207a5bdb2a3c"
-  },
-  {
-    "repo": "yeager/l10n-lint",
-    "tag": "v1.23.31",
-    "name": "l10n-lint_1.23.31-1_all.deb",
-    "size": 73350,
-    "url": "https://github.com/yeager/l10n-lint/releases/download/v1.23.31/l10n-lint_1.23.31-1_all.deb",
-    "sha256": "744116af175f46ca7244d944d2854d7b43c604fab83004ffc2a037c2ab900949"
-  },
-  {
-    "repo": "yeager/l10n-lint",
-    "tag": "v1.23.32",
-    "name": "l10n-lint_1.23.32-1_all.deb",
-    "size": 73492,
-    "url": "https://github.com/yeager/l10n-lint/releases/download/v1.23.32/l10n-lint_1.23.32-1_all.deb",
-    "sha256": "f8b6114e6ac996b4faa31d6c838716d88c2d45f2ce7f9198069bfc59e15874f2"
-  },
-  {
-    "repo": "yeager/l10n-lint",
-    "tag": "v1.23.34",
-    "name": "l10n-lint_1.23.34-1_all.deb",
-    "size": 74530,
-    "url": "https://github.com/yeager/l10n-lint/releases/download/v1.23.34/l10n-lint_1.23.34-1_all.deb",
-    "sha256": "c3c162d0ea1dc74b34c7710c97bfc188fb703344c329a8d3e476baa720b1d377"
-  },
-  {
-    "repo": "yeager/l10n-preview",
-    "tag": "v0.1.2",
-    "name": "l10n-preview_0.1.2-1_all.deb",
-    "size": 9344,
-    "url": "https://github.com/yeager/l10n-preview/releases/download/v0.1.2/l10n-preview_0.1.2-1_all.deb",
-    "sha256": "a9038cd1e4a5388ff77547e8e62b4f6de66242ec04ce71be102a2d9b04e4cd85"
-  },
-  {
-    "repo": "yeager/langpack-inspector",
-    "tag": "v0.1.2",
-    "name": "langpack-inspector_0.1.2-1_all.deb",
-    "size": 12546,
-    "url": "https://github.com/yeager/langpack-inspector/releases/download/v0.1.2/langpack-inspector_0.1.2-1_all.deb",
-    "sha256": "ea4aeb8738ab1e44464686d692bb3a8b9c178d4a1bcd71c3318076609525d516"
-  },
-  {
     "repo": "yeager/levande-screensaver",
     "tag": "v0.1.0",
     "name": "levande-screensaver_0.1.0_all.deb",
     "size": 5109614,
     "url": "https://github.com/yeager/levande-screensaver/releases/download/v0.1.0/levande-screensaver_0.1.0_all.deb",
     "sha256": "310ee80c6c8f48e26e0e1a79a71ff15cc35fdc1852a7177b43dd1dec9500a948"
-  },
-  {
-    "repo": "yeager/libretranslate-gui",
-    "tag": "v0.1.5",
-    "name": "libretranslate-gui_0.1.5_all.deb",
-    "size": 9462,
-    "url": "https://github.com/yeager/libretranslate-gui/releases/download/v0.1.5/libretranslate-gui_0.1.5_all.deb",
-    "sha256": "8d17edae6e007af9b0f658040412515415440d9dbdd02e6f759ac08785a7b47f"
   },
   {
     "repo": "yeager/libvisio-ng",
@@ -318,22 +150,6 @@
     "size": 619898,
     "url": "https://github.com/yeager/linguaedit/releases/download/v1.8.20/linguaedit_1.8.20_all.deb",
     "sha256": "7ba036d8df6b9c6cb1a7718260318687a62f6f85a97b1c035795171234d52496"
-  },
-  {
-    "repo": "yeager/locale-tester",
-    "tag": "v0.1.2",
-    "name": "locale-tester_0.1.2-1_all.deb",
-    "size": 9740,
-    "url": "https://github.com/yeager/locale-tester/releases/download/v0.1.2/locale-tester_0.1.2-1_all.deb",
-    "sha256": "95758d3afdeb5cecf8c2c5eaeb2ec6c6728dd1d4f5f3e6785eb59a90ea3813ea"
-  },
-  {
-    "repo": "yeager/log-viewer",
-    "tag": "v0.1.4",
-    "name": "log-viewer_0.1.4-1_all.deb",
-    "size": 8904,
-    "url": "https://github.com/yeager/log-viewer/releases/download/v0.1.4/log-viewer_0.1.4-1_all.deb",
-    "sha256": "31669da6415e9ea777f2b8d982e2550eb9224167c2e2a813d93ca1857bcbe6fe"
   },
   {
     "repo": "yeager/makebread",
@@ -360,14 +176,6 @@
     "sha256": "fb29ca2208360784f0adfa7c14251898a6092ada930ab48c79230c55ce422cca"
   },
   {
-    "repo": "yeager/obd2-viewer",
-    "tag": "v0.2.4",
-    "name": "obd2-viewer_0.2.4-1_all.deb",
-    "size": 22746,
-    "url": "https://github.com/yeager/obd2-viewer/releases/download/v0.2.4/obd2-viewer_0.2.4-1_all.deb",
-    "sha256": "01119450c00a357448ad75a7c17fbda40e8c38ab7f87d6cd7a5e2952262237bc"
-  },
-  {
     "repo": "yeager/OpenCaptive",
     "tag": "v1.1.127",
     "name": "opencaptive_1.1.127_amd64.deb",
@@ -384,52 +192,12 @@
     "sha256": "9d69f8338e228ff3f4e7a9a92f34c3cb98ddfe85462dfddd8e45fadb3a5361d5"
   },
   {
-    "repo": "yeager/ordverk",
-    "tag": "v0.4",
-    "name": "ordverk_0.4-1_all.deb",
-    "size": 1125152,
-    "url": "https://github.com/yeager/ordverk/releases/download/v0.4/ordverk_0.4-1_all.deb",
-    "sha256": "af16c5d485a3484f31e0f98fc349a134019d6322e2a2ed0581d2bd35598e71db"
-  },
-  {
-    "repo": "yeager/pcap-viewer",
-    "tag": "v0.2.7",
-    "name": "packetlens_0.2.7-1_all.deb",
-    "size": 37254,
-    "url": "https://github.com/yeager/pcap-viewer/releases/download/v0.2.7/packetlens_0.2.7-1_all.deb",
-    "sha256": "a658384b0d38819fff6ff379d1e83df351c18ced5c93629dd9f9d7234a876394"
-  },
-  {
-    "repo": "yeager/pcap-viewer",
-    "tag": "v0.2.8",
-    "name": "packetlens_0.2.8-1_all.deb",
-    "size": 49966,
-    "url": "https://github.com/yeager/pcap-viewer/releases/download/v0.2.8/packetlens_0.2.8-1_all.deb",
-    "sha256": "8df74541d1dfd4e0dcf965871287797c795b25f9204d91e518f0937d86871b33"
-  },
-  {
-    "repo": "yeager/pecsbrada",
-    "tag": "v0.3.5",
-    "name": "pecsbrada_0.3.5-1_all.deb",
-    "size": 225526,
-    "url": "https://github.com/yeager/pecsbrada/releases/download/v0.3.5/pecsbrada_0.3.5-1_all.deb",
-    "sha256": "9902596dd71f901cabb2dc81552f56b37dc45d13c41d2f916b956cefa9e0604d"
-  },
-  {
     "repo": "yeager/po-diff",
     "tag": "v1.0.1",
     "name": "po-diff_1.0.1-1_all.deb",
     "size": 12396,
     "url": "https://github.com/yeager/po-diff/releases/download/v1.0.1/po-diff_1.0.1-1_all.deb",
     "sha256": "afed02662eba62373ad908281c2ba623733f50bcaba3d411e6154de35a5a822c"
-  },
-  {
-    "repo": "yeager/po-translate",
-    "tag": "v1.6.2",
-    "name": "po-translate_1.6.2-1_all.deb",
-    "size": 15786,
-    "url": "https://github.com/yeager/po-translate/releases/download/v1.6.2/po-translate_1.6.2-1_all.deb",
-    "sha256": "3c9cea081f0aabeb077a08f9ba684620bd372e9d33a2ef1d2efdce6855b81715"
   },
   {
     "repo": "yeager/process-explorer",
@@ -464,14 +232,6 @@
     "sha256": "95150ae2c82c2169b19973303a38732625f7372b9fc7a3f2dcade9651de9e676"
   },
   {
-    "repo": "yeager/rutinkompis",
-    "tag": "v0.3.5",
-    "name": "rutinkompis_0.3.5-1_all.deb",
-    "size": 224390,
-    "url": "https://github.com/yeager/rutinkompis/releases/download/v0.3.5/rutinkompis_0.3.5-1_all.deb",
-    "sha256": "50b6038013ae78dd9f35734135548c78f8192f2540bcd4aa629e5691d429918f"
-  },
-  {
     "repo": "yeager/signal-lantern",
     "tag": "v0.1.0",
     "name": "signal-lantern_0.1.0-1_all.deb",
@@ -480,52 +240,12 @@
     "sha256": "c07ced80e94cd521673fdf7d65c79f132696629ec3b38d098e1a365b3b2e370e"
   },
   {
-    "repo": "yeager/snap-l10n",
-    "tag": "v0.1.2",
-    "name": "snap-l10n_0.1.2-1_all.deb",
-    "size": 12064,
-    "url": "https://github.com/yeager/snap-l10n/releases/download/v0.1.2/snap-l10n_0.1.2-1_all.deb",
-    "sha256": "177535f939e0315937f02982b42ad9da041e0442c31b5b11777e3f0106b5165f"
-  },
-  {
-    "repo": "yeager/svlang",
-    "tag": "v0.2.23",
-    "name": "svlang_0.2.23-1_all.deb",
-    "size": 841838,
-    "url": "https://github.com/yeager/svlang/releases/download/v0.2.23/svlang_0.2.23-1_all.deb",
-    "sha256": "ea0fbf335d5f9f0895fe8d6ff7f2e02dba35b616eb11d9915f7f4788803a3a9e"
-  },
-  {
-    "repo": "yeager/svlang",
-    "tag": "v0.2.24",
-    "name": "svlang_0.2.24-1_all.deb",
-    "size": 841956,
-    "url": "https://github.com/yeager/svlang/releases/download/v0.2.24/svlang_0.2.24-1_all.deb",
-    "sha256": "619534b7a2c3fd734397bc7864932358c5b2306f6ede2e7b48d9291f3cd47e85"
-  },
-  {
-    "repo": "yeager/svlang",
-    "tag": "v0.3.0",
-    "name": "svlang_0.3.0-1_all.deb",
-    "size": 843900,
-    "url": "https://github.com/yeager/svlang/releases/download/v0.3.0/svlang_0.3.0-1_all.deb",
-    "sha256": "2aad2020a682272ba930543f7d30582cb10b3511af0811d7ad9111c3b89aa780"
-  },
-  {
     "repo": "yeager/tidskollen",
     "tag": "v0.2.5",
     "name": "tidskollen_0.2.5-1_all.deb",
     "size": 10880,
     "url": "https://github.com/yeager/tidskollen/releases/download/v0.2.5/tidskollen_0.2.5-1_all.deb",
     "sha256": "629dc1f84e374a76345658b6e08dd37d87846d2a49006a4853a666282f105682"
-  },
-  {
-    "repo": "yeager/tm-manager",
-    "tag": "v0.1.2",
-    "name": "tm-manager_0.1.2-1_all.deb",
-    "size": 13932,
-    "url": "https://github.com/yeager/tm-manager/releases/download/v0.1.2/tm-manager_0.1.2-1_all.deb",
-    "sha256": "e194e9d85b2985cba6d1f6756a6fc75f80a17929b41df3a85a806e7d1686ef8b"
   },
   {
     "repo": "yeager/tp-lint",
@@ -545,83 +265,11 @@
   },
   {
     "repo": "yeager/ubuntu-l10n",
-    "tag": "v0.3.11",
-    "name": "ubuntu-l10n_0.3.11-1_all.deb",
-    "size": 19546,
-    "url": "https://github.com/yeager/ubuntu-l10n/releases/download/v0.3.11/ubuntu-l10n_0.3.11-1_all.deb",
-    "sha256": "4fce7934c6f57441bd3f88b270b711c29a9a79481b28795d389c2699fc61df23"
-  },
-  {
-    "repo": "yeager/ubuntu-l10n",
-    "tag": "v0.3.12",
-    "name": "ubuntu-l10n_0.3.12-1_all.deb",
-    "size": 20140,
-    "url": "https://github.com/yeager/ubuntu-l10n/releases/download/v0.3.12/ubuntu-l10n_0.3.12-1_all.deb",
-    "sha256": "810ecaa3c9a1577213e57ddb5e23bc79b1628b24e9d9f20d6e80cefc818cd830"
-  },
-  {
-    "repo": "yeager/ubuntu-l10n",
-    "tag": "v0.3.13",
-    "name": "ubuntu-l10n_0.3.13-1_all.deb",
-    "size": 20540,
-    "url": "https://github.com/yeager/ubuntu-l10n/releases/download/v0.3.13/ubuntu-l10n_0.3.13-1_all.deb",
-    "sha256": "a67e0a514c4804524e872889be3ce90d5f1e584ac539eeb1629ae423829d50e1"
-  },
-  {
-    "repo": "yeager/ubuntu-l10n",
-    "tag": "v0.3.14",
-    "name": "ubuntu-l10n_0.3.14-1_all.deb",
-    "size": 20784,
-    "url": "https://github.com/yeager/ubuntu-l10n/releases/download/v0.3.14/ubuntu-l10n_0.3.14-1_all.deb",
-    "sha256": "57fb30fd4249424fb06b5f6b0b19c6b33ddbf16c0d38c29cd2a71c430afb6e8e"
-  },
-  {
-    "repo": "yeager/ubuntu-l10n",
-    "tag": "v0.3.15",
-    "name": "ubuntu-l10n_0.3.15-1_all.deb",
-    "size": 20840,
-    "url": "https://github.com/yeager/ubuntu-l10n/releases/download/v0.3.15/ubuntu-l10n_0.3.15-1_all.deb",
-    "sha256": "9bf5eccd7bf00c43eb77ad8e7c0d9af3655cb6eaeb516bd99931d3dadad6d3c8"
-  },
-  {
-    "repo": "yeager/ubuntu-l10n",
     "tag": "v0.3.16",
     "name": "ubuntu-l10n_0.3.16-1_all.deb",
     "size": 21040,
     "url": "https://github.com/yeager/ubuntu-l10n/releases/download/v0.3.16/ubuntu-l10n_0.3.16-1_all.deb",
     "sha256": "b28dc117d595d1cf2d1d14f976b52f8db5d5bc505a1577edf818744e1dfeac76"
-  },
-  {
-    "repo": "yeager/ubuntu-start",
-    "tag": "v0.3.45",
-    "name": "ubuntu-start_0.3.45-1_all.deb",
-    "size": 383738,
-    "url": "https://github.com/yeager/ubuntu-start/releases/download/v0.3.45/ubuntu-start_0.3.45-1_all.deb",
-    "sha256": "08ea10bbeeeb399a2bda4bfe1aa75d85b51b168d3b327cec8ae8272b79d3141b"
-  },
-  {
-    "repo": "yeager/ubuntu-start",
-    "tag": "v0.3.54",
-    "name": "ubuntu-start_0.3.54-1_all.deb",
-    "size": 386220,
-    "url": "https://github.com/yeager/ubuntu-start/releases/download/v0.3.54/ubuntu-start_0.3.54-1_all.deb",
-    "sha256": "e6d41592aac51ba4361b2ceb4d3f53d775eacf77ee7a4e9b73c778341570bb9b"
-  },
-  {
-    "repo": "yeager/ubuntu-start",
-    "tag": "v0.3.56",
-    "name": "ubuntu-start_0.3.56-1_all.deb",
-    "size": 387480,
-    "url": "https://github.com/yeager/ubuntu-start/releases/download/v0.3.56/ubuntu-start_0.3.56-1_all.deb",
-    "sha256": "daa6d1d9cdda194f4d68e8f8d6b09b54bbc3f2f0cf828b6b37c037caf64af0b8"
-  },
-  {
-    "repo": "yeager/ubuntu-start",
-    "tag": "v0.3.57",
-    "name": "ubuntu-start_0.3.57-1_all.deb",
-    "size": 387696,
-    "url": "https://github.com/yeager/ubuntu-start/releases/download/v0.3.57/ubuntu-start_0.3.57-1_all.deb",
-    "sha256": "7f615afe03a9f5a6571545e3609b38700434575fb3ef67f1f1889e8c3d85baac"
   },
   {
     "repo": "yeager/ubuntu-start",
@@ -638,46 +286,6 @@
     "size": 56584,
     "url": "https://github.com/yeager/vsdview/releases/download/v0.6.3/vsdview_0.6.3-1_all.deb",
     "sha256": "ab9f04275d44fc5d9c8c5f083a77f6bc1b92194d3168edd924e17c197f64b8c0"
-  },
-  {
-    "repo": "yeager/wifi-analyzer",
-    "tag": "v0.1.32",
-    "name": "wifi-analyzer_0.1.32_all.deb",
-    "size": 268208,
-    "url": "https://github.com/yeager/wifi-analyzer/releases/download/v0.1.32/wifi-analyzer_0.1.32_all.deb",
-    "sha256": "92efc61c12764e95d48685bf06056c42ab90e107dcab1c93b54b331f16297cf1"
-  },
-  {
-    "repo": "yeager/wifi-analyzer",
-    "tag": "v0.1.33",
-    "name": "wifi-analyzer_0.1.33_all.deb",
-    "size": 269528,
-    "url": "https://github.com/yeager/wifi-analyzer/releases/download/v0.1.33/wifi-analyzer_0.1.33_all.deb",
-    "sha256": "ddfa410eabf5b4275047600bdc29acba323bf01b34024194c8694a6cb5aef1f4"
-  },
-  {
-    "repo": "yeager/wifi-analyzer",
-    "tag": "v0.1.34",
-    "name": "wifi-analyzer_0.1.34_all.deb",
-    "size": 270096,
-    "url": "https://github.com/yeager/wifi-analyzer/releases/download/v0.1.34/wifi-analyzer_0.1.34_all.deb",
-    "sha256": "ee2a963fc69e47ed340ed6aa65d2965f2ebfd775fe73ce8f3bf14f22b474f345"
-  },
-  {
-    "repo": "yeager/wifi-analyzer",
-    "tag": "v0.1.35",
-    "name": "wifi-analyzer_0.1.35_all.deb",
-    "size": 270428,
-    "url": "https://github.com/yeager/wifi-analyzer/releases/download/v0.1.35/wifi-analyzer_0.1.35_all.deb",
-    "sha256": "80b04c354eaae6ce7827f7a8a88709e11354e8ceca702b61f4eac8b9276bbd26"
-  },
-  {
-    "repo": "yeager/wifi-analyzer",
-    "tag": "v0.1.36",
-    "name": "wifi-analyzer_0.1.36_all.deb",
-    "size": 270560,
-    "url": "https://github.com/yeager/wifi-analyzer/releases/download/v0.1.36/wifi-analyzer_0.1.36_all.deb",
-    "sha256": "d2abab99288a6567f9ce42636d50705eebc584d5e4604483fe582c330a547993"
   },
   {
     "repo": "yeager/wifi-analyzer",
@@ -736,52 +344,12 @@
     "sha256": "8f65f6a4b61c82528606ac18e508128efebd4b1a6a837bf93288eee4c9773883"
   },
   {
-    "repo": "yeager/system-monitor-extension",
-    "tag": "v1.0.1",
-    "name": "gnome-shell-extension-system-monitor_1.0.1-1_all.deb",
-    "size": 7182,
-    "url": "https://github.com/yeager/system-monitor-extension/releases/download/v1.0.1/gnome-shell-extension-system-monitor_1.0.1-1_all.deb",
-    "sha256": "32b6bbcda9bd70cb8351866b24f51c7a29719b7a9903e3b492eccb1c7fad0a13"
-  },
-  {
     "repo": "yeager/sysinfo-gtk",
     "tag": "v0.1.3",
     "name": "sysinfo-gtk_0.1.3_all.deb",
     "size": 12954,
     "url": "https://github.com/yeager/sysinfo-gtk/releases/download/v0.1.3/sysinfo-gtk_0.1.3_all.deb",
     "sha256": "db59453a22ed055a7cc1ad2206a7b9239462c3dfa0930218e2ef46471ab941e7"
-  },
-  {
-    "repo": "yeager/system-monitor-extension",
-    "tag": "v1.0.2",
-    "name": "gnome-shell-extension-system-monitor_1.0.2-1_all.deb",
-    "size": 9282,
-    "url": "https://github.com/yeager/system-monitor-extension/releases/download/v1.0.2/gnome-shell-extension-system-monitor_1.0.2-1_all.deb",
-    "sha256": "2b050d7a18395ea4ef8c3a46390ccf246971fccf858b324c56b435ba2643ac41"
-  },
-  {
-    "repo": "yeager/ordverk",
-    "tag": "v0.5",
-    "name": "ordverk_0.5-1_all.deb",
-    "size": 1125720,
-    "url": "https://github.com/yeager/ordverk/releases/download/v0.5/ordverk_0.5-1_all.deb",
-    "sha256": "9d68f8be1edc80a54cf667ad1fe54563f59510cb0c43ee8d4e493c9e51a882c8"
-  },
-  {
-    "repo": "yeager/ordverk",
-    "tag": "v0.6",
-    "name": "ordverk_0.6-1_all.deb",
-    "size": 1125952,
-    "url": "https://github.com/yeager/ordverk/releases/download/v0.6/ordverk_0.6-1_all.deb",
-    "sha256": "7019e787219b02ee548c29e686f848ada4474f8463fb86871f8e10a969b9a4af"
-  },
-  {
-    "repo": "yeager/system-monitor-extension",
-    "tag": "v1.0.3",
-    "name": "gnome-shell-extension-system-monitor_1.0.3-1_all.deb",
-    "size": 8938,
-    "url": "https://github.com/yeager/system-monitor-extension/releases/download/v1.0.3/gnome-shell-extension-system-monitor_1.0.3-1_all.deb",
-    "sha256": "f9b5df8a862010e0a10ff50c184584c617014da8ee972b3dbe1dfa934bf5ee72"
   },
   {
     "repo": "yeager/system-monitor-extension",
@@ -800,36 +368,12 @@
     "sha256": "21c4fefa9ff8f6c6321c65b5bbc7dd3cce53aa50f4ef978d319593842d2cd997"
   },
   {
-    "repo": "yeager/hunspell-sv",
-    "tag": "v2026.12.05",
-    "name": "hunspell-sv_2026.12.05-1_all.deb",
-    "size": 1320474,
-    "url": "https://github.com/yeager/hunspell-sv/releases/download/v2026.12.05/hunspell-sv_2026.12.05-1_all.deb",
-    "sha256": "2bd2d782646a6ae55c724a18327d7d06b40039ddef1d2a226e0271494537b447"
-  },
-  {
     "repo": "yeager/l10n-lint",
     "tag": "v1.23.37",
     "name": "l10n-lint_1.23.37-1_all.deb",
     "size": 256190,
     "url": "https://github.com/yeager/l10n-lint/releases/download/v1.23.37/l10n-lint_1.23.37-1_all.deb",
     "sha256": "6577d32a2b9b9d6495eb19ccaa0fa3fa7174e84225dab0a08bafa4df821e372f"
-  },
-  {
-    "repo": "yeager/swedish-tm",
-    "tag": "v1.1.35",
-    "name": "swedish-tm_20261215-1_all.deb",
-    "size": 77226694,
-    "url": "https://github.com/yeager/swedish-tm/releases/download/v1.1.35/swedish-tm_20261215-1_all.deb",
-    "sha256": "bb1f129f12d31573147cd562f9ffa78fca8e0a62ef225a969f939081599915ae"
-  },
-  {
-    "repo": "yeager/ordverk",
-    "tag": "v0.7",
-    "name": "ordverk_0.7-1_all.deb",
-    "size": 1131604,
-    "url": "https://github.com/yeager/ordverk/releases/download/v0.7/ordverk_0.7-1_all.deb",
-    "sha256": "92cd9295625da28c336f012aaaeb838d9d64d0986dba5aac69199b05dc6df9ff"
   },
   {
     "repo": "yeager/svlang",
@@ -854,14 +398,6 @@
     "size": 1258112,
     "url": "https://github.com/yeager/hunspell-sv/releases/download/v2026.12.17/hunspell-sv_2026.12.17-1_all.deb",
     "sha256": "eadb91396a6a39e23ef690b999d8c9ddd08526afa69dd5ed6a1f6f5a49eafc84"
-  },
-  {
-    "repo": "yeager/swedish-tm",
-    "tag": "v1.1.36",
-    "name": "swedish-tm_20261217-1_all.deb",
-    "size": 49272272,
-    "url": "https://github.com/yeager/swedish-tm/releases/download/v1.1.36/swedish-tm_20261217-1_all.deb",
-    "sha256": "3ae46e8fb58c81f7de1555d6733d46b5e3b386959eebbc0baade538845c2e082"
   },
   {
     "repo": "yeager/swedish-foss-terminology",
