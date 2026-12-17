@@ -21,85 +21,6 @@ Description: GTK4 license plate recognition from video streams and files
  ```
 
 Package: apt-changelog-viewer
-Version: 0.1.3
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/a/apt-changelog-viewer/apt-changelog-viewer_0.1.3_all.deb
-Size: 7798
-MD5sum: 6542d807a2ca338f070d9b1948f6268d
-SHA1: d442c2f94770760e7dc8c5e8deeb97e20ab624fe
-SHA256: 5da8ece25f4022e6fbd93543783a3751ea129d869e744a8a994a25b79340b060
-Section: utils
-Priority: optional
-Homepage: https://github.com/yeager/apt-changelog-viewer
-Description: GTK4 changelog viewer for installed packages with security alerts
- View changelogs for installed Debian/Ubuntu packages with security alert
- highlighting.
- Built with GTK4/Adwaita. Part of the [Danne L10n
- Suite](https://github.com/yeager/debian-repo).
- ```bash
- sudo apt install apt-changelog-viewer
- ```
-
-Package: apt-changelog-viewer
-Version: 0.1.5-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Installed-Size: 57
-Depends: python3:any, python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/a/apt-changelog-viewer/apt-changelog-viewer_0.1.5-1_all.deb
-Size: 11606
-MD5sum: e507a3e01e8eebe622b23673641c9b0d
-SHA1: 8e04e8d909c6ee3a1c153136ea5f307c4a204d5a
-SHA256: e65172c4444bd1049f8b5f1b7f7bc56239dad8f03f8e43e2e94951b408a8059c
-Section: devel
-Priority: optional
-Homepage: https://github.com/yeager/apt-changelog-viewer
-Description: GTK4 changelog viewer with security reference highlighting
- apt-changelog-viewer displays changelogs for installed Debian/Ubuntu
- packages in a modern GTK4 interface. It highlights CVE and distribution
- security advisory references for review.
-
-Package: apt-changelog-viewer
-Version: 0.1.6-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Installed-Size: 57
-Depends: python3:any, python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/a/apt-changelog-viewer/apt-changelog-viewer_0.1.6-1_all.deb
-Size: 11688
-MD5sum: 23b9324467f3e77f655188abc66597d2
-SHA1: c292f0c2a97b0410d695e26cca8e5bbc6a527d6c
-SHA256: eb089719e5ee28fd6734bbed8b86b53b599852b8c4aca3d0e3c3709cade38213
-Section: devel
-Priority: optional
-Homepage: https://github.com/yeager/apt-changelog-viewer
-Description: GTK4 changelog viewer with security reference highlighting
- apt-changelog-viewer displays changelogs for installed Debian/Ubuntu
- packages in a modern GTK4 interface. It highlights CVE and distribution
- security advisory references for review.
-
-Package: apt-changelog-viewer
-Version: 0.1.7-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Installed-Size: 57
-Depends: python3:any, python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/a/apt-changelog-viewer/apt-changelog-viewer_0.1.7-1_all.deb
-Size: 11822
-MD5sum: de33d77e6d427d4cad7d803965042931
-SHA1: 2e76936a3f158960769517bd6e8b441ee1bfac8f
-SHA256: 5bfcd7f70f570e66bfeca55df52ac932133cb0935892b20372f8c7c625c21274
-Section: devel
-Priority: optional
-Homepage: https://github.com/yeager/apt-changelog-viewer
-Description: GTK4 changelog viewer with security reference highlighting
- apt-changelog-viewer displays changelogs for installed Debian/Ubuntu
- packages in a modern GTK4 interface. It highlights CVE and distribution
- security advisory references for review.
-
-Package: apt-changelog-viewer
 Version: 0.1.8-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
@@ -250,27 +171,6 @@ Description: Narrative building and story sequencing for language therapy
  GTK4/Adwaita app for children with speech and verbal dyspraxia.
 
 Package: bildordbok
-Version: 0.3.6
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/b/bildordbok/bildordbok_0.3.6_all.deb
-Size: 161590
-MD5sum: 0d3fd7c6a2d11b0ac2d5f14d205991a1
-SHA1: 925cfee034efbf09837d6644a2e64ef1f3e2ee03
-SHA256: 66d8e58cb453e4faa75cc73d36d6d1fa292f442ee7f8bcdc5ab1f39bc8994f4e
-Section: education
-Priority: optional
-Homepage: https://github.com/yeager/bildordbok
-Description: Tvåspråkig bildordbok med TTS – för barn med språkstörning och nyanlända
- Visual picture dictionary with ARASAAC pictograms for language development.
- Built with GTK4/Adwaita. Part of the [Danne L10n
- Suite](https://github.com/yeager/debian-repo).
- ```bash
- sudo apt install bildordbok
- ```
-
-Package: bildordbok
 Version: 0.3.6-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
@@ -304,21 +204,6 @@ Description: Picture Quiz - Interactive visual quiz for children
  Built with GTK4/Adwaita. Part of the autism apps suite.
 
 Package: bildschema
-Version: 0.3.5-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.9), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/b/bildschema/bildschema_0.3.5-1_all.deb
-Size: 224190
-MD5sum: e4f3bb0a899054a5318be3b5feb12bb9
-SHA1: cc70702dc6ee4ed0bd790c25c343f665a6bff192
-SHA256: a99f2dddf59c3d24c7da5899ec537d7a16bd3e0026f246ec81b9c0225864f273
-Section: utils
-Priority: optional
-Homepage: https://github.com/yeager/bildschema
-Description: Visual schedule with PECS/ARASAAC images
-
-Package: bildschema
 Version: 0.3.6-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
@@ -338,21 +223,6 @@ Description: Visual daily schedule with image support for children with autism
  ```bash
  sudo apt install bildschema
  ```
-
-Package: bildstod
-Version: 0.4.5-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/b/bildstod/bildstod_0.4.5-1_all.deb
-Size: 29034
-MD5sum: b2883445ca35c36e4025cd765f20323f
-SHA1: d342ab495f80a2f176311c677f18c9323aea15d4
-SHA256: 5347400e33fba1e2ca68742d588886936c61062dd93aca6b7b25604cea35b058
-Section: utils
-Priority: optional
-Homepage: https://github.com/yeager/bildstod
-Description: Visual schedule and picture support tool
 
 Package: bildstod
 Version: 0.4.7
@@ -431,27 +301,6 @@ Description: GTK4 sbuild and pbuilder log analyzer with error highlighting
  ```
 
 Package: cert-watch
-Version: 0.1.4
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/c/cert-watch/cert-watch_0.1.4_all.deb
-Size: 10264
-MD5sum: 5129a8499c71dba8a2b9d998ab024e3f
-SHA1: 127c5ed6c85ead392076f3fcb2e4a8673a1e86a5
-SHA256: ed627328dddd4179258b9c570799426be9a2565e6981ae2116c4ba868e7008d8
-Section: net
-Priority: optional
-Homepage: https://github.com/yeager/cert-watch
-Description: TLS Certificate Monitor — GTK4/Adwaita app for monitoring SSL/TLS certificates
- TLS/SSL certificate expiry monitor with notifications.
- Built with GTK4/Adwaita. Part of the [Danne L10n
- Suite](https://github.com/yeager/debian-repo).
- ```bash
- sudo apt install cert-watch
- ```
-
-Package: cert-watch
 Version: 0.1.4-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
@@ -465,23 +314,6 @@ Section: utils
 Priority: optional
 Homepage: https://github.com/yeager/cert-watch
 Description: TLS certificate monitoring tool
-
-Package: cldr-viewer
-Version: 0.1.4
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/c/cldr-viewer/cldr-viewer_0.1.4_all.deb
-Size: 10614
-MD5sum: 41ffd36f83880c70293b5dfb80bb9f6e
-SHA1: 12ea4e7ca7d718d443a2cc99d07659687495809b
-SHA256: 8e9052b2a8d56ce5e9a9cefa3f06dcffd9abd2d4ad91cb7568e2162299df08cc
-Section: devel
-Priority: optional
-Homepage: https://github.com/yeager/cldr-viewer
-Description: Visualize Unicode CLDR locale data completeness
- GTK4/Adwaita application for browsing and comparing CLDR locale
- data. Find missing translations in dates, currencies, units, and more.
 
 Package: cldr-viewer
 Version: 0.1.9
@@ -547,25 +379,6 @@ Description: CodeLingo - GTK4 accessibility application
  CodeLingo is a GTK4 application designed for accessibility.
 
 Package: commonvoice-status
-Version: 0.1.9
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/c/commonvoice-status/commonvoice-status_0.1.9_all.deb
-Size: 10624
-MD5sum: 723840dc4fe7643f90404b30ecaa5510
-SHA1: 568f06779d67e3cc733f44842e39f27f0f281069
-SHA256: c92fb9f0c83fa57b6a28f109cf6ed662a883062c42883390ec831eb53c92d80d
-Section: utils
-Priority: optional
-Homepage: https://github.com/yeager/commonvoice-status
-Description: View Mozilla Common Voice recording statistics per language
- This package is part of the Danne L10n Suite, a collection of
- localization and accessibility tools for Linux.
- .
- View Mozilla Common Voice recording statistics per language
-
-Package: commonvoice-status
 Version: 0.2.0-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
@@ -596,25 +409,6 @@ Section: utils
 Priority: optional
 Description: CommunityBoard - GTK4 accessibility application
  CommunityBoard is a GTK4 application designed for accessibility.
-
-Package: cve-monitor
-Version: 0.3.5
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/c/cve-monitor/cve-monitor_0.3.5_all.deb
-Size: 23312
-MD5sum: 68d526c505abb308b57376a0f21a38ed
-SHA1: a4f565c5a7fe8f49d85b317bce15ffab5ace1b0a
-SHA256: 6f29a075c02346151978073db2d133c4a2a4d8b317a9e05140c734feb82eff3f
-Section: net
-Priority: optional
-Homepage: https://github.com/yeager/cve-monitor
-Description: Monitor CVE vulnerabilities for installed system packages
- This package is part of the Danne L10n Suite, a collection of
- localization and accessibility tools for Linux.
- .
- Monitor CVE vulnerabilities for installed system packages
 
 Package: cve-monitor
 Version: 0.3.6
@@ -653,27 +447,6 @@ Description: Picture diary for children with autism
  Picture diary for children with autism
 
 Package: ddtp-translate
-Version: 0.14.2
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/d/ddtp-translate/ddtp-translate_0.14.2_all.deb
-Size: 43128
-MD5sum: c9e312c16b37767a58d54fecc29b837c
-SHA1: 8b9cbcfe425bba0fb071d0c3133ed2b02048c65d
-SHA256: f188cdfaed44d7439e062c13413403f8041af890b284cbc9df0b83b67f498df4
-Section: utils
-Priority: optional
-Homepage: https://github.com/yeager/ddtp-translate
-Description: Translate Debian package descriptions via DDTP
- Debian Description Translation Project tool with DDTSS-style review UI.
- Built with GTK4/Adwaita. Part of the [Danne L10n
- Suite](https://github.com/yeager/debian-repo).
- ```bash
- sudo apt install ddtp-translate
- ```
-
-Package: ddtp-translate
 Version: 0.14.4-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
@@ -690,25 +463,6 @@ Homepage: https://github.com/yeager/ddtp-translate
 Description: Translate Debian package descriptions via DDTP
  A GTK4/Adwaita application for translating Debian package
  descriptions via the Debian Description Translation Project.
-
-Package: debconf-translation-manager
-Version: 0.6.2-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Installed-Size: 377
-Depends: python3-bs4 (>= 4.11), python3-gi, python3-requests, python3:any, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/d/debconf-translation-manager/debconf-translation-manager_0.6.2-1_all.deb
-Size: 62252
-MD5sum: 5687b6c94f569027accc470cd0a3ca4f
-SHA1: 9ad83b593f32c41ed43f6f4447123fdb8d1eee9e
-SHA256: 8c4dcd1009abad4370d9501dd9b2425f0b6087c4264a6be70f89fc6c8585e004
-Section: devel
-Priority: optional
-Homepage: https://github.com/yeager/debconf-translation-manager
-Description: GTK4 tool for managing Debconf template translations
- A GTK4/libadwaita application for managing translations of Debian
- debconf templates. Features template browser, PO editor, BTS bug
- filing, DDTSS integration, review board, and statistics.
 
 Package: debconf-translation-manager
 Version: 0.7.0-1
@@ -813,21 +567,6 @@ Description: GTK4 dependency graph viewer for .deb packages
  ```
 
 Package: desktop-editor
-Version: 0.1.2-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/d/desktop-editor/desktop-editor_0.1.2-1_all.deb
-Size: 13572
-MD5sum: 02b4d5a474cd57e2bed4c02e8b37c93f
-SHA1: 708885bf9539616c9555ccd46e4c6daaaf86b9d1
-SHA256: 31d0beb0205e5af19980bf759245e3b41983fcdba270e23dfbc337852a818e6c
-Section: devel
-Priority: optional
-Homepage: https://github.com/yeager/desktop-editor
-Description: Visual editor for .desktop files with preview, validation, and translation management
-
-Package: desktop-editor
 Version: 0.2.9
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
@@ -878,21 +617,6 @@ Priority: optional
 Homepage: https://github.com/yeager/efterharmaren
 Description: Speech imitation and motor planning exercises for dyspraxia
  GTK4/Adwaita app for children with speech and verbal dyspraxia.
-
-Package: elementary-l10n
-Version: 0.1.2-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/e/elementary-l10n/elementary-l10n_0.1.2-1_all.deb
-Size: 14950
-MD5sum: 8560f1c4575c35dea94417013b115b4d
-SHA1: 0fd6f1f0824546a11aa995624a7ade2800fa28bd
-SHA256: 0cb829f179b05d625a65ff4df82c8c3d27bacce9ac5d0d67521b3de728795abd
-Section: devel
-Priority: optional
-Homepage: https://github.com/yeager/elementary-l10n
-Description: Translation status viewer for elementary OS components
 
 Package: elementary-l10n
 Version: 0.4.0
@@ -964,39 +688,6 @@ Priority: optional
 Homepage: https://github.com/yeager/fedora-l10n
 Description: View Fedora translation progress via Weblate API
 
-Package: fedora-l10n
-Version: 0.2.8-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Installed-Size: 111
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/f/fedora-l10n/fedora-l10n_0.2.8-1_all.deb
-Size: 13576
-MD5sum: e170b04d02f42accd53e4ea1b21ba3f4
-SHA1: f800e9acdf789be456b5898c98a7305cc59685ef
-SHA256: 5970d9f6ec935de4a16ab5ae40a747b5cee0b0b3b38d98ec9ff56201b836b4a2
-Section: devel
-Priority: optional
-Homepage: https://github.com/yeager/fedora-l10n
-Description: View Fedora translation progress via Weblate API
- GTK4/Adwaita app to view Fedora translation progress via the Weblate API.
- Part of the Danne L10n Suite.
-
-Package: firestaff
-Version: 3.0.421
-Architecture: amd64
-Maintainer: Firestaff Preview <noreply@github.com>
-Depends: libsdl3-0 | libsdl3-0-0
-Filename: pool/main/f/firestaff/firestaff_3.0.421_amd64.deb
-Size: 67696902
-MD5sum: e9cb138572d40e5482dd1bd38c21888c
-SHA1: 0b1f8540e58653df599c71d0aebf12c9af64863e
-SHA256: bca48362efc53c601c3e31499e417c106f5136c8e396db03e7167e965397ad40
-Section: games
-Priority: optional
-Description: Firestaff native Dungeon Master engine
- Firestaff provides source-faithful Dungeon Master compatibility work. This package does not bundle original game data.
-
 Package: firestaff
 Version: 3.0.426
 Architecture: amd64
@@ -1011,27 +702,6 @@ Section: games
 Priority: optional
 Description: Firestaff native Dungeon Master engine
  Firestaff provides source-faithful Dungeon Master compatibility work. This package does not bundle original game data.
-
-Package: firewall-manager
-Version: 0.1.4
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/f/firewall-manager/firewall-manager_0.1.4_all.deb
-Size: 10892
-MD5sum: 52da2519a3969d44773deba39b01f65c
-SHA1: a41a1adc1b56ed11e757a0df912ce4046b9aba66
-SHA256: c370daa5f44b95f5bdaca2001af88b472023bc26e2e81bd296c953a07a3f099d
-Section: net
-Priority: optional
-Homepage: https://github.com/yeager/firewall-manager
-Description: Firewall Manager — GTK4/Adwaita frontend for UFW
- UFW/nftables firewall rule manager with a graphical interface.
- Built with GTK4/Adwaita. Part of the [Danne L10n
- Suite](https://github.com/yeager/debian-repo).
- ```bash
- sudo apt install firewall-manager
- ```
 
 Package: firewall-manager
 Version: 0.1.4-1
@@ -1106,21 +776,6 @@ Description: Focus & task manager for people with ADHD and autism
  ```
 
 Package: font-preview
-Version: 0.1.2-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/f/font-preview/font-preview_0.1.2-1_all.deb
-Size: 11818
-MD5sum: 70eb1ec7af45b64c9c54bb845f04c893
-SHA1: 9bc07670b20f19a459da853b3226fd2d2adadff2
-SHA256: 582f27378f2a0e0d1eae7ec60a3646a90eb2ef0207e5beae8bbbda794c694585
-Section: devel
-Priority: optional
-Homepage: https://github.com/yeager/font-preview
-Description: A better font viewer for Linux — preview, compare, and analyze Unicode coverage
-
-Package: font-preview
 Version: 0.2.9
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
@@ -1173,25 +828,6 @@ Homepage: https://github.com/yeager/formspelet
 Description: Shape and Color Game - Visual learning game
  Learn shapes and colors through sorting games designed for children with autism and special educational needs.
  Built with GTK4/Adwaita. Part of the autism apps suite.
-
-Package: freeipa-manager
-Version: 0.1.0-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3, python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1, python3-requests
-Recommends: python3-gssapi
-Filename: pool/main/f/freeipa-manager/freeipa-manager_0.1.0-1.deb
-Size: 24734
-MD5sum: bfc105dac006ea5ba03ed48cac083a45
-SHA1: 0bc0562d81a3c7750400ec04f0b6f24daab84b2a
-SHA256: 0a3ba8b7ea3ccbbfaac38fec2ba6db8eb207298b6fef125033877b138e3e9d49
-Section: admin
-Priority: optional
-Homepage: https://github.com/yeager/freeipa-manager
-Description: FreeIPA GTK4 client and CLI
- A graphical client and command-line tool for managing FreeIPA servers.
- Features a dashboard, user/group/host management, DNS, certificates,
- and HBAC/sudo policy views.
 
 Package: freeipa-manager
 Version: 0.2.0-1
@@ -1254,22 +890,6 @@ Description: GObject introspection data for libspiel
  dynamic bindings.
 
 Package: github-l10n
-Version: 0.2.0
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/g/github-l10n/github-l10n_0.2.0_all.deb
-Size: 11628
-MD5sum: ea8e265d97d26f8fd5ca11bd2f849f5b
-SHA1: 69f439481860c028e0704238666a48e2a117a65d
-SHA256: fa47ce1f843b5d988f1bd80e51042782e3803418ff915bdfd671411981796e98
-Section: devel
-Priority: optional
-Homepage: https://github.com/yeager/github-l10n
-Description: Browse GitHub project translation status
- GTK4/Adwaita app to view and compare translation coverage of GitHub projects.
-
-Package: github-l10n
 Version: 0.2.7
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
@@ -1310,54 +930,6 @@ Description: GTK4/Adwaita translation statistics viewer for GNOME
  ```bash
  sudo apt install gnome-l10n
  ```
-
-Package: gnome-shell-extension-system-monitor
-Version: 1.0.1-1
-Architecture: all
-Maintainer: Daniel Nylander <po@danielnylander.se>
-Depends: gnome-shell (>= 49)
-Filename: pool/main/g/gnome-shell-extension-system-monitor/gnome-shell-extension-system-monitor_1.0.1-1_all.deb
-Size: 7202
-MD5sum: 6a1a36affd32e7a1b862b8e0ba23329a
-SHA1: 65fea9e5f099f943336af8cb96cd749ef55b2caf
-SHA256: 7487b6fd5712dad857015383c7bdf89e771686a361cede241841b49b8f3856ff
-Section: gnome
-Priority: optional
-Description: CPU and memory monitor for GNOME Shell
- Compact panel graphs, process lists, Swedish localization,
- configurable refresh intervals, and resource threshold alerts.
-
-Package: gnome-shell-extension-system-monitor
-Version: 1.0.2-1
-Architecture: all
-Maintainer: Daniel Nylander <po@danielnylander.se>
-Depends: gnome-shell (>= 49)
-Filename: pool/main/g/gnome-shell-extension-system-monitor/gnome-shell-extension-system-monitor_1.0.2-1_all.deb
-Size: 9282
-MD5sum: f7992661f8b9c4aa2441099ec4c464bb
-SHA1: c253040ddaec1289a9e3f5f996bd7af3f91e6c7f
-SHA256: 2b050d7a18395ea4ef8c3a46390ccf246971fccf858b324c56b435ba2643ac41
-Section: gnome
-Priority: optional
-Description: CPU and memory monitor for GNOME Shell
- Compact panel graphs, process lists, Swedish localization,
- configurable refresh intervals, and resource threshold alerts.
-
-Package: gnome-shell-extension-system-monitor
-Version: 1.0.3-1
-Architecture: all
-Maintainer: Daniel Nylander <po@danielnylander.se>
-Depends: gnome-shell (>= 49)
-Filename: pool/main/g/gnome-shell-extension-system-monitor/gnome-shell-extension-system-monitor_1.0.3-1_all.deb
-Size: 8938
-MD5sum: e89d44d1cf412c3096aad636d44616a2
-SHA1: b5acac72290b3163b0e40f76f7953af5af1e5954
-SHA256: f9b5df8a862010e0a10ff50c184584c617014da8ee972b3dbe1dfa934bf5ee72
-Section: gnome
-Priority: optional
-Description: CPU, memory, and network monitor for GNOME Shell
- Compact panel graphs, process lists, Swedish localization,
- configurable refresh intervals, and sustained resource alerts.
 
 Package: gnome-shell-extension-system-monitor
 Version: 1.0.5-1
@@ -1409,25 +981,6 @@ Description: GrammarBuddy - GTK4 accessibility application
  GrammarBuddy is a GTK4 application designed for accessibility.
 
 Package: ha-l10n
-Version: 0.2.4
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/h/ha-l10n/ha-l10n_0.2.4_all.deb
-Size: 19100
-MD5sum: e3686e11841aa2bc93f6d7ebc9429a65
-SHA1: 093dcbc02c45aea9e3c2fb24d651b884b720d340
-SHA256: 6a2ae022204ae5616675671f6bbbd72a03350a5a513b715e0371ae331df2a141
-Section: utils
-Priority: optional
-Homepage: https://github.com/yeager/ha-l10n
-Description: Home Assistant translation status dashboard
- This package is part of the Danne L10n Suite, a collection of
- localization and accessibility tools for Linux.
- .
- Home Assistant translation status dashboard
-
-Package: ha-l10n
 Version: 0.2.5
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
@@ -1441,132 +994,6 @@ Section: utils
 Priority: optional
 Homepage: https://github.com/yeager/ha-l10n
 Description: Home Assistant translation status dashboard
-
-Package: harbortown
-Version: 0.1.10+apt1
-Architecture: amd64
-Maintainer: Daniel Nylander <yeager@users.noreply.github.com>
-Installed-Size: 484000
-Depends: ca-certificates, curl, fontconfig
-Filename: pool/main/h/harbortown/harbortown_0.1.10+apt1_amd64.deb
-Size: 515778
-MD5sum: 4cb2b665512e88a4b97122f3cdff698c
-SHA1: 44162596479cc43dc39fe3aeb49d501d377096de
-SHA256: 7739e54349e0516211666a46d04e83dc89405a533f92337a88519c96781fd744
-Section: games
-Priority: optional
-Homepage: https://github.com/yeager/harbortownrollabout
-Description: Harbor Town Rollabout driving game
- This package installs the verified game from the Debian repository's
- release assets. Initial setup downloads approximately 434 MB over HTTPS.
-
-Package: harbortown
-Version: 0.1.10+apt2
-Architecture: amd64
-Maintainer: Daniel Nylander <yeager@users.noreply.github.com>
-Installed-Size: 484000
-Depends: ca-certificates, curl, libc6 (>= 2.34), fontconfig, fonts-dejavu-core, libx11-6, libxcursor1, libxext6, libxi6, libxinerama1, libxrandr2, libxrender1, libgl1, libegl1, libgles2, libvulkan1, libwayland-client0, libwayland-cursor0, libwayland-egl1, libxkbcommon0, libasound2t64 | libasound2, libpulse0, libdbus-1-3, libudev1
-Filename: pool/main/h/harbortown/harbortown_0.1.10+apt2_amd64.deb
-Size: 515934
-MD5sum: b50f3bf6944bca98f5e28a1ea5bc6632
-SHA1: 9f6a4c671ddb3c068e0b9c5f4173a613a2188269
-SHA256: 3b9efc2dd273a017ff5815b0e63beb119597a34a621dd3d511e4fb031b9548a3
-Section: games
-Priority: optional
-Homepage: https://github.com/yeager/harbortownrollabout
-Description: Harbor Town Rollabout driving game
- This package installs the verified game from the Debian repository's
- release assets. Initial setup downloads approximately 434 MB over HTTPS.
-
-Package: harbortown
-Version: 0.3.0+apt1
-Architecture: amd64
-Maintainer: Daniel Nylander <yeager@users.noreply.github.com>
-Installed-Size: 484000
-Depends: ca-certificates, curl, libc6 (>= 2.34), fontconfig, fonts-dejavu-core, libx11-6, libxcursor1, libxext6, libxi6, libxinerama1, libxrandr2, libxrender1, libgl1, libegl1, libgles2, libvulkan1, libwayland-client0, libwayland-cursor0, libwayland-egl1, libxkbcommon0, libasound2t64 | libasound2, libpulse0, libdbus-1-3, libudev1
-Filename: pool/main/h/harbortown/harbortown_0.3.0+apt1_amd64.deb
-Size: 515926
-MD5sum: 79cfa48e803037ee42866b2fba170a86
-SHA1: 1862a43762799809bf263d772dd8174b4c92e502
-SHA256: eb7875df2df5995f79c31d9ee28158c8ff1997ceb5cde5c838691dba4867db2e
-Section: games
-Priority: optional
-Homepage: https://github.com/yeager/harbortownrollabout
-Description: Harbor Town Rollabout driving game
- This package installs the verified game from the Debian repository's
- release assets. Initial setup downloads approximately 434 MB over HTTPS.
-
-Package: harbortown
-Version: 0.3.1+apt1
-Architecture: amd64
-Maintainer: Daniel Nylander <yeager@users.noreply.github.com>
-Installed-Size: 484000
-Depends: ca-certificates, curl, libc6 (>= 2.34), fontconfig, fonts-dejavu-core, libx11-6, libxcursor1, libxext6, libxi6, libxinerama1, libxrandr2, libxrender1, libgl1, libegl1, libgles2, libvulkan1, libwayland-client0, libwayland-cursor0, libwayland-egl1, libxkbcommon0, libasound2t64 | libasound2, libpulse0, libdbus-1-3, libudev1
-Filename: pool/main/h/harbortown/harbortown_0.3.1+apt1_amd64.deb
-Size: 515922
-MD5sum: 4531c0cd6ac79b9660e8cd48f1caa2a0
-SHA1: 7240119521098128dfe1c395f152c3de27c62f19
-SHA256: d26c3d0cfe179a7cdf07519592acf6c874c604c3723918889bc2e2333e3b90ab
-Section: games
-Priority: optional
-Homepage: https://github.com/yeager/harbortownrollabout
-Description: Harbor Town Rollabout driving game
- This package installs the verified game from the Debian repository's
- release assets. Initial setup downloads approximately 434 MB over HTTPS.
-
-Package: harbortown
-Version: 0.3.2+apt1
-Architecture: amd64
-Maintainer: Daniel Nylander <yeager@users.noreply.github.com>
-Installed-Size: 484000
-Depends: ca-certificates, curl, libc6 (>= 2.35), fontconfig, fonts-dejavu-core, libx11-6, libxcursor1, libxext6, libxi6, libxinerama1, libxrandr2, libxrender1, libgl1, libegl1, libgles2, libvulkan1, libwayland-client0, libwayland-cursor0, libwayland-egl1, libxkbcommon0, libasound2t64 | libasound2, libpulse0, libdbus-1-3, libudev1
-Filename: pool/main/h/harbortown/harbortown_0.3.2+apt1_amd64.deb
-Size: 515922
-MD5sum: 0517ba5c3b03cfd6c5f056b12a2c6b3c
-SHA1: fe1666bcbec4c62a80612f31aeba518d09232fdc
-SHA256: b69ebe86646159f941d02ae04daf95583f4bf5519660991e41c89b910c6b187d
-Section: games
-Priority: optional
-Homepage: https://github.com/yeager/harbortownrollabout
-Description: Harbor Town Rollabout driving game
- This package installs the verified game from the Debian repository's
- release assets. Initial setup downloads approximately 434 MB over HTTPS.
-
-Package: harbortown
-Version: 0.3.3+apt1
-Architecture: amd64
-Maintainer: Daniel Nylander <yeager@users.noreply.github.com>
-Installed-Size: 484000
-Depends: ca-certificates, curl, libc6 (>= 2.35), fontconfig, fonts-dejavu-core, libx11-6, libxcursor1, libxext6, libxi6, libxinerama1, libxrandr2, libxrender1, libgl1, libegl1, libgles2, libvulkan1, libwayland-client0, libwayland-cursor0, libwayland-egl1, libxkbcommon0, libasound2t64 | libasound2, libpulse0, libdbus-1-3, libudev1
-Filename: pool/main/h/harbortown/harbortown_0.3.3+apt1_amd64.deb
-Size: 515930
-MD5sum: f53260f360fe8e81772194ac885f7af5
-SHA1: 74f4a296a9aa56f999b7a531cd2e30b1f96f0d11
-SHA256: 3fffef597b5acf452dc3998eeae4d8ca17a18cd1a2b83a0d4969329450e0dbdc
-Section: games
-Priority: optional
-Homepage: https://github.com/yeager/harbortownrollabout
-Description: Harbor Town Rollabout driving game
- This package installs the verified game from the Debian repository's
- release assets. Initial setup downloads approximately 434 MB over HTTPS.
-
-Package: harbortown
-Version: 0.3.4+apt1
-Architecture: amd64
-Maintainer: Daniel Nylander <yeager@users.noreply.github.com>
-Installed-Size: 585665
-Depends: ca-certificates, curl, libc6 (>= 2.35), fontconfig, fonts-dejavu-core, libx11-6, libxcursor1, libxext6, libxi6, libxinerama1, libxrandr2, libxrender1, libgl1, libegl1, libgles2, libvulkan1, libwayland-client0, libwayland-cursor0, libwayland-egl1, libxkbcommon0, libasound2t64 | libasound2, libpulse0, libdbus-1-3, libudev1
-Filename: pool/main/h/harbortown/harbortown_0.3.4+apt1_amd64.deb
-Size: 515928
-MD5sum: d2770f678584cea5cb44987f712ec5e8
-SHA1: f0ae7eecf252e1785f899c5e01ee27df6c46fb4c
-SHA256: f6df3e8f9f5ef23b870664dd10e328f0640fe9243842eef440ee19edfb05678c
-Section: games
-Priority: optional
-Homepage: https://github.com/yeager/harbortownrollabout
-Description: Harbor Town Rollabout driving game
- This package installs the verified game from the Debian repository's
- release assets. Initial setup downloads approximately 503 MB over HTTPS.
 
 Package: harbortown
 Version: 0.3.5+apt1
@@ -1585,24 +1012,6 @@ Homepage: https://github.com/yeager/harbortownrollabout
 Description: Harbor Town Rollabout driving game
  This package installs the verified game from the Debian repository's
  release assets. Initial setup downloads approximately 504 MB over HTTPS.
-
-Package: hardware
-Version: 0.2.1-1
-Architecture: all
-Maintainer: <danielnylander@HGWKWQ50X4>
-Installed-Size: 302
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1, pciutils
-Filename: pool/main/h/hardware/hardware_0.2.1-1_all.deb
-Size: 296830
-MD5sum: 1f4eb1bd221cecf97d9bfcd3230e2b19
-SHA1: 7ec6b939406899c079b4470f017f5cbdaaa34b26
-SHA256: 54183d92cb50de9a850720dfb56bfa6e8ac3dff4c7a684d9d41b735bfdf3852c
-Section: default
-Priority: optional
-Homepage: https://github.com/yeager/hardware
-Description: GNOME app for Linux hardware and kernel driver inventory
-License: GPL-3.0-or-later
-Vendor: none
 
 Package: hardware
 Version: 0.2.2-1
@@ -1632,81 +1041,6 @@ Section: utils
 Priority: optional
 Description: HomeHelper - GTK4 accessibility application
  HomeHelper is a GTK4 application designed for accessibility.
-
-Package: hunspell-sv
-Version: 2:2.42.3
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: hunspell | libhunspell-1.7-0
-Replaces: hunspell-sv
-Provides: hunspell-dictionary, hunspell-dictionary-sv
-Filename: pool/main/h/hunspell-sv/hunspell-sv_2.42.3_all.deb
-Size: 1049224
-MD5sum: 05208c1adf1484dc73877808f6316039
-SHA1: 5ecb0b12cc3e810769b993f1ae9f5125f12788de
-SHA256: 49bce5ef2c9f37c56619584976759615d7dc2fd213a912d9d10b1d9b6815d1a2
-Section: text
-Priority: optional
-Description: Swedish dictionary for Hunspell spell checker
- Swedish spell checking dictionary with 279,121 base words.
- Based on SFOL 2.42 expanded with SALDO, Folkets Lexikon,
- and SALDOM paradigm-mapped inflections.
- .
- Homepage: https://github.com/yeager/hunspell-sv
-
-Package: hunspell-sv
-Version: 3:2026.11.16-1
-Architecture: all
-Maintainer: Daniel Nylander <github@danielnylander.se>
-Installed-Size: 6437
-Depends: dictionaries-common (>= 1.0)
-Suggests: hunspell
-Breaks: hunspell-sv-se (<< 1:6.1.0~rc2-3)
-Replaces: hunspell-sv-se (<< 1:6.1.0~rc2-3)
-Provides: hunspell-dictionary, hunspell-dictionary-sv
-Filename: pool/main/h/hunspell-sv/hunspell-sv_2026.11.16-1_all.deb
-Size: 1306654
-MD5sum: ea3624c2e057b730429c2c109d2f175d
-SHA1: 321495f0cf6310d9b6ac210a4d9f726dadd231af
-SHA256: 980e09b08760d25605dccee199b1c87ed350bb4fee37b78fd9a96f7f7850af5e
-Section: text
-Priority: optional
-Multi-Arch: foreign
-Homepage: https://github.com/yeager/hunspell-sv
-Description: Swedish dictionary for Hunspell
- Swedish spelling dictionary with affix and compound rules, including
- vocabulary for software, information technology and modern Swedish.
- .
- The main sv_SE dictionary is installed for Hunspell-compatible applications.
- The historical supplementary dictionary is included as an example and
- still requires its corresponding affix file.
-
-Package: hunspell-sv
-Version: 3:2026.12.05-1
-Architecture: all
-Maintainer: Daniel Nylander <github@danielnylander.se>
-Installed-Size: 6496
-Depends: dictionaries-common (>= 1.0)
-Suggests: hunspell
-Breaks: hunspell-sv-se (<< 1:6.1.0~rc2-3)
-Replaces: hunspell-sv-se (<< 1:6.1.0~rc2-3)
-Provides: hunspell-dictionary, hunspell-dictionary-sv
-Filename: pool/main/h/hunspell-sv/hunspell-sv_2026.12.05-1_all.deb
-Size: 1320474
-MD5sum: fb0e24574823e6ccc97663ee35ff87fe
-SHA1: 1d9ef74b6528b510c163d2e64f11e757c95d01ab
-SHA256: 2bd2d782646a6ae55c724a18327d7d06b40039ddef1d2a226e0271494537b447
-Section: text
-Priority: optional
-Multi-Arch: foreign
-Homepage: https://github.com/yeager/hunspell-sv
-Description: Swedish dictionary for Hunspell
- Swedish spelling dictionary with affix and compound rules, including
- vocabulary for software, information technology and modern Swedish.
- .
- The main sv_SE dictionary is installed for Hunspell-compatible applications.
- The historical supplementary dictionary is included as an example and
- still requires its corresponding affix file.
 
 Package: hunspell-sv
 Version: 3:2026.12.17-1
@@ -1743,21 +1077,6 @@ Description: Step-by-step anger management for children with NPF
  localization and accessibility tools for Linux.
  .
  Step-by-step anger management for children with NPF
-
-Package: iphone-import
-Version: 0.1.0
-Architecture: all
-Maintainer: GNOME Cloud Sync Prototype <prototype@localhost>
-Depends: python3, python3-gi, gir1.2-gtk-4.0 (>= 4.10), gvfs-backends, usbmuxd
-Recommends: nautilus
-Filename: pool/main/i/iphone-import/iphone-import_0.1.0_all.deb
-Size: 18288
-MD5sum: 2a7d788b4f24a34c9c6e146899dba7e8
-SHA1: 91758252634dc93a14a13096f6b498889b996b8c
-SHA256: 0861970a90e0285cb4e76952825828fc41c247e8eabd741fd891ba1a435d1e7f
-Description: Browse and import media from an iPhone on GNOME
- Uses the GNOME Files device integration to browse USB-connected iPhones
- and copies photos and videos to a local folder.
 
 Package: iphone-import
 Version: 0.1.1
@@ -1832,28 +1151,6 @@ Description: Learn to read the clock for children with IF
  Learn to read the clock for children with IF
 
 Package: l10n-conv
-Version: 1.0.9-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3
-Filename: pool/main/l/l10n-conv/l10n-conv_1.0.9-1_all.deb
-Size: 14212
-MD5sum: 231d3913f183d856a16603ca28a92dfc
-SHA1: 4c215f5c90545c3355312c381287e9a02ce2eb6d
-SHA256: bb89c61c24cf08d5453288127fe2ab82324da321907016d00479a1bf488955a0
-Section: devel
-Priority: optional
-Homepage: https://github.com/yeager/l10n-conv
-Description: Universal localization file converter, validator, and compiler — lupdate + lrelease for all l10n formats
- Universal localization file converter, validator, and compiler. Supports
- PO, TS, XLIFF, JSON, YAML, ARB, and more.
- Built with Python CLI. Part of the [Danne L10n
- Suite](https://github.com/yeager/debian-repo).
- ```bash
- sudo apt install l10n-conv
- ```
-
-Package: l10n-conv
 Version: 1.0.9-2
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
@@ -1869,21 +1166,6 @@ Homepage: https://github.com/yeager/l10n-conv
 Description: Convert between localization file formats
  l10n-conv converts between gettext PO, Qt TS, XLIFF, JSON,
  Android XML, iOS Strings, and other localization formats.
-
-Package: l10n-glossary
-Version: 0.1.2-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/l/l10n-glossary/l10n-glossary_0.1.2-1_all.deb
-Size: 14582
-MD5sum: a56312ca92e77606fe12e324c48707f4
-SHA1: e3beccb3536da81e95360370aae277149e0d607b
-SHA256: 25473ac9dcbbf1d412817efbd2f3942f90493e3f38a52f5c335f207a5bdb2a3c
-Section: devel
-Priority: optional
-Homepage: https://github.com/yeager/l10n-glossary
-Description: Glossary editor for localization — manage term lists, flag inconsistencies
 
 Package: l10n-glossary
 Version: 0.2.10
@@ -1907,187 +1189,6 @@ Description: Glossary editor for localization — manage term lists, flag incons
  ```
 
 Package: l10n-lint
-Version: 1.16.0
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10)
-Filename: pool/main/l/l10n-lint/l10n-lint_1.16.0_all.deb
-Size: 32622
-MD5sum: 124ced12e794a2120ad91e8a9c11f668
-SHA1: 485b5d9fa15d7b6b5930e722992f07962eaf07c8
-SHA256: 4d4543b1199e3a02d509863807d07000e18e77c65a90203e29eb70f494475281
-Section: devel
-Priority: optional
-Homepage: https://github.com/yeager/l10n-lint
-Description: Linter for localization files (.po, .ts)
- This package is part of the Danne L10n Suite, a collection of
- localization and accessibility tools for Linux.
- .
- Linter for localization files (.po, .ts)
-
-Package: l10n-lint
-Version: 1.16.0-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Installed-Size: 160
-Depends: python3:any
-Filename: pool/main/l/l10n-lint/l10n-lint_1.16.0-1_all.deb
-Size: 32940
-MD5sum: 8ebf7b781f1bc418f8844d40124c5450
-SHA1: ce5fd6d88f5dac5a7cf3bf646867bb147f41b54a
-SHA256: baa69646704a3f27ab5ee0a38c47d419fec26f3ec92f3a0173224ba35831ce50
-Section: devel
-Priority: optional
-Homepage: https://github.com/yeager/l10n-lint
-Description: Linter for localization files (.po, .ts)
- l10n-lint checks PO and Qt TS translation files for common errors
- such as missing format specifiers, inconsistent punctuation,
- untranslated strings, and encoding issues.
- .
- It supports both command-line and GTK graphical interfaces.
-
-Package: l10n-lint
-Version: 1.17.1-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Installed-Size: 181
-Depends: python3:any
-Filename: pool/main/l/l10n-lint/l10n-lint_1.17.1-1_all.deb
-Size: 37844
-MD5sum: beb2efd2d43bf9bbe191612529027670
-SHA1: a120ee3979429d92416decf982e03ec2c2b8433a
-SHA256: 21064fa7e9c577535daf4dd3983c79218d77e424365180466d3325f9170c9c1f
-Section: devel
-Priority: optional
-Homepage: https://github.com/yeager/l10n-lint
-Description: Linter for localization files (.po, .ts)
- l10n-lint checks PO and Qt TS translation files for common errors
- such as missing format specifiers, inconsistent punctuation,
- untranslated strings, and encoding issues.
- .
- It supports both command-line and GTK graphical interfaces.
-
-Package: l10n-lint
-Version: 1.17.2-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Installed-Size: 191
-Depends: python3:any
-Filename: pool/main/l/l10n-lint/l10n-lint_1.17.2-1_all.deb
-Size: 39412
-MD5sum: 63ff7de6d1e5ee2c1c798bf3ec7cbf19
-SHA1: 5aadf01b8c0db2c6cd63ad27bdce4a1af174fc21
-SHA256: 4bc9b33b76e23ffafb104ac37a657879a92eb487c5c50146c6d87052fa677251
-Section: devel
-Priority: optional
-Homepage: https://github.com/yeager/l10n-lint
-Description: Linter for localization files (.po, .ts)
- l10n-lint checks PO and Qt TS translation files for common errors
- such as missing format specifiers, inconsistent punctuation,
- untranslated strings, and encoding issues.
- .
- It supports both command-line and GTK graphical interfaces.
-
-Package: l10n-lint
-Version: 1.18.0-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Installed-Size: 200
-Depends: python3:any
-Filename: pool/main/l/l10n-lint/l10n-lint_1.18.0-1_all.deb
-Size: 41782
-MD5sum: 65852823d8ac961b5e590c5cf381965f
-SHA1: c12c82d0f83e62430edc0d56d589ba77efb24404
-SHA256: f95f1a6469218174fbe99083e50cda5707f7eb2f3c41848591b9445e542220d4
-Section: devel
-Priority: optional
-Homepage: https://github.com/yeager/l10n-lint
-Description: Linter for localization files (.po, .ts)
- l10n-lint checks PO and Qt TS translation files for common errors
- such as missing format specifiers, inconsistent punctuation,
- untranslated strings, and encoding issues.
- .
- It supports both command-line and GTK graphical interfaces.
-
-Package: l10n-lint
-Version: 1.19.0-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Installed-Size: 213
-Depends: python3:any
-Filename: pool/main/l/l10n-lint/l10n-lint_1.19.0-1_all.deb
-Size: 43438
-MD5sum: ab005bc3dac63ef84c9976c0a7c1e487
-SHA1: a7f6437b649ff07b0e0e024f7673b2e5ec13bc23
-SHA256: ac72601f86f68e4035fef7cf77c2859f7ea9228494bf3ebdd1754599afe8927b
-Section: devel
-Priority: optional
-Homepage: https://github.com/yeager/l10n-lint
-Description: Linter for localization files (.po, .ts)
- l10n-lint checks PO and Qt TS translation files for common errors
- such as missing format specifiers, inconsistent punctuation,
- untranslated strings, and encoding issues.
- .
- It supports both command-line and GTK graphical interfaces.
-
-Package: l10n-lint
-Version: 1.23.31-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.9), python3-tomli
-Recommends: python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/l/l10n-lint/l10n-lint_1.23.31-1_all.deb
-Size: 73350
-MD5sum: abf6d0043e68cf3566a918c652c00077
-SHA1: 1d837962cc5e71d687674550af29413bea4a3008
-SHA256: 744116af175f46ca7244d944d2854d7b43c604fab83004ffc2a037c2ab900949
-Section: devel
-Priority: optional
-Homepage: https://github.com/yeager/l10n-lint
-Description: Linter for localization files (.po, .ts, .xlf/.xliff, .json, .arb, .resx)
- l10n-lint checks gettext .po, Qt .ts, XLIFF, JSON, ARB and ResX localization files for
- common issues: missing translations, fuzzy entries, placeholder
- mismatches, and more.
-
-Package: l10n-lint
-Version: 1.23.32-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.9), python3-tomli
-Recommends: python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/l/l10n-lint/l10n-lint_1.23.32-1_all.deb
-Size: 73492
-MD5sum: b349e4cf91e173675db56ac06256374f
-SHA1: 72f9325261738bb284a76cebc7cfc9648e6a2744
-SHA256: f8b6114e6ac996b4faa31d6c838716d88c2d45f2ce7f9198069bfc59e15874f2
-Section: devel
-Priority: optional
-Homepage: https://github.com/yeager/l10n-lint
-Description: Linter for localization files (.po, .ts, .xlf/.xliff, .json, .arb, .resx)
- l10n-lint checks gettext .po, Qt .ts, XLIFF, JSON, ARB and ResX localization files for
- common issues: missing translations, fuzzy entries, placeholder
- mismatches, and more.
-
-Package: l10n-lint
-Version: 1.23.34-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.9), python3-tomli
-Recommends: python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/l/l10n-lint/l10n-lint_1.23.34-1_all.deb
-Size: 74530
-MD5sum: 3fe3f2fc7350741c7661e71e166f9b69
-SHA1: 27b78c005f92fadd33b0d3ba599872d3492b61f1
-SHA256: c3c162d0ea1dc74b34c7710c97bfc188fb703344c329a8d3e476baa720b1d377
-Section: devel
-Priority: optional
-Homepage: https://github.com/yeager/l10n-lint
-Description: Linter for localization files (.po, .ts, .xlf/.xliff, .json, .arb, .toml, .resx)
- l10n-lint checks gettext .po, Qt .ts, XLIFF, JSON, ARB, TOML and ResX localization files for
- common issues: missing translations, fuzzy entries, placeholder
- mismatches, and more.
-
-Package: l10n-lint
 Version: 1.23.37-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
@@ -2100,21 +1201,6 @@ SHA256: 6577d32a2b9b9d6495eb19ccaa0fa3fa7174e84225dab0a08bafa4df821e372f
 Section: devel
 Priority: optional
 Description: Swedish localization l10n-lint
-
-Package: l10n-preview
-Version: 0.1.2-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/l/l10n-preview/l10n-preview_0.1.2-1_all.deb
-Size: 9344
-MD5sum: 6d0061d6b1174946b40d856f3fd706bc
-SHA1: fcc072a9e7832575d864394ed50a7cdc7a5d7fcd
-SHA256: a9038cd1e4a5388ff77547e8e62b4f6de66242ec04ce71be102a2d9b04e4cd85
-Section: devel
-Priority: optional
-Homepage: https://github.com/yeager/l10n-preview
-Description: Preview PO/TS translations in simulated UI elements
 
 Package: l10n-preview
 Version: 0.2.7
@@ -2136,21 +1222,6 @@ Description: Preview PO/TS translations in simulated UI elements
  ```bash
  sudo apt install l10n-preview
  ```
-
-Package: langpack-inspector
-Version: 0.1.2-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/l/langpack-inspector/langpack-inspector_0.1.2-1_all.deb
-Size: 12546
-MD5sum: fcf49ad1e7bacb43db3440c0bf703c34
-SHA1: 8c66894802fc12d7fd768deb03ca8b78348f4602
-SHA256: ea4aeb8738ab1e44464686d692bb3a8b9c178d4a1bcd71c3318076609525d516
-Section: devel
-Priority: optional
-Homepage: https://github.com/yeager/langpack-inspector
-Description: GTK4/Adwaita app to inspect Ubuntu language packs and find missing translations
 
 Package: langpack-inspector
 Version: 0.2.9
@@ -2222,22 +1293,6 @@ Description: Piper neural text-to-speech library
  shared library and development headers for Piper TTS.
  .
  Supports multiple languages including Swedish (Alma voice).
-
-Package: libretranslate-gui
-Version: 0.1.5
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/l/libretranslate-gui/libretranslate-gui_0.1.5_all.deb
-Size: 9462
-MD5sum: 7a9f1966a540ea82930ab58edfe34d61
-SHA1: 347ca7036e5270cc66c391792a0b72d3b7904372
-SHA256: 8d17edae6e007af9b0f658040412515415440d9dbdd02e6f759ac08785a7b47f
-Section: devel
-Priority: optional
-Homepage: https://github.com/yeager/libretranslate-gui
-Description: LibreTranslate assistant with GTK4 interface
- GTK4/Adwaita frontend for LibreTranslate machine translation API.
 
 Package: libretranslate-gui
 Version: 0.2.7
@@ -2320,23 +1375,6 @@ Description: Python library for parsing Microsoft Visio files
  natively without external C++ dependencies. Includes a visio2svg CLI tool.
 
 Package: linguaedit
-Version: 1.8.15
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-pip, python3-venv
-Filename: pool/main/l/linguaedit/linguaedit_1.8.15_all.deb
-Size: 291034
-MD5sum: f326de2ceed2b8a34ab0b63732c48e70
-SHA1: a23e02272932bc2f03f331b953eeb77d0ed2df11
-SHA256: 096a6aac927b6031b5dbb949a996cc4903a64e71e6bd57977cf70c045fc62145
-Section: devel
-Priority: optional
-Homepage: https://github.com/yeager/linguaedit
-Description: Qt6/PySide6 translation file editor
- LinguaEdit is a translation file editor supporting PO, TS, JSON,
- XLIFF, Android, ARB, PHP, and YAML files. Built with Qt6/PySide6.
-
-Package: linguaedit
 Version: 1.8.20
 Architecture: all
 Maintainer: Daniel Nylander <po@danielnylander.se>
@@ -2411,21 +1449,6 @@ Description: Sound discrimination and phoneme lottery for speech therapy
  GTK4/Adwaita app for children with speech and verbal dyspraxia.
 
 Package: locale-tester
-Version: 0.1.2-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/l/locale-tester/locale-tester_0.1.2-1_all.deb
-Size: 9740
-MD5sum: cee40e2f28d97d4dffcebe47e059dbcc
-SHA1: 188ae4d75667bf6363884ced86b5d6edc607f3fd
-SHA256: 95758d3afdeb5cecf8c2c5eaeb2ec6c6728dd1d4f5f3e6785eb59a90ea3813ea
-Section: devel
-Priority: optional
-Homepage: https://github.com/yeager/locale-tester
-Description: GTK4/Adwaita app for testing and comparing locale behavior on Linux
-
-Package: locale-tester
 Version: 0.2.7
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
@@ -2445,42 +1468,6 @@ Description: GTK4/Adwaita app for testing and comparing locale behavior on Linux
  ```bash
  sudo apt install locale-tester
  ```
-
-Package: log-viewer
-Version: 0.1.4
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/l/log-viewer/log-viewer_0.1.4_all.deb
-Size: 9330
-MD5sum: 2f73b201eaf2b6463ebf3eceb71ef8d6
-SHA1: eded58d9ba4eb68504216c75d1f278e0ac50b479
-SHA256: 183d318ebbf726fca19b04f725ed26e2630729300f07c0e5796fb1be95d63774
-Section: utils
-Priority: optional
-Homepage: https://github.com/yeager/log-viewer
-Description: GTK4 journalctl frontend
- Structured log viewer with filtering and syntax highlighting.
- Built with GTK4/Adwaita. Part of the [Danne L10n
- Suite](https://github.com/yeager/debian-repo).
- ```bash
- sudo apt install log-viewer
- ```
-
-Package: log-viewer
-Version: 0.1.4-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.9), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/l/log-viewer/log-viewer_0.1.4-1_all.deb
-Size: 8904
-MD5sum: 4ddaea9562b65bb71a2bb0562f38723a
-SHA1: f42a0b641bba05d96292cef833fd826945c598eb
-SHA256: 31669da6415e9ea777f2b8d982e2550eb9224167c2e2a813d93ca1857bcbe6fe
-Section: utils
-Priority: optional
-Homepage: https://github.com/yeager/log-viewer
-Description: System log viewer
 
 Package: log-viewer
 Version: 0.1.5-1
@@ -2535,27 +1522,6 @@ Description: Sensory regulation and calming strategies for autism and ADHD
  localization and accessibility tools for Linux.
  .
  Sensory regulation and calming strategies for autism and ADHD
-
-Package: makebread
-Version: 0.4.3
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/m/makebread/makebread_0.4.3_all.deb
-Size: 18904
-MD5sum: df2338758f1ad39a8ba9735a64edc31c
-SHA1: 3d289c758df06793728dd74c9cde31759c99cfca
-SHA256: c235eec919fd0d9074c835a66d6cfefa6256c9a0da590f29e3e3b3673600e3bb
-Section: utils
-Priority: optional
-Homepage: https://github.com/yeager/makebread
-Description: A simple bread machine recipe manager
- Bread machine recipe manager with timer calculations.
- Built with GTK4/Adwaita. Part of the [Danne L10n
- Suite](https://github.com/yeager/debian-repo).
- ```bash
- sudo apt install makebread
- ```
 
 Package: makebread
 Version: 0.4.3-1
@@ -2751,27 +1717,6 @@ Description: MoodTracker - GTK4 accessibility application
  MoodTracker is a GTK4 application designed for accessibility.
 
 Package: mqtt-dashboard
-Version: 0.1.4
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/m/mqtt-dashboard/mqtt-dashboard_0.1.4_all.deb
-Size: 10138
-MD5sum: e4c61950e0feb9601f111324e82b824f
-SHA1: 2eb762071e12f5127ba4469cc9aee377a3c6e39f
-SHA256: c3bac204a74b22e2242b289c3e02b8b486e7d37f3d5d3a936505430b28e28f73
-Section: utils
-Priority: optional
-Homepage: https://github.com/yeager/mqtt-dashboard
-Description: MQTT dashboard with GTK4/Adwaita
- MQTT topic dashboard for monitoring IoT devices.
- Built with GTK4/Adwaita. Part of the [Danne L10n
- Suite](https://github.com/yeager/debian-repo).
- ```bash
- sudo apt install mqtt-dashboard
- ```
-
-Package: mqtt-dashboard
 Version: 0.1.4-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
@@ -2785,27 +1730,6 @@ Section: utils
 Priority: optional
 Homepage: https://github.com/yeager/mqtt-dashboard
 Description: MQTT device dashboard
-
-Package: mqtt-inspector
-Version: 0.2.4
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/m/mqtt-inspector/mqtt-inspector_0.2.4_all.deb
-Size: 14178
-MD5sum: fb941e95dd617d8f3762239ebc305328
-SHA1: c05c50e323d75d51620ec0488289a02a7e359539
-SHA256: bf4b5423cc88251232a6ff9e89d9ace5a15bea97192374f26043fdfdb9546167
-Section: utils
-Priority: optional
-Homepage: https://github.com/yeager/mqtt-inspector
-Description: MQTT message inspector for IoT
- MQTT message inspector and debugger for IoT development.
- Built with GTK4/Adwaita. Part of the [Danne L10n
- Suite](https://github.com/yeager/debian-repo).
- ```bash
- sudo apt install mqtt-inspector
- ```
 
 Package: mqtt-inspector
 Version: 0.2.4-1
@@ -2860,40 +1784,6 @@ Description: GTK4 monitor for Debian FTP NEW queue with notifications
  ```
 
 Package: obd2-viewer
-Version: 0.2.4
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/o/obd2-viewer/obd2-viewer_0.2.4_all.deb
-Size: 23288
-MD5sum: 1a40067c95318d43942fcd7dc5f28791
-SHA1: 9e3cd420a8fbd42c1492fe374f8990044ff05404
-SHA256: aeecd746078b7973e3396953dc60c65ae6a6a1718ff0feeeee9050a8592e0fce
-Section: utils
-Priority: optional
-Homepage: https://github.com/yeager/obd2-viewer
-Description: OBD2 diagnostic data viewer and logger
- This package is part of the Danne L10n Suite, a collection of
- localization and accessibility tools for Linux.
- .
- OBD2 diagnostic data viewer and logger
-
-Package: obd2-viewer
-Version: 0.2.4-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/o/obd2-viewer/obd2-viewer_0.2.4-1_all.deb
-Size: 22746
-MD5sum: fd9c192dec01cb0042a012a759374734
-SHA1: 641ac77911652db0e7c9d7d1675f32cc6401d5f2
-SHA256: 01119450c00a357448ad75a7c17fbda40e8c38ab7f87d6cd7a5e2952262237bc
-Section: utils
-Priority: optional
-Homepage: https://github.com/yeager/obd2-viewer
-Description: OBD2 diagnostic data viewer and logger
-
-Package: obd2-viewer
 Version: 0.3.0
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
@@ -2925,27 +1815,6 @@ Description: Reimplementation of Captive and Liberation: Captive 2
  crawlers Captive (1990) and Liberation: Captive 2 (1993).
 
 Package: ordbyggaren
-Version: 0.2.5
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/o/ordbyggaren/ordbyggaren_0.2.5_all.deb
-Size: 12944
-MD5sum: 224bf7c31ce891474fc7c411d0b4a7d0
-SHA1: bf784da8410ba44a120e8f48e485946a3c05056e
-SHA256: b1227a3fe8e33ab4f92aa4fecd1724b907ac46bf87264aaaafb22ffba76ac0d9
-Section: education
-Priority: optional
-Homepage: https://github.com/yeager/ordbyggaren
-Description: Phonological training app - build words from sounds and letters
- This package is part of the Danne L10n Suite, a collection of
- Built with GTK4/Adwaita. Part of the [Danne L10n
- Suite](https://github.com/yeager/debian-repo).
- ```bash
- sudo apt install ordbyggaren
- ```
-
-Package: ordbyggaren
 Version: 0.2.5-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
@@ -2975,86 +1844,6 @@ Priority: optional
 Homepage: https://github.com/yeager/ordparaden
 Description: Word sequencing and articulation practice for CAS
  GTK4/Adwaita app for children with speech and verbal dyspraxia.
-
-Package: ordverk
-Version: 0.4-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Installed-Size: 1402
-Depends: python3-l10n-lint (>= 1.21.4), python3-lxml, python3-polib, python3-svlang (>= 0.2.2), python3:any, python3 (>= 3.11), python3-gi, gir1.2-gtk-4.0 (>= 4.10), gir1.2-adw-1 (>= 1.4), gettext, locales | locales-all
-Recommends: hunspell, aspell, python3-keyring, xdg-utils, language-pack-gnome-sv
-Filename: pool/main/o/ordverk/ordverk_0.4-1_all.deb
-Size: 1125152
-MD5sum: d84c12458ef92da14673ce88821f3d2b
-SHA1: f34837df74f22ef6a5d38446c05c8bff9ad3ec0b
-SHA256: af16c5d485a3484f31e0f98fc349a134019d6322e2a2ed0581d2bd35598e71db
-Section: text
-Priority: optional
-Homepage: https://github.com/yeager/ordverk
-Description: Swedish translation workbench for Linux
- Native GTK application for translating and reviewing PO, Qt TS, XLIFF and
- JSON files in Swedish, with translation memory, terminology, spellchecking,
- optional LLM assistance and translation-platform file transfers.
-
-Package: ordverk
-Version: 0.5-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Installed-Size: 1405
-Depends: python3-l10n-lint (>= 1.21.4), python3-lxml, python3-polib, python3-svlang (>= 0.2.2), python3:any, python3 (>= 3.11), python3-gi, gir1.2-gtk-4.0 (>= 4.10), gir1.2-adw-1 (>= 1.4), gettext, locales | locales-all
-Recommends: hunspell, aspell, python3-keyring, xdg-utils, language-pack-gnome-sv
-Filename: pool/main/o/ordverk/ordverk_0.5-1_all.deb
-Size: 1125720
-MD5sum: 4541f398caaf864098113120204caa2e
-SHA1: 886eeff1c7582a242b9602516e07daa180ffd7c4
-SHA256: 9d68f8be1edc80a54cf667ad1fe54563f59510cb0c43ee8d4e493c9e51a882c8
-Section: text
-Priority: optional
-Homepage: https://github.com/yeager/ordverk
-Description: Swedish translation workbench for Linux
- Native GTK application for translating and reviewing PO, Qt TS, XLIFF and
- JSON files in Swedish, with translation memory, terminology, spellchecking,
- optional LLM assistance and translation-platform file transfers.
-
-Package: ordverk
-Version: 0.6-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Installed-Size: 1405
-Depends: python3-l10n-lint (>= 1.21.4), python3-lxml, python3-polib, python3-svlang (>= 0.2.2), python3:any, python3 (>= 3.11), python3-gi, gir1.2-gtk-4.0 (>= 4.10), gir1.2-adw-1 (>= 1.4), gettext, locales | locales-all
-Recommends: hunspell, aspell, python3-keyring, xdg-utils, language-pack-gnome-sv
-Filename: pool/main/o/ordverk/ordverk_0.6-1_all.deb
-Size: 1125952
-MD5sum: ad5c49fc281ebf0a17c8807524e7e5b3
-SHA1: ebba6d626c72ba6ae674b70c678ae07a93d52a61
-SHA256: 7019e787219b02ee548c29e686f848ada4474f8463fb86871f8e10a969b9a4af
-Section: text
-Priority: optional
-Homepage: https://github.com/yeager/ordverk
-Description: Swedish translation workbench for Linux
- Native GTK application for translating and reviewing PO, Qt TS, XLIFF and
- JSON files in Swedish, with translation memory, terminology, spellchecking,
- optional LLM assistance and translation-platform file transfers.
-
-Package: ordverk
-Version: 0.7-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Installed-Size: 1429
-Depends: python3-l10n-lint (>= 1.21.4), python3-lxml, python3-polib, python3-svlang (>= 0.3.6), python3:any, python3 (>= 3.11), python3-gi, gir1.2-gtk-4.0 (>= 4.10), gir1.2-adw-1 (>= 1.4), gettext, locales | locales-all
-Recommends: hunspell, aspell, python3-keyring, xdg-utils, language-pack-gnome-sv
-Filename: pool/main/o/ordverk/ordverk_0.7-1_all.deb
-Size: 1131604
-MD5sum: 76c4329e4db0ae183fad704a27cc09de
-SHA1: 196947ec7d3f22f5ffc9128b17ce6aab9d184c8c
-SHA256: 92cd9295625da28c336f012aaaeb838d9d64d0986dba5aac69199b05dc6df9ff
-Section: text
-Priority: optional
-Homepage: https://github.com/yeager/ordverk
-Description: Swedish translation workbench for Linux
- Native GTK application for translating and reviewing PO, Qt TS, XLIFF and
- JSON files in Swedish, with translation memory, terminology, spellchecking,
- optional LLM assistance and translation-platform file transfers.
 
 Package: ordverk
 Version: 0.7.1-1
@@ -3096,58 +1885,6 @@ Description: Practice board with visual feedback for children
  Practice board with visual feedback for children
 
 Package: packetlens
-Version: 0.2.7
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/p/packetlens/packetlens_0.2.7_all.deb
-Size: 37366
-MD5sum: c0f10880562799904233320f6c7d5e8a
-SHA1: 61c119deff2dcdc48e8a891fb9b039908b5cdaad
-SHA256: 37fc25b15b2184cd801d94b9454f1dfd1347c2ed9d92b7a495d118ed5bc20e63
-Section: utils
-Priority: optional
-Homepage: https://github.com/yeager/packetlens
-Description: Tool: PacketLens - network packet capture viewer
- This package is part of the Danne L10n Suite, a collection of
- localization and accessibility tools for Linux.
- .
- PacketLens - network packet capture viewer
-
-Package: packetlens
-Version: 0.2.7-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/p/packetlens/packetlens_0.2.7-1_all.deb
-Size: 37254
-MD5sum: f3cf34389d8071b4e72942bee2457598
-SHA1: 2b896d91ce7aad293f47caf10441b0917343cfa6
-SHA256: a658384b0d38819fff6ff379d1e83df351c18ced5c93629dd9f9d7234a876394
-Section: net
-Priority: optional
-Homepage: https://github.com/yeager/pcap-viewer
-Description: GTK4 network capture analyzer
- PacketLens is a GTK4/Adwaita application for analyzing network
- captures with protocol stats, DNS/TLS/HTTP analysis, and file extraction.
-
-Package: packetlens
-Version: 0.2.8-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0 (>= 4.10), gir1.2-adw-1, python3-scapy, python3-magic
-Filename: pool/main/p/packetlens/packetlens_0.2.8-1_all.deb
-Size: 49966
-MD5sum: 700672aef9368b95d63d26bb5661276b
-SHA1: 90fd91ce48aa194ca30b048fe77971be1e411fbc
-SHA256: 8df74541d1dfd4e0dcf965871287797c795b25f9204d91e518f0937d86871b33
-Section: net
-Priority: optional
-Homepage: https://github.com/yeager/pcap-viewer
-Description: GTK4 network packet analyzer and PCAP viewer
- Inspect network captures and analyze DNS, HTTP and TLS traffic.
-
-Package: packetlens
 Version: 0.2.9-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
@@ -3162,26 +1899,6 @@ Priority: optional
 Homepage: https://github.com/yeager/pcap-viewer
 Description: GTK4 network packet analyzer and PCAP viewer
  Inspect network captures and analyze DNS, HTTP and TLS traffic.
-
-Package: paintbrush
-Version: 1.4.0-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Installed-Size: 120
-Depends: python3, python3-gi, python3-gi-cairo, gir1.2-gtk-4.0, gir1.2-adw-1, gir1.2-gdkpixbuf-2.0
-Filename: pool/main/p/paintbrush/paintbrush_1.4.0-1_all.deb
-Size: 23724
-MD5sum: 3c5045c665c408d615662dfb1f19ae1f
-SHA1: 5f150012f25921b839e1f4187f35d5567c5c3390
-SHA256: 4c0ce9ad9857cf0e41fd17d43d0201ab2e2a731ef972b7198cca5376e56c584e
-Section: graphics
-Priority: optional
-Homepage: https://github.com/yeager/paintbrush
-Description: Simple painting and drawing application for Linux
- PaintBrush is a simple yet powerful paint program for Linux, inspired by
- classic paint applications. Features include layers, crop, rotate, gradient
- fill, brush shapes, clipboard support, and multiple export formats.
- Built with GTK4 and libadwaita for a modern GNOME experience.
 
 Package: paintbrush
 Version: 2.0.0-3
@@ -3238,21 +1955,6 @@ Homepage: https://github.com/yeager/pcap-viewer
 Description: GTK4 network capture analyzer with protocol stats
  PacketLens is a GTK4 network capture analyzer with file extraction,
  protocol stats, DNS/TLS/HTTP analysis. Built with libadwaita.
-
-Package: pecsbrada
-Version: 0.3.5-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.9), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/p/pecsbrada/pecsbrada_0.3.5-1_all.deb
-Size: 225526
-MD5sum: 78de3ae7bcddd7d3e27ad7b75128ae24
-SHA1: 3bd26a8c0e515567cee0c0d9c8c03b5cf5f874e9
-SHA256: 9902596dd71f901cabb2dc81552f56b37dc45d13c41d2f916b956cefa9e0604d
-Section: utils
-Priority: optional
-Homepage: https://github.com/yeager/pecsbrada
-Description: PECS communication board
 
 Package: pecsbrada
 Version: 0.3.6-1
@@ -3315,27 +2017,6 @@ Description: Swedish TTS voice for Piper - Alma (medium quality)
  and standalone Piper installations.
 
 Package: po-diff
-Version: 1.0.1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/p/po-diff/po-diff_1.0.1_all.deb
-Size: 7242
-MD5sum: 95c6acf69949f9d0e8e3e8e881a4bf22
-SHA1: 4501d808c44ead089265ef059b3e10379e19a1ba
-SHA256: e80ef0a3e4d410f887515b37ad99efb86c1523fb7f7ee4e4f488555fbe26bd7f
-Section: utils
-Priority: optional
-Homepage: https://github.com/yeager/po-diff
-Description: Visual diff tool for PO translation files
- Compare PO/TS translation files and show differences.
- Built with Python CLI. Part of the [Danne L10n
- Suite](https://github.com/yeager/debian-repo).
- ```bash
- sudo apt install po-diff
- ```
-
-Package: po-diff
 Version: 1.0.1-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
@@ -3374,79 +2055,6 @@ Description: GTK4 app for reviewing .po translations with diff view, comments an
  ```
 
 Package: po-translate
-Version: 1.5.8
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-polib
-Filename: pool/main/p/po-translate/po-translate_1.5.8_all.deb
-Size: 14780
-MD5sum: c524c382865b0d16c8824f73cef80529
-SHA1: 20bc42e900c5ab965cd64a3d1049cb3ceaf351cf
-SHA256: 6c430163daadea491a87e940172188dd3bd5d24d809525767266a3fdf86c6b61
-Section: devel
-Priority: optional
-Homepage: https://github.com/yeager/po-translate
-Description: Batch translate PO and TS localization files
- A CLI tool for batch translating PO and TS files using
- various translation APIs (Google, DeepL, Claude, etc.).
-
-Package: po-translate
-Version: 1.5.8-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.9)
-Filename: pool/main/p/po-translate/po-translate_1.5.8-1_all.deb
-Size: 17350
-MD5sum: 743420d9ee4bd5afcfd3799fb4f0c96d
-SHA1: 88086f2721905dc30f91a012d9d5c06825f754a9
-SHA256: 264847e4ec3f04c507b1ad18c72f04edaee1eab37fc9ff51d24cf018f5eaa191
-Section: devel
-Priority: optional
-Homepage: https://github.com/yeager/po-translate
-Description: Batch translate .po and .ts files using AI
- Batch translate .po and .ts localization files using AI or free translation
- services.
- Built with Python CLI. Part of the [Danne L10n
- Suite](https://github.com/yeager/debian-repo).
- ```bash
- sudo apt install po-translate
- ```
-
-Package: po-translate
-Version: 1.6.1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10)
-Filename: pool/main/p/po-translate/po-translate_1.6.1_all.deb
-Size: 16058
-MD5sum: 270e4d6b85e336fa856b1b65b41fb934
-SHA1: 4f002e95fbd0e22b20803d74734eef374bc9168b
-SHA256: 3306c14a0163d383637a4ada01bfbdc7f70298611d9c4be3bbdb9314b3e9692b
-Section: devel
-Priority: optional
-Homepage: https://github.com/yeager/po-translate
-Description: Batch translate PO and TS localization files
- A CLI tool for batch translating PO and TS files using
- various translation APIs (Google, DeepL, Claude, etc.).
-
-Package: po-translate
-Version: 1.6.2-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.9)
-Filename: pool/main/p/po-translate/po-translate_1.6.2-1_all.deb
-Size: 15784
-MD5sum: cc1c22a30b7077a3595d1c7fee1c97ab
-SHA1: 0392ff1c6e788173414668b3f022bea2c40fce7b
-SHA256: 866addb51ab63558966353250395915ac192fafbc9f286ef362ac4466fbaa5ff
-Section: devel
-Priority: optional
-Homepage: https://github.com/yeager/po-translate
-Description: Translate PO files using multiple translation services
- po-translate translates gettext PO files using various services
- including DeepL, Google, OpenAI, Anthropic, and more.
-
-Package: po-translate
 Version: 1.6.3-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
@@ -3462,27 +2070,6 @@ Homepage: https://github.com/yeager/po-translate
 Description: Translate PO files using multiple translation services
  po-translate translates gettext PO files using various services
  including DeepL, Google, OpenAI, Anthropic, and more.
-
-Package: process-explorer
-Version: 0.1.4
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/p/process-explorer/process-explorer_0.1.4_all.deb
-Size: 9166
-MD5sum: 452b784218a842c6ba458f511da63de3
-SHA1: 40d6491954993b072fa68bbf587a951427cddae9
-SHA256: 4dd933e11e16189abe6f50f97ebebf90b4c1e1d0a5e36eea90d4668f643f65aa
-Section: utils
-Priority: optional
-Homepage: https://github.com/yeager/process-explorer
-Description: GTK4 process explorer - htop in a GUI
- System process explorer with resource usage graphs.
- Built with GTK4/Adwaita. Part of the [Danne L10n
- Suite](https://github.com/yeager/debian-repo).
- ```bash
- sudo apt install process-explorer
- ```
 
 Package: process-explorer
 Version: 0.1.4-1
@@ -3568,31 +2155,6 @@ Description: Swedish localization support library l10n-lint
  Includes the upstream command-line entry points.
 
 Package: python3-libvisio-ng
-Source: libvisio-ng
-Version: 0.7.0-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Installed-Size: 264
-Depends: python3-olefile, python3:any
-Recommends: python3-cairosvg
-Filename: pool/main/p/python3-libvisio-ng/python3-libvisio-ng_0.7.0-1_all.deb
-Size: 52762
-MD5sum: 5405b5e0c40ecb643af92b5618a16ff9
-SHA1: afe8b6b15a4a4b3cebbba1cc0dcb6516d98363c2
-SHA256: 7bfe1a54e1fd1475cfff105195713120a1d1837aba57c6c75fe08f8da323cf4b
-Section: python
-Priority: optional
-Homepage: https://github.com/yeager/libvisio-ng
-Description: Pure-Python parser for Microsoft Visio files (.vsdx/.vsd)
- libvisio-ng is a pure-Python library for parsing Microsoft Visio files
- in both modern XML (.vsdx) and legacy binary (.vsd) formats. It
- supports themes, gradients, shadows, hatching, connectors, master
- shapes, NURBS, splines, embedded images, and layers.
- .
- It surpasses the C++ libvisio in feature coverage and is actively
- maintained. It includes a visio2svg command-line converter.
-
-Package: python3-libvisio-ng
 Version: 0.7.2-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
@@ -3660,27 +2222,6 @@ Section: utils
 Priority: optional
 Description: ReadAloud - GTK4 accessibility application
  ReadAloud is a GTK4 application designed for accessibility.
-
-Package: regex-tester
-Version: 0.1.4
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/r/regex-tester/regex-tester_0.1.4_all.deb
-Size: 9328
-MD5sum: d76073917bb1a0301f994ed7d87fdd8d
-SHA1: a2c5b5880e19935c4b06e3483688ced037bb7e7f
-SHA256: d47d55d0cd98091e6212a714a399e020c065f4b870b40d6669c8592f214b7503
-Section: utils
-Priority: optional
-Homepage: https://github.com/yeager/regex-tester
-Description: Visual regex tester with GTK4/Adwaita
- Interactive regular expression tester with match highlighting.
- Built with GTK4/Adwaita. Part of the [Danne L10n
- Suite](https://github.com/yeager/debian-repo).
- ```bash
- sudo apt install regex-tester
- ```
 
 Package: regex-tester
 Version: 0.1.4-1
@@ -3772,21 +2313,6 @@ Description: GTK4 RPM Policy Checker
  localization and accessibility tools for Linux.
  .
  GTK4 RPM Policy Checker
-
-Package: rutinkompis
-Version: 0.3.5-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.9), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/r/rutinkompis/rutinkompis_0.3.5-1_all.deb
-Size: 224390
-MD5sum: de1fedce7faee839e20f62289d8bfef9
-SHA1: 0418ab7a19af139cf022f92aca47730ba4d40b1b
-SHA256: 50b6038013ae78dd9f35734135548c78f8192f2540bcd4aa629e5691d429918f
-Section: utils
-Priority: optional
-Homepage: https://github.com/yeager/rutinkompis
-Description: Daily routine companion for children
 
 Package: rutinkompis
 Version: 0.3.6-1
@@ -3965,21 +2491,6 @@ Description: Swedish accessibility application built with GTK4 and Python3
  This package provides sleepcoach for users who need accessibility support.
 
 Package: snap-l10n
-Version: 0.1.2-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/s/snap-l10n/snap-l10n_0.1.2-1_all.deb
-Size: 12064
-MD5sum: 7e154c25a2e59b4461b5c7f67dda89a6
-SHA1: 590a998a7ab936eea65a7dbbd1bef4934f1974e8
-SHA256: 177535f939e0315937f02982b42ad9da041e0442c31b5b11777e3f0106b5165f
-Section: devel
-Priority: optional
-Homepage: https://github.com/yeager/snap-l10n
-Description: View snap package translation status
-
-Package: snap-l10n
 Version: 0.2.12
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
@@ -4074,132 +2585,6 @@ Priority: optional
 Description: StoryMaker - Interactive stories for children with Piper TTS
 
 Package: svlang
-Version: 0.1.7-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3
-Filename: pool/main/s/svlang/svlang_0.1.7-1_all.deb
-Size: 5534
-MD5sum: 72962b94e03af05bad811858f51a6bb5
-SHA1: 83eacf056625d76fa6630e049bd5c4c438d8a517
-SHA256: 68a5f8159321e1023d201b8139db652155e41b8f48f0859edb153d4ed17b9538
-Section: devel
-Priority: optional
-Homepage: https://github.com/yeager/svlang
-Description: Swedish NLP toolkit for translators
- This package is part of the Danne L10n Suite, a collection of
- localization and accessibility tools for Linux.
- .
- Swedish NLP toolkit for translators
-
-Package: svlang
-Version: 0.1.7-2
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Installed-Size: 2692
-Depends: python3:any
-Filename: pool/main/s/svlang/svlang_0.1.7-2_all.deb
-Size: 827324
-MD5sum: 9dee928ae095636560c685dcc3e32ccc
-SHA1: c9aa5e20ca4882b7a0d3c1f301b6967d201a470b
-SHA256: 0b7ac79e602db09379594aa2f1fb90872325db12a364b226581a2a76f40c951b
-Section: text
-Priority: optional
-Homepage: https://github.com/yeager/svlang
-Description: Swedish language analysis tool
- svlang is a command-line tool for analyzing Swedish text. It provides
- grammar checking, word frequency analysis, readability scoring, and
- other linguistic analysis features for the Swedish language.
-
-Package: svlang
-Version: 0.2.0-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Installed-Size: 2711
-Depends: python3:any
-Filename: pool/main/s/svlang/svlang_0.2.0-1_all.deb
-Size: 831798
-MD5sum: e9971ebbde8e0abb348cd6ff9b9dd5bd
-SHA1: 4cb70ba5a0dcb4bc6772f3651d64cfe07b02510f
-SHA256: 8db2f3c185010ed0c8cf35743fb25b00d50fd12cf1a89e1452b33c0593f009a0
-Section: text
-Priority: optional
-Homepage: https://github.com/yeager/svlang
-Description: Swedish language analysis tool
- svlang is a command-line tool for analyzing Swedish text. It provides
- grammar checking, word frequency analysis, readability scoring, and
- other linguistic analysis features for the Swedish language.
-
-Package: svlang
-Version: 0.2.0-2
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Installed-Size: 2825
-Depends: python3 (>= 3.10)
-Recommends: python3-polib, hunspell, hunspell-sv
-Filename: pool/main/s/svlang/svlang_0.2.0-2_all.deb
-Size: 815180
-MD5sum: 375abdae9065284551b92de921259aba
-SHA1: 21c86d7321c97caabad6e7313c9b057ae81e637c
-SHA256: 0fab3992f58489cc050bbccad9315c28ab6a88b3c96c1d6a2e159186c36ac85e
-Section: text
-Priority: optional
-Homepage: https://github.com/yeager/svlang
-Description: Swedish language tools for translators
- Built from upstream commit d29fcbc33390fb87859b34698706e893b140b6a7.
-
-Package: svlang
-Version: 0.2.23-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10)
-Filename: pool/main/s/svlang/svlang_0.2.23-1_all.deb
-Size: 841838
-MD5sum: 7effe6a5cb76c6a1c55c945d75387d2d
-SHA1: 562a5151cd355b35f130e2bf0b56ee764f78bbfa
-SHA256: ea0fbf335d5f9f0895fe8d6ff7f2e02dba35b616eb11d9915f7f4788803a3a9e
-Section: text
-Priority: optional
-Homepage: https://github.com/yeager/svlang
-Description: Swedish NLP toolkit for translators
- svlang checks Swedish text for svengelska, consistency issues,
- compound word errors, and readability (LIX score).
-
-Package: svlang
-Version: 0.2.24-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10)
-Filename: pool/main/s/svlang/svlang_0.2.24-1_all.deb
-Size: 841956
-MD5sum: 2454deccf17957b000269edacf877e2b
-SHA1: a8bd65f8567167465fe90d722d6a431d58123d65
-SHA256: 619534b7a2c3fd734397bc7864932358c5b2306f6ede2e7b48d9291f3cd47e85
-Section: text
-Priority: optional
-Homepage: https://github.com/yeager/svlang
-Description: Swedish NLP toolkit for translators
- svlang checks Swedish text for svengelska, consistency issues,
- compound word errors, and readability (LIX score).
-
-Package: svlang
-Version: 0.3.0-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10)
-Filename: pool/main/s/svlang/svlang_0.3.0-1_all.deb
-Size: 843900
-MD5sum: 7e6587014259a954c4fbd4024d7f2a6c
-SHA1: 40a33bc18b162d4ac5dceabacb48d74cbc38294f
-SHA256: 2aad2020a682272ba930543f7d30582cb10b3511af0811d7ad9111c3b89aa780
-Section: text
-Priority: optional
-Homepage: https://github.com/yeager/svlang
-Description: Swedish NLP toolkit for translators
- svlang checks Swedish text for svengelska, consistency issues,
- compound word errors, and readability (LIX score).
-
-Package: svlang
 Version: 0.3.6-2
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
@@ -4219,23 +2604,6 @@ Homepage: https://github.com/yeager/svlang
 Description: Språkgranskning av svenska texter
 
 Package: swedish-foss-terminology
-Version: 20260918-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Installed-Size: 140365
-Depends: python3 (>= 3.10)
-Filename: pool/main/s/swedish-foss-terminology/swedish-foss-terminology_20260918-1_all.deb
-Size: 13572908
-MD5sum: ffca6cc1aa62f511cf5baf707c91b7cd
-SHA1: bd9847586e4aa45c11b56246fa63419f9abd932b
-SHA256: 29dc78a374c67cb3e74cb313e158357059d844ab0aa35ad0932a9c63094ff2b0
-Section: text
-Priority: optional
-Homepage: https://github.com/yeager/swedish-foss-terminology
-Description: Swedish terminology for open source software
- Built from upstream commit 73d68c8531a83a8429214fb9fb37cca5b5160f6a.
-
-Package: swedish-foss-terminology
 Version: 20261217-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
@@ -4248,52 +2616,6 @@ Section: text
 Priority: optional
 Homepage: https://github.com/yeager/swedish-foss-terminology
 Description: Svensk terminologi för fri programvara
-
-Package: swedish-tm
-Version: 20260918-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Installed-Size: 277137
-Depends: python3 (>= 3.10)
-Suggests: python3-polib, gettext
-Filename: pool/main/s/swedish-tm/swedish-tm_20260918-1_all.deb
-Size: 35619592
-MD5sum: c6f8e3b9d5dfff2aae3e21c1ef94380a
-SHA1: a94dad71bd4c8e03318013ac55233faffa6fc28e
-SHA256: d14081b4ffdae81b02bb9bb582ece01efa4d14c76a95078dd0f092ee62c60ecb
-Section: text
-Priority: optional
-Homepage: https://github.com/yeager/swedish-tm
-Description: Swedish translation memory for open source software
- Built from upstream commit 359390fce7a17db50de4722db14331cb9e9735b2.
-
-Package: swedish-tm
-Version: 20261215-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10)
-Filename: pool/main/s/swedish-tm/swedish-tm_20261215-1_all.deb
-Size: 77226694
-MD5sum: af41036cd62b3ea04c75e930e613932e
-SHA1: bf1d5930d00989f2b30940bf34e61c1f89c7ceee
-SHA256: bb1f129f12d31573147cd562f9ffa78fca8e0a62ef225a969f939081599915ae
-Section: devel
-Priority: optional
-Description: Swedish localization swedish-tm
-
-Package: swedish-tm
-Version: 20261217-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Filename: pool/main/s/swedish-tm/swedish-tm_20261217-1_all.deb
-Size: 49272272
-MD5sum: cef3afd634ec0f628983d51ed751f3d5
-SHA1: 6985cbb9e165c002f8e3498c307081296ab52dc4
-SHA256: 3ae46e8fb58c81f7de1555d6733d46b5e3b386959eebbc0baade538845c2e082
-Section: text
-Priority: optional
-Homepage: https://github.com/yeager/swedish-tm
-Description: Svenska översättningsminnen
 
 Package: swedish-tm
 Version: 20261217-2
@@ -4309,27 +2631,6 @@ Priority: optional
 Homepage: https://github.com/yeager/swedish-tm
 Description: English to Swedish translation memories for free software
  Includes 179 TMX memories, 31 PO exports and a map of previous filenames.
-
-Package: sysinfo-gtk
-Version: 0.1.2
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/s/sysinfo-gtk/sysinfo-gtk_0.1.2_all.deb
-Size: 12584
-MD5sum: 251fa755377d31965736c63369d8693e
-SHA1: e57b8589f87f4a63586cec935f5761e146a8782b
-SHA256: f75467d0f88a7628c7daec1424aa2de29e9657c1b8de671d61ed5365d4df1375
-Section: utils
-Priority: optional
-Homepage: https://github.com/yeager/sysinfo-gtk
-Description: GTK4/Adwaita system information and benchmark tool
- System information viewer — a modern hardinfo2 alternative.
- Built with GTK4/Adwaita. Part of the [Danne L10n
- Suite](https://github.com/yeager/debian-repo).
- ```bash
- sudo apt install sysinfo-gtk
- ```
 
 Package: sysinfo-gtk
 Version: 0.1.3
@@ -4379,25 +2680,6 @@ Description: TaskBreaker - GTK4 accessibility application
  TaskBreaker is a GTK4 application designed for accessibility.
 
 Package: tidskollen
-Version: 0.2.5
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/t/tidskollen/tidskollen_0.2.5_all.deb
-Size: 11518
-MD5sum: b79946756ded2a7d6374fd72455f00c8
-SHA1: e0746317eefb0bfb0cf6ca607282154b923869e7
-SHA256: 45a3645ad773d016278bb405a06ab2f823a3c18bf41156e65e7e0632d53033a7
-Section: education
-Priority: optional
-Homepage: https://github.com/yeager/tidskollen
-Description: Visual Time Timer for classrooms and children with autism
- This package is part of the Danne L10n Suite, a collection of
- localization and accessibility tools for Linux.
- .
- Visual Time Timer for classrooms and children with autism
-
-Package: tidskollen
 Version: 0.2.5-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
@@ -4411,21 +2693,6 @@ Section: utils
 Priority: optional
 Homepage: https://github.com/yeager/tidskollen
 Description: Visual schedule timer for children with autism
-
-Package: tm-manager
-Version: 0.1.2-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/t/tm-manager/tm-manager_0.1.2-1_all.deb
-Size: 13932
-MD5sum: 46f7b61ae8c4d337cd2eaa126cd4fcb9
-SHA1: 2cd43741df68060094360b8c98eec0f0843deffa
-SHA256: e194e9d85b2985cba6d1f6756a6fc75f80a17929b41df3a85a806e7d1686ef8b
-Section: devel
-Priority: optional
-Homepage: https://github.com/yeager/tm-manager
-Description: Manage local Translation Memory files (TMX)
 
 Package: tm-manager
 Version: 0.2.12
@@ -4446,27 +2713,6 @@ Description: Manage local Translation Memory files (TMX)
  Suite](https://github.com/yeager/debian-repo).
  ```bash
  sudo apt install tm-manager
- ```
-
-Package: tp-lint
-Version: 1.8.4-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3, python3-requests
-Filename: pool/main/t/tp-lint/tp-lint_1.8.4-1_all.deb
-Size: 19032
-MD5sum: 4126d269e62c47c2fd923111649eb187
-SHA1: 0eb6643dfe05ae89a48c4d4b2d1319b6f415ad35
-SHA256: d5af052136fffaa896ff7d53871a387c8eb55387d93a7df9e82bf073758c8d3e
-Section: utils
-Priority: optional
-Homepage: https://github.com/yeager/tp-lint
-Description: Translation Project lint tool
- Lint PO files from the Translation Project for common errors.
- Built with Python CLI. Part of the [Danne L10n
- Suite](https://github.com/yeager/debian-repo).
- ```bash
- sudo apt install tp-lint
  ```
 
 Package: tp-lint
@@ -4546,27 +2792,6 @@ Description: GTK4 tool to track library transitions in Debian and Ubuntu
  ```
 
 Package: tts-tester
-Version: 0.2.4
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/t/tts-tester/tts-tester_0.2.4_all.deb
-Size: 15486
-MD5sum: ca64107a78ea22435900fbaa23a9ce08
-SHA1: 533c0515b138e7c67b9a9a649945c85280992de2
-SHA256: 7d652063bb835a0074af8b83119ff25867b8bdab8774c0937136728b5ace7fcd
-Section: utils
-Priority: optional
-Homepage: https://github.com/yeager/tts-tester
-Description: Text-to-speech engine comparison tool
- Text-to-speech engine comparison and testing tool.
- Built with GTK4/Adwaita. Part of the [Danne L10n
- Suite](https://github.com/yeager/debian-repo).
- ```bash
- sudo apt install tts-tester
- ```
-
-Package: tts-tester
 Version: 0.2.4-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
@@ -4596,81 +2821,6 @@ Description: GTK setup and GNOME Files badges for cloud sync
  Uses OneDrive Client for Linux and rclone as separate per-user engines.
 
 Package: ubuntu-l10n
-Version: 0.3.11-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1, python3-bs4, python3-requests, python3-lxml
-Filename: pool/main/u/ubuntu-l10n/ubuntu-l10n_0.3.11-1_all.deb
-Size: 19546
-MD5sum: 29f431bb8ee34e0bd3079fc7fc057678
-SHA1: b64c9d54c2ff61ef44997d87561fe04ba16b7c71
-SHA256: 4fce7934c6f57441bd3f88b270b711c29a9a79481b28795d389c2699fc61df23
-Section: devel
-Priority: optional
-Homepage: https://github.com/yeager/ubuntu-l10n
-Description: Ubuntu/Launchpad translation statistics viewer
-
-Package: ubuntu-l10n
-Version: 0.3.12-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1, python3-bs4, python3-requests, python3-lxml
-Filename: pool/main/u/ubuntu-l10n/ubuntu-l10n_0.3.12-1_all.deb
-Size: 20140
-MD5sum: b2c8b3ac14799101a364e1c44d5f4166
-SHA1: eca25a3251d942946878893d66d92309e941e399
-SHA256: 810ecaa3c9a1577213e57ddb5e23bc79b1628b24e9d9f20d6e80cefc818cd830
-Section: devel
-Priority: optional
-Homepage: https://github.com/yeager/ubuntu-l10n
-Description: Ubuntu/Launchpad translation statistics viewer
-
-Package: ubuntu-l10n
-Version: 0.3.13-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1, python3-bs4, python3-requests, python3-lxml
-Filename: pool/main/u/ubuntu-l10n/ubuntu-l10n_0.3.13-1_all.deb
-Size: 20540
-MD5sum: dcdf5b3c23a7b9ce798608a74929efd1
-SHA1: a5e9c0d5f2cd783d3eec51059241e4cf40c5b363
-SHA256: a67e0a514c4804524e872889be3ce90d5f1e584ac539eeb1629ae423829d50e1
-Section: devel
-Priority: optional
-Homepage: https://github.com/yeager/ubuntu-l10n
-Description: Ubuntu/Launchpad translation statistics viewer
-
-Package: ubuntu-l10n
-Version: 0.3.14-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1, python3-bs4, python3-requests, python3-lxml
-Filename: pool/main/u/ubuntu-l10n/ubuntu-l10n_0.3.14-1_all.deb
-Size: 20784
-MD5sum: 7128eb76237741049b4081225a0f1faf
-SHA1: 196e46333a931b9ebcf30b8fa50a17e755bc3045
-SHA256: 57fb30fd4249424fb06b5f6b0b19c6b33ddbf16c0d38c29cd2a71c430afb6e8e
-Section: devel
-Priority: optional
-Homepage: https://github.com/yeager/ubuntu-l10n
-Description: Ubuntu/Launchpad translation statistics viewer
-
-Package: ubuntu-l10n
-Version: 0.3.15-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1, python3-bs4, python3-requests, python3-lxml
-Filename: pool/main/u/ubuntu-l10n/ubuntu-l10n_0.3.15-1_all.deb
-Size: 20840
-MD5sum: f3a4acaa8de2551c449a0e9f9d9bbe20
-SHA1: 241beda75ef94dc291f77c862a2637a2269cc7f0
-SHA256: 9bf5eccd7bf00c43eb77ad8e7c0d9af3655cb6eaeb516bd99931d3dadad6d3c8
-Section: devel
-Priority: optional
-Homepage: https://github.com/yeager/ubuntu-l10n
-Description: Ubuntu/Launchpad translation statistics viewer
-
-Package: ubuntu-l10n
 Version: 0.3.16-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
@@ -4684,93 +2834,6 @@ Section: devel
 Priority: optional
 Homepage: https://github.com/yeager/ubuntu-l10n
 Description: Ubuntu/Launchpad translation statistics viewer
-
-Package: ubuntu-l10n
-Version: 0.3.6
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/u/ubuntu-l10n/ubuntu-l10n_0.3.6_all.deb
-Size: 15042
-MD5sum: 4ed3786c96b34963c46d21a4a51ba528
-SHA1: 62aa0bd688455d6b993323d17ac58242e54410fc
-SHA256: f96f54f64f9cae8c88321c6dce7879b6f37b2a1a61a96fed0ad32a3c90b18bf1
-Section: utils
-Priority: optional
-Homepage: https://github.com/yeager/ubuntu-l10n
-Description: Ubuntu/Launchpad translation statistics viewer
- This package is part of the Danne L10n Suite, a collection of
- localization and accessibility tools for Linux.
- .
- Ubuntu/Launchpad translation statistics viewer
-
-Package: ubuntu-start
-Version: 0.3.45-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@nylander.se>
-Depends: python3, python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/u/ubuntu-start/ubuntu-start_0.3.45-1_all.deb
-Size: 383738
-MD5sum: 33e264561c7ba346f1a8053438124ba4
-SHA1: c4888c1aaa1bf3b9cf9f1ce348a8e27dc1a5d58a
-SHA256: 08ea10bbeeeb399a2bda4bfe1aa75d85b51b168d3b327cec8ae8272b79d3141b
-Section: utils
-Priority: optional
-Homepage: https://github.com/yeager/ubuntu-start
-Description: Ubuntu Desktop first-run and device troubleshooting guide
- A GTK application with step-by-step Ubuntu guides, hardware and network
- troubleshooting, accessibility help and a Swedish translation.
-
-Package: ubuntu-start
-Version: 0.3.54-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@nylander.se>
-Depends: python3, python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/u/ubuntu-start/ubuntu-start_0.3.54-1_all.deb
-Size: 386220
-MD5sum: 6acec48a9658427f5e206b9f7d616fb8
-SHA1: 0ccc875a17ab9c8c9b2a0be5b71f0a5372b7df9e
-SHA256: e6d41592aac51ba4361b2ceb4d3f53d775eacf77ee7a4e9b73c778341570bb9b
-Section: utils
-Priority: optional
-Homepage: https://github.com/yeager/ubuntu-start
-Description: Ubuntu Desktop first-run and device troubleshooting guide
- A GTK application with step-by-step Ubuntu guides, hardware and network
- troubleshooting, accessibility help and a Swedish translation.
-
-Package: ubuntu-start
-Version: 0.3.56-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@nylander.se>
-Depends: python3, python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/u/ubuntu-start/ubuntu-start_0.3.56-1_all.deb
-Size: 387480
-MD5sum: 0905a282afef73404c8401cae60b51d2
-SHA1: dd63482a99f4b093ec103040f943e141b1fd5c82
-SHA256: daa6d1d9cdda194f4d68e8f8d6b09b54bbc3f2f0cf828b6b37c037caf64af0b8
-Section: utils
-Priority: optional
-Homepage: https://github.com/yeager/ubuntu-start
-Description: Ubuntu Desktop first-run and device troubleshooting guide
- A GTK application with step-by-step Ubuntu guides, hardware and network
- troubleshooting, accessibility help and a Swedish translation.
-
-Package: ubuntu-start
-Version: 0.3.57-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@nylander.se>
-Depends: python3, python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/u/ubuntu-start/ubuntu-start_0.3.57-1_all.deb
-Size: 387696
-MD5sum: 9b754c572893cb15e85b2e45b8a5cd74
-SHA1: 66e24216ba31aa4fbbf9ac8b42ca35c6b8eab0f7
-SHA256: 7f615afe03a9f5a6571545e3609b38700434575fb3ef67f1f1889e8c3d85baac
-Section: utils
-Priority: optional
-Homepage: https://github.com/yeager/ubuntu-start
-Description: Ubuntu Desktop first-run and device troubleshooting guide
- A GTK application with step-by-step Ubuntu guides, hardware and network
- troubleshooting, accessibility help and a Swedish translation.
 
 Package: ubuntu-start
 Version: 0.3.58-1
@@ -4809,50 +2872,6 @@ Description: Visual decision helper for children with autism/NPF
  Visual decision helper for children with autism/NPF
 
 Package: vsdview
-Version: 0.5.0-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Installed-Size: 107
-Depends: python3 (>= 3.10), python3-gi, libvisio-ng (>= 0.6.0), gir1.2-gtk-4.0, gir1.2-adw-1, gir1.2-rsvg-2.0
-Recommends: librsvg2-bin
-Filename: pool/main/v/vsdview/vsdview_0.5.0-1_all.deb
-Size: 19044
-MD5sum: 4927f01d0a2a5458950c606be5180a42
-SHA1: c48782c1eaefbf4488102abe9b896fb9490e0b20
-SHA256: 308d63be00edbcbe48d0407beb2125faa90c34b88635b5fbc5fde28f97ae97c9
-Section: graphics
-Priority: optional
-Homepage: https://github.com/yeager/vsdview
-Description: Read-only viewer for Microsoft Visio files
- VSDView is a read-only viewer for Microsoft Visio files (.vsdx and .vsd),
- built with GTK4 and libadwaita. Uses libvisio-ng for native Visio file
- parsing — no external dependencies needed.
-
-Package: vsdview
-Version: 0.6.0-1
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Installed-Size: 116
-Depends: python3-gi, python3:any, python3-libvisio-ng (>= 0.5.0), gir1.2-gtk-4.0, gir1.2-adw-1, gir1.2-rsvg-2.0
-Recommends: librsvg2-bin
-Filename: pool/main/v/vsdview/vsdview_0.6.0-1_all.deb
-Size: 20118
-MD5sum: c872e17818806c65822b46f1b50bea30
-SHA1: 94dc7e30e3f92995d0bede6223d1059bffeb9525
-SHA256: 7dea9320552947ab484cff7f34296374eecf545952b609ce3e7682c74b7a9528
-Section: graphics
-Priority: optional
-Homepage: https://github.com/yeager/vsdview
-Description: Read-only viewer for Microsoft Visio files
- VSDView is a read-only viewer for Microsoft Visio files (.vsdx and .vsd),
- built with GTK4 and libadwaita. It uses libvisio-ng for native Visio file
- parsing with support for both modern XML and legacy binary formats.
- .
- Features include interactive zoom, pan/drag navigation, shape info panel,
- shape tree sidebar, measurement tool, minimap, SVG export, layer
- visibility toggles, clickable hyperlinks, and search.
-
-Package: vsdview
 Version: 0.6.3-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
@@ -4884,101 +2903,6 @@ Description: WaitTimer - GTK4 accessibility application
  WaitTimer is a GTK4 application designed for accessibility.
 
 Package: wifi-analyzer
-Version: 0.1.32
-Architecture: all
-Maintainer: Daniel Nylander <po@danielnylander.se>
-Installed-Size: 542
-Depends: python3:any, gir1.2-adw-1, gir1.2-gtk-4.0, network-manager, python3-cairo, python3-gi-cairo, python3-gi
-Recommends: iw
-Filename: pool/main/w/wifi-analyzer/wifi-analyzer_0.1.32_all.deb
-Size: 268208
-MD5sum: 2848f5b22f66edc35900b7fe69682e31
-SHA1: 7834975f183cc46784870b245bda78164d9869b0
-SHA256: 92efc61c12764e95d48685bf06056c42ab90e107dcab1c93b54b331f16297cf1
-Section: net
-Priority: optional
-Homepage: https://www.danielnylander.se
-Description: GTK application for inspecting nearby Wi-Fi networks
- WiFi Analyzer displays nearby access points, their signal strength, channel,
- security mode, overlap and regulatory hints through NetworkManager.
-
-Package: wifi-analyzer
-Version: 0.1.33
-Architecture: all
-Maintainer: Daniel Nylander <po@danielnylander.se>
-Installed-Size: 550
-Depends: python3:any, gir1.2-adw-1, gir1.2-gtk-4.0, network-manager, python3-cairo, python3-gi-cairo, python3-gi
-Recommends: iw
-Filename: pool/main/w/wifi-analyzer/wifi-analyzer_0.1.33_all.deb
-Size: 269528
-MD5sum: 791a079c87366629d4f611fa4ff0e0ba
-SHA1: 14a190a67d47c37e0c4248f0db1e845d876c718e
-SHA256: ddfa410eabf5b4275047600bdc29acba323bf01b34024194c8694a6cb5aef1f4
-Section: net
-Priority: optional
-Homepage: https://www.danielnylander.se
-Description: GTK application for inspecting nearby Wi-Fi networks
- WiFi Analyzer displays nearby access points, their signal strength, channel,
- security mode, overlap and regulatory hints through NetworkManager.
-
-Package: wifi-analyzer
-Version: 0.1.34
-Architecture: all
-Maintainer: Daniel Nylander <po@danielnylander.se>
-Installed-Size: 553
-Depends: python3:any, gir1.2-adw-1, gir1.2-gtk-4.0, network-manager, python3-cairo, python3-gi-cairo, python3-gi
-Recommends: iw
-Filename: pool/main/w/wifi-analyzer/wifi-analyzer_0.1.34_all.deb
-Size: 270096
-MD5sum: 442f731c0b6812eac7f47dab7ee9964e
-SHA1: 8cbd1795e62d87b882a17002d36647fef0824436
-SHA256: ee2a963fc69e47ed340ed6aa65d2965f2ebfd775fe73ce8f3bf14f22b474f345
-Section: net
-Priority: optional
-Homepage: https://www.danielnylander.se
-Description: GTK application for inspecting nearby Wi-Fi networks
- WiFi Analyzer displays nearby access points, their signal strength, channel,
- security mode, overlap and regulatory hints through NetworkManager.
-
-Package: wifi-analyzer
-Version: 0.1.35
-Architecture: all
-Maintainer: Daniel Nylander <po@danielnylander.se>
-Installed-Size: 553
-Depends: python3:any, gir1.2-adw-1, gir1.2-gtk-4.0, network-manager, python3-cairo, python3-gi-cairo, python3-gi
-Recommends: iw
-Filename: pool/main/w/wifi-analyzer/wifi-analyzer_0.1.35_all.deb
-Size: 270428
-MD5sum: 6b2f6474f9a4bb00067ac812f3d5d171
-SHA1: 6b9a416c3dd32ed27d956dadfa0d3c6d92badbe8
-SHA256: 80b04c354eaae6ce7827f7a8a88709e11354e8ceca702b61f4eac8b9276bbd26
-Section: net
-Priority: optional
-Homepage: https://www.danielnylander.se
-Description: GTK application for inspecting nearby Wi-Fi networks
- WiFi Analyzer displays nearby access points, their signal strength, channel,
- security mode, overlap and regulatory hints through NetworkManager.
-
-Package: wifi-analyzer
-Version: 0.1.36
-Architecture: all
-Maintainer: Daniel Nylander <po@danielnylander.se>
-Installed-Size: 553
-Depends: python3:any, gir1.2-adw-1, gir1.2-gtk-4.0, network-manager, python3-cairo, python3-gi-cairo, python3-gi
-Recommends: iw
-Filename: pool/main/w/wifi-analyzer/wifi-analyzer_0.1.36_all.deb
-Size: 270560
-MD5sum: e3964da572880c0a617bb1590bb19eb6
-SHA1: fa10b68b63589d9aa36dac6d2e4fe9f2ea3f34c0
-SHA256: d2abab99288a6567f9ce42636d50705eebc584d5e4604483fe582c330a547993
-Section: net
-Priority: optional
-Homepage: https://www.danielnylander.se
-Description: GTK application for inspecting nearby Wi-Fi networks
- WiFi Analyzer displays nearby access points, their signal strength, channel,
- security mode, overlap and regulatory hints through NetworkManager.
-
-Package: wifi-analyzer
 Version: 0.1.37
 Architecture: all
 Maintainer: Daniel Nylander <po@danielnylander.se>
@@ -4996,48 +2920,6 @@ Homepage: https://www.danielnylander.se
 Description: GTK application for inspecting nearby Wi-Fi networks
  WiFi Analyzer displays nearby access points, their signal strength, channel,
  security mode, overlap and regulatory hints through NetworkManager.
-
-Package: wifi-analyzer
-Version: 0.1.4
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/w/wifi-analyzer/wifi-analyzer_0.1.4_all.deb
-Size: 10454
-MD5sum: b6fb922ae1afa58506d0da37f661526f
-SHA1: 1f80a1406e3cb27460461fc026b169fda8f93ab8
-SHA256: 500730bb39b322823341482d6871fa401c7842cb0767f4fac4e0fd2e0562b897
-Section: net
-Priority: optional
-Homepage: https://github.com/yeager/wifi-analyzer
-Description: WiFi Analyzer — GTK4/Adwaita app for WiFi network analysis
- Wi-Fi signal analyzer and channel scanner.
- Built with GTK4/Adwaita. Part of the [Danne L10n
- Suite](https://github.com/yeager/debian-repo).
- ```bash
- sudo apt install wifi-analyzer
- ```
-
-Package: zigbee-manager
-Version: 0.1.4
-Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/z/zigbee-manager/zigbee-manager_0.1.4_all.deb
-Size: 9896
-MD5sum: 2912dcf67db5ff9111eb1e50173c68cb
-SHA1: 229588867a49e2b2cc10434fc6fae67fc10aff6b
-SHA256: 1c3836bc51109f81110f6e176d12cb8dd0a33302cceeb20bf3f239ca94f34d04
-Section: utils
-Priority: optional
-Homepage: https://github.com/yeager/zigbee-manager
-Description: Zigbee device management via Zigbee2MQTT
- Zigbee device manager for smart home networks.
- Built with GTK4/Adwaita. Part of the [Danne L10n
- Suite](https://github.com/yeager/debian-repo).
- ```bash
- sudo apt install zigbee-manager
- ```
 
 Package: zigbee-manager
 Version: 0.1.4-1
