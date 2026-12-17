@@ -4252,6 +4252,21 @@ Priority: optional
 Homepage: https://github.com/yeager/swedish-tm
 Description: Svenska översättningsminnen
 
+Package: swedish-tm
+Version: 20261217-2
+Architecture: all
+Maintainer: Daniel Nylander <daniel@danielnylander.se>
+Filename: pool/main/s/swedish-tm/swedish-tm_20261217-2_all.deb
+Size: 40047344
+MD5sum: ddad6e84565a5f3c73563c57ff30e223
+SHA1: 5459a6c3a125281aa8f8a4972c99e2e0070adefe
+SHA256: f17c5b2a83fbc2aacb251179338bc33da5bd5cfce4b9bea75e06df6bee802476
+Section: text
+Priority: optional
+Homepage: https://github.com/yeager/swedish-tm
+Description: English to Swedish translation memories for free software
+ Includes 179 TMX memories, 31 PO exports and a map of previous filenames.
+
 Package: sysinfo-gtk
 Version: 0.1.2
 Architecture: all
