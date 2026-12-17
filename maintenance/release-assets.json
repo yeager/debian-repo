@@ -886,5 +886,13 @@
     "size": 1116268,
     "url": "https://github.com/yeager/ordverk/releases/download/v0.7.1/ordverk_0.7.1-1_all.deb",
     "sha256": "3bcbfebb1256540d811e1e522c41bb89ad6aabea28889851cc6aee3032878215"
+  },
+  {
+    "repo": "yeager/aspell-sv",
+    "tag": "v2026.12.17",
+    "name": "aspell-sv_2026.12.17-1_all.deb",
+    "size": 1074236,
+    "url": "https://github.com/yeager/aspell-sv/releases/download/v2026.12.17/aspell-sv_2026.12.17-1_all.deb",
+    "sha256": "1c682f2b9363fea28c48e43747ddd9a154738efe8af75b268efdf167fe972d35"
   }
 ]
