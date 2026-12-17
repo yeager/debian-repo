@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Wed, 16 Dec 2026 18:08:44 +0000
+Date: Thu, 17 Dec 2026 00:21:44 +0000
 MD5Sum:
  830de87115e9bcbd6a1df034992f0104 191292 main/binary-amd64/Packages
  d78e53ad47b98090ab614c9c81e744b7 45145 main/binary-amd64/Packages.gz
@@ -62,17 +62,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsi060ACgkQ17Re0nue
-u2N18xAAkyb25FMXqLLIxouUNDH9wEgtXPqkR2wgF2DBfu7HMdSsI8H7o5PoYzyx
-WN76vu4KIxeRuun47t6oqQ/06TEdj52nMbodfXpiCKXcjH6cB8Z7y64mBLwjwjJZ
-Suuf4wEMGDpmae/xkIl2S+1kLcz6cQDqh5S8651ZbZoAit+Vf7jL8N2H9P5f8US9
-zdOTu/K3udCmCu1zad/ABMpeVz+4Pp1qxH2KAC2o1dCK11Qp2Ly62QScU0Bk8Jtx
-q0IqNOcpO4kEQ0IbwYe163cyuTttN8x1FcMdyhI7A4pwn6JB9oxDXaN1y8LkCLmE
-SY6Ru0gcnUzo7uw4OdiCo0tjVbQDOFsyBAlbfVMqJcBjx0qdIRZ2bMQItpvJG4+K
-Xa2Pnx0qbUK0OmTYDn1CnpRM+Qx2XyOjcLOPKJBXBW/uKKQNxEFjKxidZKZwfuzS
-Q5ymnE0/UIq+rgPNSSwG/5x+gpFZP0AwrG7eLNc4pTeZRyOZNpqHi720cqKk37Wx
-mHxnK09+RN4BrJ4e1/SHaNDPkP3o94ZCpwvyBcqrccOedUzAp0EHtueRCXXWfW5z
-nTA+hgKraFv7/9SHmuPLIbNFOmfrDJxL+brcFG5CUvGGI9fKjmEzCoVooI7mf4tf
-fmQJA8lrnAClOsvdL8p4zETtPJ9SrjGNrMbk4B0eLfJ8wdfbvQE=
-=yO+G
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsjKxkACgkQ17Re0nue
+u2P7ow//Q/LLcsWxYkiYpwBsqwamJwiSGG/nycyf3oyEIs6amsgxVrUonKY7zVRR
+bm11hy//7DjeYMPAbw1UtgDw6GheoUBtO56v1UQz2gwkX+nmpUtsmeLnr0XTqs6y
+ckczhWqbv4zIBfm9/mJ7m4JEl3h2to/OTYEqHvP0yGqBKESJLkRpc2LZLt1V5Nu+
+QrCETR42HnPkvakbh7122LKFP2D2Q91gsZCG9UPtsMlmjFTm3sqQtYJUD8bRjWju
+AwMw6Wo8g1KZL65N7wgYJxLCH1eb0Ob49MIjeB+DPoASWI6XgcTGitTv2jgwmOzF
+ySS/hNji2qpKZrrRiN8IoszcnLUxjbfBLAd3cY1ffZcCfbF1jwgEmQLXNtOMl7Nv
+rZTJFAhk48yxbvaceAqR5rVpJqvFrvdLdLS/0KtAVWAAzN4M5THHPSYMLBxmc9Dt
+zKMHmWzSntbHxFsUAcUjwm0jQDmDtf/rpwF4TnOnHkdYbAnGORwggXfwBANzoc9X
+bKYSQ6jWEEy5env3uD7qKvmyL+FN6N6GaPbRNRVJ/ATPSeTcMJ+EJG74gMkh++ZM
+Sk9qrtHJ9KEUVdI4zcSiNcnJPvBIK195bmxARa5DkFvVsPVfdN7DE5uhbaJIYsFc
+uDwRH17f/yBnXtR/WRJo+Ul6jveA6cSecsNagikS2rKmE9pi8nk=
+=zOxY
 -----END PGP SIGNATURE-----
