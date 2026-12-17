@@ -822,5 +822,53 @@
     "size": 77226694,
     "url": "https://github.com/yeager/swedish-tm/releases/download/v1.1.35/swedish-tm_20261215-1_all.deb",
     "sha256": "bb1f129f12d31573147cd562f9ffa78fca8e0a62ef225a969f939081599915ae"
+  },
+  {
+    "repo": "yeager/ordverk",
+    "tag": "v0.7",
+    "name": "ordverk_0.7-1_all.deb",
+    "size": 1131604,
+    "url": "https://github.com/yeager/ordverk/releases/download/v0.7/ordverk_0.7-1_all.deb",
+    "sha256": "92cd9295625da28c336f012aaaeb838d9d64d0986dba5aac69199b05dc6df9ff"
+  },
+  {
+    "repo": "yeager/svlang",
+    "tag": "v0.3.6",
+    "name": "python3-fluent-syntax_0.19.0-1_all.deb",
+    "size": 16600,
+    "url": "https://github.com/yeager/svlang/releases/download/v0.3.6/python3-fluent-syntax_0.19.0-1_all.deb",
+    "sha256": "e918b6457448fc6dbd9075c07f412e120be66566387cdeaac391dfa12f607eb2"
+  },
+  {
+    "repo": "yeager/svlang",
+    "tag": "v0.3.6",
+    "name": "svlang_0.3.6-2_all.deb",
+    "size": 1102856,
+    "url": "https://github.com/yeager/svlang/releases/download/v0.3.6/svlang_0.3.6-2_all.deb",
+    "sha256": "5f7e003c8dbffe2bcddc3f066a7bf52c9061776bc7175ffa0e8121f6be6558ee"
+  },
+  {
+    "repo": "yeager/hunspell-sv",
+    "tag": "v2026.12.17",
+    "name": "hunspell-sv_2026.12.17-1_all.deb",
+    "size": 1258112,
+    "url": "https://github.com/yeager/hunspell-sv/releases/download/v2026.12.17/hunspell-sv_2026.12.17-1_all.deb",
+    "sha256": "eadb91396a6a39e23ef690b999d8c9ddd08526afa69dd5ed6a1f6f5a49eafc84"
+  },
+  {
+    "repo": "yeager/swedish-tm",
+    "tag": "v1.1.36",
+    "name": "swedish-tm_20261217-1_all.deb",
+    "size": 49272272,
+    "url": "https://github.com/yeager/swedish-tm/releases/download/v1.1.36/swedish-tm_20261217-1_all.deb",
+    "sha256": "3ae46e8fb58c81f7de1555d6733d46b5e3b386959eebbc0baade538845c2e082"
+  },
+  {
+    "repo": "yeager/swedish-foss-terminology",
+    "tag": "v1.1.4",
+    "name": "swedish-foss-terminology_20261217-1_all.deb",
+    "size": 29186616,
+    "url": "https://github.com/yeager/swedish-foss-terminology/releases/download/v1.1.4/swedish-foss-terminology_20261217-1_all.deb",
+    "sha256": "3b25a48b3e33ec69f3872266bfceaed3aa5e40140ce95bdc1d25ed0f52e59690"
   }
 ]
