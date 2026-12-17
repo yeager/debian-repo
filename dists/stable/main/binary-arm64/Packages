@@ -1,36 +1,30 @@
 Package: anpr-viewer
-Version: 0.4.0
+Version: 0.4.1-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/a/anpr-viewer/anpr-viewer_0.4.0_all.deb
-Size: 15518
-MD5sum: 7d55287eed04190b2d3aa2ddaac51a44
-SHA1: b4e724ba9945d4d215d57603248f3efe9e7798f7
-SHA256: c7ac612af458900c26c37a3118753db0378f5985404d5cb1ae6df0f77227a0e3
+Depends: gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi
+Filename: pool/main/a/anpr-viewer/anpr-viewer_0.4.1-1_all.deb
+Size: 18790
+MD5sum: eeac55b4972e4108a358eb4a4076400a
+SHA1: bc9c36d1d15ab4f34df25082324319db39384260
+SHA256: d109eae36bcbce0656021298efc95c599898923525b3fb37150cf676314694d4
 Section: utils
 Priority: optional
 Homepage: https://github.com/yeager/anpr-viewer
 Description: GTK4 license plate recognition from video streams and files
- License plate recognition from video streams and files using Tesseract OCR
- and ffmpeg.
- Built with GTK4/Adwaita. Part of the [Danne L10n
- Suite](https://github.com/yeager/debian-repo).
- ```bash
- sudo apt install anpr-viewer
- ```
+ Desktop application with its own scalable icon and launcher assets.
 
 Package: apt-changelog-viewer
-Version: 0.1.8-1
+Version: 0.1.9-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Installed-Size: 57
+Installed-Size: 64
 Depends: python3:any, python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/a/apt-changelog-viewer/apt-changelog-viewer_0.1.8-1_all.deb
-Size: 12038
-MD5sum: dcb738f994495dc4424d9207a1e2bc0f
-SHA1: da9b751c958e5ed72ce9aac93a6064d11cc94617
-SHA256: 497a4e495a1f536c11027da0b7a326a2014dbe77cf405c86b32e7364e004b567
+Filename: pool/main/a/apt-changelog-viewer/apt-changelog-viewer_0.1.9-1_all.deb
+Size: 12986
+MD5sum: 5f42795870c278ad729c4942aa427973
+SHA1: 6163137c352004896aa1fef817ce6734776cda25
+SHA256: f66f8a2211f021e6a3d14cd0662ee4602f6f3971001ecd45b7799bd4995e755a
 Section: devel
 Priority: optional
 Homepage: https://github.com/yeager/apt-changelog-viewer
@@ -136,39 +130,36 @@ Description: GTK4 frontend for autopkgtest Debian test framework
  ```
 
 Package: beloningskartan
-Version: 0.1.7
+Version: 0.1.8-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/b/beloningskartan/beloningskartan_0.1.7_all.deb
-Size: 9306
-MD5sum: 846d5731a8790828fad8312304b539de
-SHA1: 5b037d89eef276967a5a82a57aa4797e0f11d067
-SHA256: 7997b6c3286620c548ecf038e0ddff8b2204d37e8beb3050ffcb51005b505aa9
-Section: education
+Depends: gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi
+Filename: pool/main/b/beloningskartan/beloningskartan_0.1.8-1_all.deb
+Size: 14388
+MD5sum: 2065f0edf8491092205952b2795c18f7
+SHA1: 0510a45f6736eea76533457b65fbb9d80f97749c
+SHA256: e5e2beb4bce5ee73d6fcdccfd4704c3cb9ee62bd465456ddafab7c9c254bd6f3
+Section: utils
 Priority: optional
 Homepage: https://github.com/yeager/beloningskartan
 Description: Visual reward system with stars and goals
- This package is part of the Danne L10n Suite, a collection of
- localization and accessibility tools for Linux.
- .
- Visual reward system with stars and goals
+ Desktop application with its own scalable icon and launcher assets.
 
 Package: berattarverkstan
-Version: 0.1.0-1
+Version: 0.1.1-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/b/berattarverkstan/berattarverkstan_0.1.0_all.deb
-Size: 4498
-MD5sum: 3637352be852582318b55ff24f8d92bf
-SHA1: cd9d0a479beb231bf1e9e467676cbc01c3db89b2
-SHA256: 95fa3f8b63153e4b7698666d2dcca3e95b80ed1d6ab8ff65ced131c3e967a03b
-Section: education
+Depends: gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi
+Filename: pool/main/b/berattarverkstan/berattarverkstan_0.1.1-1_all.deb
+Size: 5676
+MD5sum: db92862014b182a485624ae471a4c7a9
+SHA1: e62475c841573e8bde097895a8396f83fd458f7c
+SHA256: 567de7790693f6cf32e5a98bc486180ca0f4273b6bda04e7e1f0eeedcab8d6d8
+Section: utils
 Priority: optional
 Homepage: https://github.com/yeager/berattarverkstan
 Description: Narrative building and story sequencing for language therapy
- GTK4/Adwaita app for children with speech and verbal dyspraxia.
+ Desktop application with its own scalable icon and launcher assets.
 
 Package: bildordbok
 Version: 0.3.6-1
@@ -186,22 +177,20 @@ Homepage: https://github.com/yeager/bildordbok
 Description: Picture dictionary with ARASAAC images
 
 Package: bildquiz
-Version: 1.0.0-1
+Version: 1.0.1-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Installed-Size: 37
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/b/bildquiz/bildquiz_1.0.0-1_all.deb
-Size: 5926
-MD5sum: 5861fb86233a1574e56c22d9fa3473a7
-SHA1: daa9225423136ea52d7fd27ced70fb70ec3e98e9
-SHA256: 5100afdc8738ecb817fbe1909166be656ce038690b989d4b1efc7ff1cf8a6e64
-Section: education
+Depends: gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi, python3-requests
+Filename: pool/main/b/bildquiz/bildquiz_1.0.1-1_all.deb
+Size: 7270
+MD5sum: 73c1dc56db525cb5bc88039674432e2f
+SHA1: a7dad840107a731e12f4871c373ea2c691bd5b49
+SHA256: 45a3f5445f084a05888d86c26204ffbe6b142115ae10805b52a6dd27298dc92f
+Section: utils
 Priority: optional
 Homepage: https://github.com/yeager/bildquiz
-Description: Picture Quiz - Interactive visual quiz for children
- Interactive visual quiz app with ARASAAC pictograms designed for children with autism and special educational needs.
- Built with GTK4/Adwaita. Part of the autism apps suite.
+Description: bildquiz desktop application
+ Desktop application with its own scalable icon and launcher assets.
 
 Package: bildschema
 Version: 0.3.6-1
@@ -225,25 +214,20 @@ Description: Visual daily schedule with image support for children with autism
  ```
 
 Package: bildstod
-Version: 0.4.7
+Version: 0.4.9-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/b/bildstod/bildstod_0.4.7_all.deb
-Size: 167624
-MD5sum: 589dd009435b3487d91309040807bab9
-SHA1: f899ecb9280a80ceac2ed4594ebdd4e13721dbc1
-SHA256: 0b208eaace5945f6037a4b8c06cf108e196c295977bbcbeb82925606ebb67615
-Section: education
+Depends: gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi
+Filename: pool/main/b/bildstod/bildstod_0.4.9-1_all.deb
+Size: 363348
+MD5sum: ea8d0191bb58ed4611915b5df5976042
+SHA1: 8ab3d7edccefe2d2c28a2270ea9ca0610bde2b7f
+SHA256: a138b93c89f26da4df9ffbde5fdc3edb7efbe4d5619be0c496319ccc60d4fe40
+Section: utils
 Priority: optional
 Homepage: https://github.com/yeager/bildstod
 Description: Visual schedule and picture support tool with ARASAAC integration
- Visual communication tool with ARASAAC pictogram search and boards.
- Built with GTK4/Adwaita. Part of the [Danne L10n
- Suite](https://github.com/yeager/debian-repo).
- ```bash
- sudo apt install bildstod
- ```
+ Desktop application with its own scalable icon and launcher assets.
 
 Package: bokstavsresan
 Version: 0.1.2-1
@@ -316,25 +300,20 @@ Homepage: https://github.com/yeager/cert-watch
 Description: TLS certificate monitoring tool
 
 Package: cldr-viewer
-Version: 0.1.9
+Version: 0.1.10-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/c/cldr-viewer/cldr-viewer_0.1.9_all.deb
-Size: 10942
-MD5sum: a3690f35cf6dfe04bdcf482a70a7a495
-SHA1: 79f8ce12ac4fea163e07481568b068c3b656ed96
-SHA256: ea3f5d5caa5a1ae6c95f09d11a7eb3753ef4a2928b581df4124689feb8ba6b09
+Depends: gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi
+Filename: pool/main/c/cldr-viewer/cldr-viewer_0.1.10-1_all.deb
+Size: 130086
+MD5sum: 2f1367b82f9f52d8834268e36e8fa5e7
+SHA1: a6b89d7eabb9c29d697ffcb8ccd8293c252f5045
+SHA256: 0727efdc545cf0958b2e6bd0af44e50b0de7e87cd1e65d470c54aab2cc4582ad
 Section: utils
 Priority: optional
 Homepage: https://github.com/yeager/cldr-viewer
 Description: GTK4/Adwaita app to visualize Unicode CLDR locale data completeness
- Visualize Unicode CLDR locale data completeness per language.
- Built with GTK4/Adwaita. Part of the [Danne L10n
- Suite](https://github.com/yeager/debian-repo).
- ```bash
- sudo apt install cldr-viewer
- ```
+ Desktop application with its own scalable icon and launcher assets.
 
 Package: clipkeeper
 Version: 0.2.1-1
@@ -379,21 +358,20 @@ Description: CodeLingo - GTK4 accessibility application
  CodeLingo is a GTK4 application designed for accessibility.
 
 Package: commonvoice-status
-Version: 0.2.0-1
+Version: 0.2.1-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/c/commonvoice-status/commonvoice-status_0.2.0-1_all.deb
-Size: 10336
-MD5sum: 1e4ef9ba2695a84c4c29efec20331753
-SHA1: 7c55c34dee21eb937d3af3373333b5d30f204523
-SHA256: cc49bed57b59a9b77ded6f393b7143b291bc8b93d8da94e231de2fd5106e40a1
-Section: devel
+Depends: gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi
+Filename: pool/main/c/commonvoice-status/commonvoice-status_0.2.1-1_all.deb
+Size: 61458
+MD5sum: 321023dfa8746ce41554dcbd8d797c9f
+SHA1: 84b00657879b35ab69324a74038f15d7b9de144e
+SHA256: 953e775d1af1ce66b662aa28646cbeb2362aeb626b5128278da2aec7577f4705
+Section: utils
 Priority: optional
 Homepage: https://github.com/yeager/commonvoice-status
-Description: Mozilla Common Voice translation status viewer
- A GTK4/Adwaita application for viewing Mozilla Common Voice
- translation and recording statistics.
+Description: View Mozilla Common Voice recording statistics per language
+ Desktop application with its own scalable icon and launcher assets.
 
 Package: communityboard
 Version: 0.1.0-1
@@ -411,21 +389,20 @@ Description: CommunityBoard - GTK4 accessibility application
  CommunityBoard is a GTK4 application designed for accessibility.
 
 Package: cve-monitor
-Version: 0.3.6
+Version: 0.3.7-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1, python3-requests
-Filename: pool/main/c/cve-monitor/cve-monitor_0.3.6_all.deb
-Size: 75966
-MD5sum: 0727a91abf650de138359861fddd95f1
-SHA1: e5e1b2b42e0e7204b9d9fd6cbfd437f19e38fa61
-SHA256: 61d87c48bb9d516637522c3cfc3c25c8ee468a32160a236341897c8cc7ef4372
+Depends: gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi
+Filename: pool/main/c/cve-monitor/cve-monitor_0.3.7-1_all.deb
+Size: 37024
+MD5sum: cfb14a7b0b4c3d441ce712cd73249c89
+SHA1: 420349e3b57ed1da434341320768e46fd78aae6c
+SHA256: 24ea07203553b2e52614ba2691a2e1c38cc73ff0bcba5ea4097ac26d98fc6a06
 Section: utils
 Priority: optional
 Homepage: https://github.com/yeager/cve-monitor
 Description: Monitor CVE vulnerabilities for installed system packages
- Monitor CVE vulnerabilities for installed system packages via NVD, GCVE, and EUVD.
- Built with GTK4/Adwaita. Part of the Danne L10n Suite.
+ Desktop application with its own scalable icon and launcher assets.
 
 Package: dagboken
 Version: 0.1.0-1
@@ -484,24 +461,20 @@ Description: GTK4 tool for managing Debconf template translations
  built-in side-by-side editor, and submit translations via email.
 
 Package: debconf-translator
-Version: 0.4.0-1
+Version: 0.4.2-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Installed-Size: 129
-Depends: python3-gi, python3:any, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/d/debconf-translator/debconf-translator_0.4.0-1_all.deb
-Size: 24346
-MD5sum: 6497e43b4ed014e562290a2b7b99d5dd
-SHA1: 7d2ce50e636b1e760f087ee91d99f5e0bd4dc108
-SHA256: 2c8cde39c0b6692a26230e5b87a068444269d656743e9562bf66f996baaefd39
-Section: devel
+Depends: gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi
+Filename: pool/main/d/debconf-translator/debconf-translator_0.4.2-1_all.deb
+Size: 29916
+MD5sum: c8c166b17998af58d8f3ba2d21d470cf
+SHA1: 2c024fdd7aecd7c7abcbe76e094e7fe7a12778b1
+SHA256: 548f84b5f6c7df39f7d09d3c386a3452299f4a3bdad42434be5771d05847d190
+Section: utils
 Priority: optional
 Homepage: https://github.com/yeager/debconf-translator
-Description: GTK4 tool for managing Debconf template translations
- Debconf Translation Manager helps translators work with Debian package
- configuration dialogs (debconf templates). Features include a dashboard
- with translation statistics, built-in PO editor, review board tracking,
- and BTS submission tools.
+Description: GTK4/Adwaita tool for managing Debconf template translations
+ Desktop application with its own scalable icon and launcher assets.
 
 Package: debian-installer-companion
 Version: 0.1.3
@@ -567,25 +540,20 @@ Description: GTK4 dependency graph viewer for .deb packages
  ```
 
 Package: desktop-editor
-Version: 0.2.9
+Version: 0.2.10-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/d/desktop-editor/desktop-editor_0.2.9_all.deb
-Size: 14126
-MD5sum: e4e84a30a4bcdcaa79545b80869cf328
-SHA1: b6fa6595fee6ed765306d17ce98723ec498a73bb
-SHA256: 69e65a5d7122af35dc5fb7f04ae676027b31443434ac21fa715fab2527d81859
+Depends: gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi
+Filename: pool/main/d/desktop-editor/desktop-editor_0.2.10-1_all.deb
+Size: 87264
+MD5sum: 66980b56a658f5e50212b10ce4c65bf7
+SHA1: 0a6e73f455d0bad51bb66565a584ec198a443646
+SHA256: 3862921342ff798a8bda6c5211745e6e3ba02ed2c74429fdf55ddd0fc8900c9a
 Section: utils
 Priority: optional
 Homepage: https://github.com/yeager/desktop-editor
 Description: Visual editor for .desktop files with preview, validation, and translation management
- Visual editor for .desktop entry files.
- Built with GTK4/Adwaita. Part of the [Danne L10n
- Suite](https://github.com/yeager/debian-repo).
- ```bash
- sudo apt install desktop-editor
- ```
+ Desktop application with its own scalable icon and launcher assets.
 
 Package: easybank
 Version: 0.1.0-1
@@ -603,41 +571,36 @@ Description: EasyBank - GTK4 accessibility application
  EasyBank is a GTK4 application designed for accessibility.
 
 Package: efterharmaren
-Version: 0.1.0-1
+Version: 0.1.1-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/e/efterharmaren/efterharmaren_0.1.0_all.deb
-Size: 4454
-MD5sum: 8aa95e3533a48fa9a841f1874eb15422
-SHA1: 3db9fd13caa5b22a543ce69a5b37c35edc5f5262
-SHA256: c69e8ebe8857cb0a7c468cb832b822d737928361bb15f61b9a4cbf1edeb5223e
-Section: education
+Depends: gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi
+Filename: pool/main/e/efterharmaren/efterharmaren_0.1.1-1_all.deb
+Size: 5598
+MD5sum: 436bcef5b64539bab361bcade30b93e3
+SHA1: 2812685525c0e5a9a825db4af30bb828740613d4
+SHA256: 7d035c2380507c79321f6d97b02ac426896e89c17d04653905a157fc697fc9a0
+Section: utils
 Priority: optional
 Homepage: https://github.com/yeager/efterharmaren
 Description: Speech imitation and motor planning exercises for dyspraxia
- GTK4/Adwaita app for children with speech and verbal dyspraxia.
+ Desktop application with its own scalable icon and launcher assets.
 
 Package: elementary-l10n
-Version: 0.4.0
+Version: 0.4.1-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/e/elementary-l10n/elementary-l10n_0.4.0_all.deb
-Size: 16258
-MD5sum: 782397071fd63a737c321154f720f346
-SHA1: 1341d64e81f1930831246a63d52cef4fa46f7de9
-SHA256: 7622a0ddc0e2a8811543508d4fb5fa1148a1623b9c010009ead82273e8c1196d
+Depends: gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi, python3-requests
+Filename: pool/main/e/elementary-l10n/elementary-l10n_0.4.1-1_all.deb
+Size: 26332
+MD5sum: 77bb924de67225f387ee42cd5f47f037
+SHA1: 2c58cd2b7113b31a2d0be5434be9d1f19dcdd015
+SHA256: 4164e6825636d5ff4756ea7fa01c0f2af48c96077cb85e059d5ff83be28e721d
 Section: utils
 Priority: optional
 Homepage: https://github.com/yeager/elementary-l10n
 Description: Translation status viewer for Weblate-hosted projects
- Translation status viewer for elementary OS components.
- Built with GTK4/Adwaita. Part of the [Danne L10n
- Suite](https://github.com/yeager/debian-repo).
- ```bash
- sudo apt install elementary-l10n
- ```
+ Desktop application with its own scalable icon and launcher assets.
 
 Package: emergencycard
 Version: 0.1.0-1
@@ -704,37 +667,36 @@ Description: Firestaff native Dungeon Master engine
  Firestaff provides source-faithful Dungeon Master compatibility work. This package does not bundle original game data.
 
 Package: firewall-manager
-Version: 0.1.4-1
+Version: 0.1.5-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.9), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/f/firewall-manager/firewall-manager_0.1.4-1_all.deb
-Size: 10594
-MD5sum: 683d5c74c438bdd03517afbcb1601e0c
-SHA1: 995d75312db88675e2ba86c542fe1bf82d42dd0c
-SHA256: c73eb459feda49bd221a4b614459475fd2b0993cd186914f842d4a7d8d7afeb9
+Depends: gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi
+Filename: pool/main/f/firewall-manager/firewall-manager_0.1.5-1_all.deb
+Size: 12904
+MD5sum: 03f17949be1da2e22ed35271bb6147ce
+SHA1: 69aacc882e14734027b9a8314368bab2df128d1d
+SHA256: 98a72de1c2807d022dbb35b85331c6fdc493ca342d1160bc32d9a221643f362f
 Section: utils
 Priority: optional
 Homepage: https://github.com/yeager/firewall-manager
-Description: Firewall rule manager
+Description: Firewall Manager — GTK4/Adwaita frontend for UFW
+ Desktop application with its own scalable icon and launcher assets.
 
 Package: flaggleken
-Version: 1.0.0-1
+Version: 1.0.1-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Installed-Size: 61
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/f/flaggleken/flaggleken_1.0.0-1_all.deb
-Size: 10830
-MD5sum: db460aa10e4540db6765de895e7773ef
-SHA1: a27303aed9e5a332cf62eb3cc320da54ea6ce96d
-SHA256: 0b7af744460ab0e093daf42c048a0a27f908fdd7b4501520039b721c679c98b0
-Section: education
+Depends: gir1.2-adw-1, gir1.2-gstreamer-1.0, gir1.2-gtk-4.0, gstreamer1.0-plugins-good, python3 (>= 3.10), python3-gi, python3-requests
+Filename: pool/main/f/flaggleken/flaggleken_1.0.1-1_all.deb
+Size: 13856
+MD5sum: ac3cb098ce4a6f70237b0b137cec66a7
+SHA1: 8b1f837c6704bec337dbc0fcc27d5d286dcdc7b0
+SHA256: fc82963f5f4caebca76692ec2dfe61a9b0b868f769bbc88c8c58c1a6538f444a
+Section: utils
 Priority: optional
 Homepage: https://github.com/yeager/flaggleken
-Description: Flag Explorer - Educational flag learning app
- A colorful educational flag learning app designed for children with autism and special educational needs.
- Built with GTK4/Adwaita. Part of the autism apps suite.
+Description: flaggleken desktop application
+ Desktop application with its own scalable icon and launcher assets.
 
 Package: flashkort
 Version: 1.0.0-1
@@ -776,25 +738,20 @@ Description: Focus & task manager for people with ADHD and autism
  ```
 
 Package: font-preview
-Version: 0.2.9
+Version: 0.2.10-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/f/font-preview/font-preview_0.2.9_all.deb
-Size: 12240
-MD5sum: c869a7e7979988c2d14d7b079b778e63
-SHA1: 62ab47f66da9aaff619d7b76d3906e25aa53d433
-SHA256: 05b8ddbf394910d0dd97af903582a7cc31a655e4156015b2864a49bf9ca06eed
+Depends: gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-fonttools, python3-gi
+Filename: pool/main/f/font-preview/font-preview_0.2.10-1_all.deb
+Size: 76830
+MD5sum: b4298201f2095bbc6896889f0f552a7e
+SHA1: c70bbd063e1c4b2be4b6b39e3c4f225d2fabf3bd
+SHA256: 1982d9ac4a007df5dc6c546a4065878fe77e8050858bb9a0aa00b0b01884bb90
 Section: utils
 Priority: optional
 Homepage: https://github.com/yeager/font-preview
 Description: A better font viewer for Linux — preview, compare, and analyze Unicode coverage
- Font browser with Unicode coverage analysis per language.
- Built with GTK4/Adwaita. Part of the [Danne L10n
- Suite](https://github.com/yeager/debian-repo).
- ```bash
- sudo apt install font-preview
- ```
+ Desktop application with its own scalable icon and launcher assets.
 
 Package: foodhelper
 Version: 0.1.0-1
@@ -812,41 +769,36 @@ Description: FoodHelper - GTK4 accessibility application
  FoodHelper is a GTK4 application designed for accessibility.
 
 Package: formspelet
-Version: 1.0.0-1
+Version: 1.0.1-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Installed-Size: 32
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/f/formspelet/formspelet_1.0.0-1_all.deb
-Size: 5078
-MD5sum: dba8c92209d95ff5534bfe10e0428262
-SHA1: 7ba7f7e963c0ffff7a2a1c7f14434f23e6e6b099
-SHA256: 195cde753a9fbaa311849e0e1bcf03973ee9d95ac20c8d0dff14e9d83712fe2f
-Section: education
+Depends: gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi
+Filename: pool/main/f/formspelet/formspelet_1.0.1-1_all.deb
+Size: 6222
+MD5sum: 9c40642732a0c74a6ce294fe97fa1b12
+SHA1: cfcfabcdde1799de8f21c1c411ad0f019460a00e
+SHA256: 06592d879574ddbff59f6b105344353b119a729afd72452784f03e5b8fbacda4
+Section: utils
 Priority: optional
 Homepage: https://github.com/yeager/formspelet
-Description: Shape and Color Game - Visual learning game
- Learn shapes and colors through sorting games designed for children with autism and special educational needs.
- Built with GTK4/Adwaita. Part of the autism apps suite.
+Description: formspelet desktop application
+ Desktop application with its own scalable icon and launcher assets.
 
 Package: freeipa-manager
-Version: 0.2.0-1
+Version: 0.2.1-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Installed-Size: 168
-Depends: python3-gi, python3-gssapi, python3-requests, python3:any, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/f/freeipa-manager/freeipa-manager_0.2.0-1_all.deb
-Size: 24444
-MD5sum: 84df9eed8b98af7139d54bc9b95e751a
-SHA1: 35e6a50e94bdfac51c76823c2792a5e715bfa19c
-SHA256: 7694381afcff712b0e30a530598086fddc5cd305c01d805ee49526769bebc261
-Section: admin
+Depends: gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi, python3-gssapi, python3-requests
+Filename: pool/main/f/freeipa-manager/freeipa-manager_0.2.1-1_all.deb
+Size: 33892
+MD5sum: 9d6b26c09a92ed027fd78556eb6699fe
+SHA1: 1e050282bd2bc62e9e325c88a8314a788bb4e009
+SHA256: 97cc7ef2ce013de76472a37939a468810e92d0410fb38d46bd573f2844590d89
+Section: utils
 Priority: optional
 Homepage: https://github.com/yeager/freeipa-manager
-Description: GTK4 GUI and CLI for managing FreeIPA servers
- FreeIPA Manager provides a GTK4/Adwaita GUI and CLI for managing
- FreeIPA servers with sidebar navigation, settings view, user/group/host
- management, and keyboard shortcuts.
+Description: GTK4/Adwaita GUI and CLI for managing FreeIPA servers
+ Desktop application with its own scalable icon and launcher assets.
 
 Package: gettext-coverage
 Version: 0.1.3
@@ -1056,23 +1008,20 @@ Description: Browse and import media from an iPhone on GNOME
  and copies photos and videos to a local folder.
 
 Package: kanslokartan
-Version: 0.1.7
+Version: 0.1.8-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/k/kanslokartan/kanslokartan_0.1.7_all.deb
-Size: 9328
-MD5sum: d8ccfbc9e2553c05b7b14b1c2cd0da99
-SHA1: d7ad1ddcc96ec8c4f5e2bf6a7aa0402fbbaba8bd
-SHA256: 5c40ad75d883fd5f3fdc89c0e3994efed4a6f2b8d4bbaacc43bcf4d03bb36941
-Section: education
+Depends: gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi
+Filename: pool/main/k/kanslokartan/kanslokartan_0.1.8-1_all.deb
+Size: 15180
+MD5sum: 62cfd32eb1f9fd4a5ea82746c46f9256
+SHA1: 11e3cffda727ac59cd4cafcc511ae67e90c37924
+SHA256: 814f844763f5fb41b8b2cf62c03129c23b48d0c46f56b4fe241752bf2f75198b
+Section: utils
 Priority: optional
 Homepage: https://github.com/yeager/kanslokartan
 Description: Emotion recognition and journal for autism and ADHD
- This package is part of the Danne L10n Suite, a collection of
- localization and accessibility tools for Linux.
- .
- Emotion recognition and journal for autism and ADHD
+ Desktop application with its own scalable icon and launcher assets.
 
 Package: kladvaljaren
 Version: 0.1.0-1
@@ -1130,25 +1079,20 @@ Description: Convert between localization file formats
  Android XML, iOS Strings, and other localization formats.
 
 Package: l10n-glossary
-Version: 0.2.10
+Version: 0.2.11-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/l/l10n-glossary/l10n-glossary_0.2.10_all.deb
-Size: 14954
-MD5sum: c359de796ba48a2a3950ec1c9a183b0e
-SHA1: 68c76075213e1f82de25defbc7b491afcac4071d
-SHA256: ddcbf4d625a26a1bad35303cb95fbf515247822f57d13a7f1ef5a65addd6bb18
+Depends: gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi
+Filename: pool/main/l/l10n-glossary/l10n-glossary_0.2.11-1_all.deb
+Size: 28846
+MD5sum: 75fa3b8a84530d80575822ad8fc35853
+SHA1: e35a0e1e641bc667854f53f44a5623d1fc324ce6
+SHA256: 3cdeacc2d4d29b6be39aabef53ad32053e8dbe85fff983981b6792b6b426fd3d
 Section: utils
 Priority: optional
 Homepage: https://github.com/yeager/l10n-glossary
 Description: Glossary editor for localization — manage term lists, flag inconsistencies
- Terminology editor with consistency checking across translation files.
- Built with GTK4/Adwaita. Part of the [Danne L10n
- Suite](https://github.com/yeager/debian-repo).
- ```bash
- sudo apt install l10n-glossary
- ```
+ Desktop application with its own scalable icon and launcher assets.
 
 Package: l10n-lint
 Version: 1.23.37-1
@@ -1165,46 +1109,36 @@ Priority: optional
 Description: Swedish localization l10n-lint
 
 Package: l10n-preview
-Version: 0.2.7
+Version: 0.2.8-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/l/l10n-preview/l10n-preview_0.2.7_all.deb
-Size: 9936
-MD5sum: 253b5d4f9103638b58d2e53db25554c7
-SHA1: bae0063671133b456e06343a877eddce81fecc32
-SHA256: 424e0accb096047ae6b7634bf2a0b78369cfdbd9b88c19337b4fd59f9bd8a199
+Depends: gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi
+Filename: pool/main/l/l10n-preview/l10n-preview_0.2.8-1_all.deb
+Size: 48824
+MD5sum: f232947d59af087022f96006bcde3c2d
+SHA1: 8313e038bc5ac97a79c4ce379fb22562d9bbc1ae
+SHA256: 6758f6f396f32c1f0cec723fc39fd7382c3a4c874371ac6949f0f3de5e7455ee
 Section: utils
 Priority: optional
 Homepage: https://github.com/yeager/l10n-preview
 Description: Preview PO/TS translations in simulated UI elements
- Preview PO/TS translations in a simulated UI layout.
- Built with GTK4/Adwaita. Part of the [Danne L10n
- Suite](https://github.com/yeager/debian-repo).
- ```bash
- sudo apt install l10n-preview
- ```
+ Desktop application with its own scalable icon and launcher assets.
 
 Package: langpack-inspector
-Version: 0.2.9
+Version: 0.2.10-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/l/langpack-inspector/langpack-inspector_0.2.9_all.deb
-Size: 13124
-MD5sum: 59ae2298f825502921d4a89bd06e0628
-SHA1: 23cee9a31614b7e7beea25692530b7593d56e017
-SHA256: b36d5f472af41f65049216241faa09138d75b91905ac5eea5f37022a3b34322d
+Depends: gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi
+Filename: pool/main/l/langpack-inspector/langpack-inspector_0.2.10-1_all.deb
+Size: 45940
+MD5sum: 0a62a42a7d46f24f445377254453038a
+SHA1: c4736183f2f0ec03b607c1fbdefcd65872ee9c79
+SHA256: 79284f980de9f556c1f2fcd226e31aa4a2a631d61feb916c4ec6610b2f7e1e26
 Section: utils
 Priority: optional
 Homepage: https://github.com/yeager/langpack-inspector
 Description: GTK4/Adwaita app to inspect Ubuntu language packs and find missing translations
- Inspect Ubuntu language packs and find missing translations.
- Built with GTK4/Adwaita. Part of the [Danne L10n
- Suite](https://github.com/yeager/debian-repo).
- ```bash
- sudo apt install langpack-inspector
- ```
+ Desktop application with its own scalable icon and launcher assets.
 
 Package: levande-screensaver
 Version: 0.1.0
@@ -1237,25 +1171,20 @@ Description: LexiScan - GTK4 accessibility application
  LexiScan is a GTK4 application designed for accessibility.
 
 Package: libretranslate-gui
-Version: 0.2.7
+Version: 0.2.8-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/l/libretranslate-gui/libretranslate-gui_0.2.7_all.deb
-Size: 9642
-MD5sum: d95862ae66083beb518e01df4e7ebb37
-SHA1: e85e1963479aca7ccc0262c6859eaa763d5a0a37
-SHA256: 4324c7f8f1a0a78385e9687c5be2528d06e0f5de8690ebdcb6db927ce4d2216e
+Depends: gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi
+Filename: pool/main/l/libretranslate-gui/libretranslate-gui_0.2.8-1_all.deb
+Size: 44074
+MD5sum: 5300f43e8d03d466ccb3f714d5d5c881
+SHA1: e0f1314add142afe268a78c4b6d2456356153b8f
+SHA256: f44901f1c9af6afc4c4cc330b13ec36fe8b15d1d411ecf18f6698c7ee1ef43b9
 Section: utils
 Priority: optional
 Homepage: https://github.com/yeager/libretranslate-gui
 Description: GTK4/Adwaita translation assistant using LibreTranslate API
- Translation assistant using the LibreTranslate API.
- Built with GTK4/Adwaita. Part of the [Danne L10n
- Suite](https://github.com/yeager/debian-repo).
- ```bash
- sudo apt install libretranslate-gui
- ```
+ Desktop application with its own scalable icon and launcher assets.
 
 Package: libvisio-ng
 Version: 0.6.0-1
@@ -1278,16 +1207,16 @@ Description: Python library for parsing Microsoft Visio files
  natively without external C++ dependencies. Includes a visio2svg CLI tool.
 
 Package: linguaedit
-Version: 1.8.20
+Version: 1.8.22
 Architecture: all
 Maintainer: Daniel Nylander <po@danielnylander.se>
 Depends: python3 (>= 3.10), python3-pip, python3-venv
 Recommends: python3-polib, python3-yaml
-Filename: pool/main/l/linguaedit/linguaedit_1.8.20_all.deb
-Size: 619898
-MD5sum: cee9ed358164a43748a65ed9ca9dfa43
-SHA1: bd777ffd22ef74de0466736e2604b2f1328ff532
-SHA256: 7ba036d8df6b9c6cb1a7718260318687a62f6f85a97b1c035795171234d52496
+Filename: pool/main/l/linguaedit/linguaedit_1.8.22_all.deb
+Size: 618556
+MD5sum: 930106f70b67a2ee2ff60221903ee083
+SHA1: 7c856bb54ead07319c319717ecaf2e69dc15e813
+SHA256: bd778a24b679d3ea10913103151a9b143c6cfd8f0710926291d1ac8fe416fe2e
 Section: devel
 Priority: optional
 Description: Qt6 translation file editor
@@ -1299,92 +1228,84 @@ Description: Qt6 translation file editor
  If the automatic install fails, run: pip install PySide6
 
 Package: ljudjakten
-Version: 1.0.0-1
+Version: 1.0.1-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Installed-Size: 40
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/l/ljudjakten/ljudjakten_1.0.0-1_all.deb
-Size: 6438
-MD5sum: cea9667013092d8d5b24d87d48972824
-SHA1: 866ac9f05b34f77955385306f78296ace606012c
-SHA256: 3cfaf13b8778da006709e26f31e98c02d3da373ea6717db061e639de52c227c9
-Section: education
+Depends: gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi, python3-requests
+Filename: pool/main/l/ljudjakten/ljudjakten_1.0.1-1_all.deb
+Size: 7808
+MD5sum: a9cee2ae32d8e419b7b98e45ff4a7793
+SHA1: aff13253a69c915f2c137601cab300c90a4f2a38
+SHA256: 3c7d90bbcb3ad2ea2820abfe52f01559b1846b2cd2c804618c195ca30e767ba5
+Section: utils
 Priority: optional
 Homepage: https://github.com/yeager/ljudjakten
-Description: Sound Hunt - Audio-based learning game
- Audio-based learning game with sound recognition designed for children with autism and special educational needs.
- Built with GTK4/Adwaita. Part of the autism apps suite.
+Description: ljudjakten desktop application
+ Desktop application with its own scalable icon and launcher assets.
 
 Package: ljudladan
-Version: 0.1.6
+Version: 0.1.7-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/l/ljudladan/ljudladan_0.1.6_all.deb
-Size: 8896
-MD5sum: 015bb06629d10959bf9bdfa7fe1e2244
-SHA1: 25d0592d6cbc0f8aebef39bc13803e9186661991
-SHA256: 3d24b5d719f970c62a64a22abfe5e8d1eafa46b47ea3f97ec17d8f152b048a21
-Section: education
+Depends: gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi
+Filename: pool/main/l/ljudladan/ljudladan_0.1.7-1_all.deb
+Size: 14154
+MD5sum: ea589cbd48abe90e93fbb7622698cd23
+SHA1: dec594c8bad061c2e1809fa2dc8abb3502ffa8f9
+SHA256: e3a2d7893502a2fdb5ed785417f2fc30f49b59200e6060b3c82e8cd540186386
+Section: utils
 Priority: optional
 Homepage: https://github.com/yeager/ljudladan
 Description: Sound sensitivity tool with custom sound profiles
- This package is part of the Danne L10n Suite, a collection of
- localization and accessibility tools for Linux.
- .
- Sound sensitivity tool with custom sound profiles
+ Desktop application with its own scalable icon and launcher assets.
 
 Package: ljudlotteriet
-Version: 0.1.0-1
+Version: 0.1.1-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/l/ljudlotteriet/ljudlotteriet_0.1.0_all.deb
-Size: 4448
-MD5sum: cb29a5b6019012be9cf41f165704ab1f
-SHA1: ca2fadf391ec0d029796808b25973af3dc2d5e3d
-SHA256: e5b64db55c4f7252cf8b085a871c4d593d19b8f1b7ed1089311a21b85198ba52
-Section: education
+Depends: gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi
+Filename: pool/main/l/ljudlotteriet/ljudlotteriet_0.1.1-1_all.deb
+Size: 5636
+MD5sum: 01f1eb851305f0fe4fb7b6803770e4a2
+SHA1: ae730cbd3149d6f320281e14c44784666e8e5258
+SHA256: eb99250bb85544e3e73d920a0bddf4ebb77ab3af40b1079d198323b482bd0ad6
+Section: utils
 Priority: optional
 Homepage: https://github.com/yeager/ljudlotteriet
 Description: Sound discrimination and phoneme lottery for speech therapy
- GTK4/Adwaita app for children with speech and verbal dyspraxia.
+ Desktop application with its own scalable icon and launcher assets.
 
 Package: locale-tester
-Version: 0.2.7
+Version: 0.2.8-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/l/locale-tester/locale-tester_0.2.7_all.deb
-Size: 10228
-MD5sum: f69699492a0c4ad870320ff72e68780a
-SHA1: 1d92d995e03760a38051ca9735b39e16d51523a7
-SHA256: fd5f106947e25cf852d51f274b27bb156cf4b83315bea451e4b8a0c18324b16f
+Depends: gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi
+Filename: pool/main/l/locale-tester/locale-tester_0.2.8-1_all.deb
+Size: 29098
+MD5sum: e18643d1eba4e67c6decf12d6c670e11
+SHA1: 865749c84b90d36cef76f8671a60ecf71d1003f8
+SHA256: cebb1ee30a163918728526e5a4a8a9566ab8900f05e260d5cf6002cc0c3ce696
 Section: utils
 Priority: optional
 Homepage: https://github.com/yeager/locale-tester
 Description: GTK4/Adwaita app for testing and comparing locale behavior on Linux
- Test and compare locale behavior on Linux systems.
- Built with GTK4/Adwaita. Part of the [Danne L10n
- Suite](https://github.com/yeager/debian-repo).
- ```bash
- sudo apt install locale-tester
- ```
+ Desktop application with its own scalable icon and launcher assets.
 
 Package: log-viewer
-Version: 0.1.5-1
+Version: 0.1.6-1
 Architecture: all
-Maintainer: Daniel Nylander <po@danielnylander.se>
-Depends: python3 (>= 3.9), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/l/log-viewer/log-viewer_0.1.5-1_all.deb
-Size: 8754
-MD5sum: 7ff397f00c8b255895051d60f840f11d
-SHA1: 632e701d5218b8737cb866f26f375731d30bdc1d
-SHA256: b7d531ea8746e245ad8921e1bbd7a93257ced920029f271035bf5b7664a9ca06
+Maintainer: Daniel Nylander <daniel@danielnylander.se>
+Depends: gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi
+Filename: pool/main/l/log-viewer/log-viewer_0.1.6-1_all.deb
+Size: 10880
+MD5sum: 891e33930f2689104a9aed9d2371dfa2
+SHA1: 5e5283a20c72b16341850c7436f54f1c13b1d15c
+SHA256: d19a7ca2adbcd5e21cdab8699aa10bd3fdebaf263b709a6a231aab3d36e1a3de
 Section: utils
 Priority: optional
-Description: System log viewer
+Homepage: https://github.com/yeager/log-viewer
+Description: GTK4 journalctl frontend
+ Desktop application with its own scalable icon and launcher assets.
 
 Package: lp-bug-triager
 Version: 0.1.3
@@ -1408,23 +1329,20 @@ Description: GTK4 Launchpad bug triage tool with NLP classification
  ```
 
 Package: lugnarummet
-Version: 0.3.2
+Version: 0.3.3-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/l/lugnarummet/lugnarummet_0.3.2_all.deb
-Size: 14760
-MD5sum: 830b8f35e88e2926d389fcdde5e9ea57
-SHA1: c4a7dcc02f330271a6e912044ac68ce8b552a28b
-SHA256: de79388affa3ef732916bd4e454ad0af0e2f5a5dc90e92edc9d3e6d0936f8015
-Section: education
+Depends: gir1.2-adw-1, gir1.2-gstreamer-1.0, gir1.2-gtk-4.0, gstreamer1.0-plugins-good, python3 (>= 3.10), python3-gi
+Filename: pool/main/l/lugnarummet/lugnarummet_0.3.3-1_all.deb
+Size: 24456324
+MD5sum: f4fcf8b7ef2f584e62f993d1cb919e22
+SHA1: ad56a9d202fc48778b20eb5af5b02689b9931114
+SHA256: 05db1855f8b051e47fb05a23d03f9379da83387e73ea80b935f865a2ecf4ae2e
+Section: utils
 Priority: optional
 Homepage: https://github.com/yeager/lugnarummet
 Description: Sensory regulation and calming strategies for autism and ADHD
- This package is part of the Danne L10n Suite, a collection of
- localization and accessibility tools for Linux.
- .
- Sensory regulation and calming strategies for autism and ADHD
+ Desktop application with its own scalable icon and launcher assets.
 
 Package: makebread
 Version: 0.4.3-1
@@ -1552,42 +1470,36 @@ Description: GTK4 merge helper for Ubuntu-Debian synchronization
  ```
 
 Package: minnet
-Version: 0.1.7
+Version: 0.1.8-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/m/minnet/minnet_0.1.7_all.deb
-Size: 8988
-MD5sum: 4514c017e35b14b1f3abc95439f6a34a
-SHA1: 8a3d1d024a23daa702fae999cba0d9b5724b0206
-SHA256: d537a2d6b024edfefca68ae4310f98f5240ff309103795e51a14038af37e2d92
-Section: education
+Depends: gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi
+Filename: pool/main/m/minnet/minnet_0.1.8-1_all.deb
+Size: 13932
+MD5sum: 2f2bfeba1013dc9c4a7f831e1f97d68d
+SHA1: 9d25648e8b526fd058180409baf93509de912aa9
+SHA256: 4542a6c7e6cccc25531b9719cb7b6be98aef0b34903646558de12e1376752d5f
+Section: utils
 Priority: optional
 Homepage: https://github.com/yeager/minnet
 Description: Working memory training games for autism and ADHD
- This package is part of the Danne L10n Suite, a collection of
- localization and accessibility tools for Linux.
- .
- Working memory training games for autism and ADHD
+ Desktop application with its own scalable icon and launcher assets.
 
 Package: mittschema
-Version: 0.1.5
+Version: 0.1.6-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/m/mittschema/mittschema_0.1.5_all.deb
-Size: 9292
-MD5sum: 41ae656c67387b635eee97613724242e
-SHA1: a02dacc7c0cbba434b9108164607f60480b9fdbd
-SHA256: 06e28eb70ca5b335e20041b518976305fcbdb7983f8f01ba3e6ee9bb12c83fe7
-Section: education
+Depends: gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi
+Filename: pool/main/m/mittschema/mittschema_0.1.6-1_all.deb
+Size: 14374
+MD5sum: 4d4ae23880fa1a8aee9fba7b3e387430
+SHA1: f7eddfb0219037cbc3debb26e719e1bc7314612f
+SHA256: 34a736283d1b1f7f445be37fe011ee1f583ad1e777a54120c861433f08f68726
+Section: utils
 Priority: optional
 Homepage: https://github.com/yeager/mittschema
 Description: Weekly visual schedule with school integration
- This package is part of the Danne L10n Suite, a collection of
- localization and accessibility tools for Linux.
- .
- Weekly visual schedule with school integration
+ Desktop application with its own scalable icon and launcher assets.
 
 Package: moneyteacher
 Version: 0.1.0-1
@@ -1650,20 +1562,20 @@ Homepage: https://github.com/yeager/mqtt-inspector
 Description: MQTT message inspector for IoT
 
 Package: mungymnastiken
-Version: 0.1.0-1
+Version: 0.1.1-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/m/mungymnastiken/mungymnastiken_0.1.0_all.deb
-Size: 4430
-MD5sum: 1fa064d85e1fc54cbb7e80f4736fec5e
-SHA1: 54c10da3fbc0cff458390af71f647c38cd755075
-SHA256: 0bc20ae90044232a69389e2330dcdaa7b6125a713566b13241619d6f7c9d4726
-Section: education
+Depends: gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi
+Filename: pool/main/m/mungymnastiken/mungymnastiken_0.1.1-1_all.deb
+Size: 5636
+MD5sum: 5a52482c8c6d69450e35ecb3eefd2998
+SHA1: 62da338cfa652683b6969f99559a951e31614215
+SHA256: 6e22a457caeed5b9d64d9ef800b46ad88f0691241579e764fb2a4baaedcf1161
+Section: utils
 Priority: optional
 Homepage: https://github.com/yeager/mungymnastiken
 Description: Oral motor exercises for speech and verbal dyspraxia
- GTK4/Adwaita app for children with speech and verbal dyspraxia.
+ Desktop application with its own scalable icon and launcher assets.
 
 Package: new-queue-monitor
 Version: 0.1.3
@@ -1717,20 +1629,20 @@ Homepage: https://github.com/yeager/ordbyggaren
 Description: Word building exercise app
 
 Package: ordparaden
-Version: 0.1.0-1
+Version: 0.1.1-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/o/ordparaden/ordparaden_0.1.0_all.deb
-Size: 4426
-MD5sum: 2f013c86b2bd4302616e84eb59374bd3
-SHA1: 1316de18cc477321bd9a4c2cce04fc66f2f562df
-SHA256: abe165fcfea9140c22a45366aa18765b3a974f18929b6896fc4c12e07dfc54d8
-Section: education
+Depends: gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi
+Filename: pool/main/o/ordparaden/ordparaden_0.1.1-1_all.deb
+Size: 5644
+MD5sum: dae84461affeb3fe86334276c039847d
+SHA1: f8ed1e60ce23249cbeaa4f6277ad50d6b8defc69
+SHA256: 17e626fb7d60ef6f7a724c7df4bb479423eb89482bc323e94d079386ed3a0c41
+Section: utils
 Priority: optional
 Homepage: https://github.com/yeager/ordparaden
 Description: Word sequencing and articulation practice for CAS
- GTK4/Adwaita app for children with speech and verbal dyspraxia.
+ Desktop application with its own scalable icon and launcher assets.
 
 Package: ordverk
 Version: 0.7.1-1
@@ -1959,19 +1871,20 @@ Description: Translate PO files using multiple translation services
  including DeepL, Google, OpenAI, Anthropic, and more.
 
 Package: process-explorer
-Version: 0.1.4-1
+Version: 0.1.5-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.9), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/p/process-explorer/process-explorer_0.1.4-1_all.deb
-Size: 8744
-MD5sum: 598769b0df17135bd0c165e60870ea84
-SHA1: 7269e5941701bbe3474ab52690e04c4e2be523e3
-SHA256: 2d7ce62a520237f47edb9b3d6f75a3074c1aa6192d1c2692590eec8df1b72b3b
+Depends: gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi, python3-psutil
+Filename: pool/main/p/process-explorer/process-explorer_0.1.5-1_all.deb
+Size: 10684
+MD5sum: 5c22c43bdb5c2dd2ab12f4018ce64106
+SHA1: 70aa4cca629f6237c229b7a53b9986dd00f892a0
+SHA256: 2dd0f36906300e42fe2feae7dda328a5f837b402f440e3f386f4bcd920ad4c5c
 Section: utils
 Priority: optional
 Homepage: https://github.com/yeager/process-explorer
-Description: System process explorer
+Description: GTK4 process explorer - htop in a GUI
+ Desktop application with its own scalable icon and launcher assets.
 
 Package: pronounceit
 Version: 0.1.0-1
@@ -2092,19 +2005,20 @@ Description: ReadAloud - GTK4 accessibility application
  ReadAloud is a GTK4 application designed for accessibility.
 
 Package: regex-tester
-Version: 0.1.4-1
+Version: 0.1.5-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.9), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/r/regex-tester/regex-tester_0.1.4-1_all.deb
-Size: 8874
-MD5sum: 5796906d6101ca46d4e49cca9c0f6d14
-SHA1: 7d093e6e6896bd379d646fd22863a25312f10c61
-SHA256: d25b134152972f292090e97d516fcfce793a6a5ca162a3ce23d93b97cdb0f42e
+Depends: gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi
+Filename: pool/main/r/regex-tester/regex-tester_0.1.5-1_all.deb
+Size: 11448
+MD5sum: 194631b44ccb308c23380f6c08308eeb
+SHA1: ec0ec1c81248a254d09d28e4c595fca6fb07dc32
+SHA256: 7fb199a934b3c2996d2baaae0b1fab49bc0f303066e07c71f37d5666af6f7a89
 Section: utils
 Priority: optional
 Homepage: https://github.com/yeager/regex-tester
-Description: Regular expression tester
+Description: Visual regex tester with GTK4/Adwaita
+ Desktop application with its own scalable icon and launcher assets.
 
 Package: release-notes-editor
 Version: 0.1.3
@@ -2359,44 +2273,36 @@ Description: Swedish accessibility application built with GTK4 and Python3
  This package provides sleepcoach for users who need accessibility support.
 
 Package: snap-l10n
-Version: 0.2.12
+Version: 0.2.13-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/s/snap-l10n/snap-l10n_0.2.12_all.deb
-Size: 12604
-MD5sum: 7943c984d4d56d63c0bbeb620c52c508
-SHA1: 15818529500081c31fa22cb4db555ab56838cd82
-SHA256: 22827e66f9c578719c0ea5520f24aa5ddb88a8c99a33317ead8bd9da70b1e0eb
+Depends: gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi
+Filename: pool/main/s/snap-l10n/snap-l10n_0.2.13-1_all.deb
+Size: 78852
+MD5sum: 472bd1ec498bead42c08ac13a2fba5a9
+SHA1: c4b747764e4c2b3cd73f1790111caa6bc5efdaf9
+SHA256: 01bd3483970a111e50b1f21794406be7b355376a0f5192a76fb78c60bcc12a31
 Section: utils
 Priority: optional
 Homepage: https://github.com/yeager/snap-l10n
 Description: View snap package translation status
- Snap package translation status viewer.
- Built with GTK4/Adwaita. Part of the [Danne L10n
- Suite](https://github.com/yeager/debian-repo).
- ```bash
- sudo apt install snap-l10n
- ```
+ Desktop application with its own scalable icon and launcher assets.
 
 Package: socialaberattelser
-Version: 0.1.7
+Version: 0.1.8-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/s/socialaberattelser/socialaberattelser_0.1.7_all.deb
-Size: 11904
-MD5sum: 0878b65f2762e47a030b7bda5a02c11a
-SHA1: 900701e89380c80355ca6dd962cac926467e7818
-SHA256: 09900d7f065cbe1b1325e3a3ed3f35e7bddc2a387b89ad647fe67870adf9e3c5
-Section: education
+Depends: gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi
+Filename: pool/main/s/socialaberattelser/socialaberattelser_0.1.8-1_all.deb
+Size: 16826
+MD5sum: 649d9b512b5436623ca64f5604d2cfe3
+SHA1: 90ecbd556a7aa861505bfe329a135d7a7489f0fe
+SHA256: fb1079a029c69cfaf2e4f9ca82d9abefbf0dc680f035635ac6843299be1429d8
+Section: utils
 Priority: optional
 Homepage: https://github.com/yeager/socialaberattelser
 Description: Create and view social stories with images for autism
- This package is part of the Danne L10n Suite, a collection of
- localization and accessibility tools for Linux.
- .
- Create and view social stories with images for autism
+ Desktop application with its own scalable icon and launcher assets.
 
 Package: stegvisaren
 Version: 0.1.0-1
@@ -2495,21 +2401,20 @@ Description: GTK4/Adwaita system information and benchmark tool
  View hardware and operating system details, run benchmarks, and export reports.
 
 Package: talrytmen
-Version: 0.1.0-1
+Version: 0.1.1-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/t/talrytmen/talrytmen_0.1.0_all.deb
-Size: 4444
-MD5sum: 2c3e7ff3640de2f9b7ab1f90a60dd867
-SHA1: 9e99d3865542f93ed1c6f61cfd0da9025a415309
-SHA256: d0c5d22b2a742f69c956fddb08b0bf286278a58e2dd83ed97682a3815975dec5
-Section: education
+Depends: gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi
+Filename: pool/main/t/talrytmen/talrytmen_0.1.1-1_all.deb
+Size: 5590
+MD5sum: e23c8912488af299e92fe0b5abba3f65
+SHA1: 05932000d706750ee8b89d98c62d5b24a822c415
+SHA256: 688ddbe14006d4b94b5232295f6ca3b94470fb233b2f82b2d8c67210fe0f68c0
+Section: utils
 Priority: optional
 Homepage: https://github.com/yeager/talrytmen
 Description: Speech rhythm and prosody training for verbal dyspraxia
- A GTK4/Adwaita application for children with speech
- and verbal dyspraxia (CAS/DTTC).
+ Desktop application with its own scalable icon and launcher assets.
 
 Package: taskbreaker
 Version: 0.1.0-1
@@ -2542,25 +2447,20 @@ Homepage: https://github.com/yeager/tidskollen
 Description: Visual schedule timer for children with autism
 
 Package: tm-manager
-Version: 0.2.12
+Version: 0.2.13-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/t/tm-manager/tm-manager_0.2.12_all.deb
-Size: 14446
-MD5sum: 82e9c66ae1de3f08dcbfe0c469d53eff
-SHA1: 77547ce4471405ff72d112996003313af4acf9e3
-SHA256: 6f3e28e2ea7842d7b905c21d6bf245724a9dbeb3a58aef47b4b04ecf330270fc
+Depends: gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi
+Filename: pool/main/t/tm-manager/tm-manager_0.2.13-1_all.deb
+Size: 44770
+MD5sum: f3fd1e6eef68a0f36d20ffd7bd3e58b6
+SHA1: 9bc4b800423c23787b5a08287348a69c3885cb1a
+SHA256: 440463c42285cddc688b2d58282393f7bac6678a0855ed909f7264506c0def16
 Section: utils
 Priority: optional
 Homepage: https://github.com/yeager/tm-manager
 Description: Manage local Translation Memory files (TMX)
- Translation Memory (TMX) manager with fuzzy search.
- Built with GTK4/Adwaita. Part of the [Danne L10n
- Suite](https://github.com/yeager/debian-repo).
- ```bash
- sudo apt install tm-manager
- ```
+ Desktop application with its own scalable icon and launcher assets.
 
 Package: tp-lint
 Version: 1.8.4-2
@@ -2580,27 +2480,20 @@ Description: Lint PO files from the Translation Project
  (translationproject.org), checking for common translation issues.
 
 Package: tp-status
-Version: 0.2.0
+Version: 0.2.1-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/t/tp-status/tp-status_0.2.0_all.deb
-Size: 14324
-MD5sum: 4b6e33516b822b92e99d8159eb4bccc9
-SHA1: b8cd1cb1160fba3e1a2052fc5292c54e20f49825
-SHA256: bda15be24391a66e0cf7847b2455c98f7fdf54f7fe5c33ca3c2885b9379b6a86
+Depends: gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi
+Filename: pool/main/t/tp-status/tp-status_0.2.1-1_all.deb
+Size: 16646
+MD5sum: e477a0ff51af182b6a4cdfa12ee5a4fa
+SHA1: 04f4924500c5ebc3c10f8e22ce25cfd0df72e0b6
+SHA256: 87f25de909c426edfed2214b9098f93d9a214e64ce338d3693b0c8b22b2a5e51
 Section: utils
 Priority: optional
 Homepage: https://github.com/yeager/tp-status
 Description: Translation Project status viewer
- View translation statistics from
- [translationproject.org](https://translationproject.org) for GNU and free
- software packages.
- Built with GTK4/Adwaita. Part of the [Danne L10n
- Suite](https://github.com/yeager/debian-repo).
- ```bash
- sudo apt install tp-status
- ```
+ Desktop application with its own scalable icon and launcher assets.
 
 Package: transitbuddy
 Version: 0.1.0-1
@@ -2769,19 +2662,20 @@ Description: GTK application for inspecting nearby Wi-Fi networks
  security mode, overlap and regulatory hints through NetworkManager.
 
 Package: zigbee-manager
-Version: 0.1.4-1
+Version: 0.1.5-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.9), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/z/zigbee-manager/zigbee-manager_0.1.4-1_all.deb
-Size: 9418
-MD5sum: 402a2f9f7c4fc33cd3a0ee3eb72c5838
-SHA1: f76d333247dd93ed4e6874fdf9dc0c1750855d6f
-SHA256: d167e0ec5d3875f9aaa24a1baa85789e6aa4cd205de5a2f65d78c6e563b86fb7
+Depends: gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi, python3-paho-mqtt, python3-requests
+Filename: pool/main/z/zigbee-manager/zigbee-manager_0.1.5-1_all.deb
+Size: 11868
+MD5sum: 85c5a541e615747e62dd246ef436ff93
+SHA1: ce6e1352fc7b0a0fb05ed5566f14ccf61c8ac895
+SHA256: 7deadfaea4032c852b2b9d0417c71c1bee3bec67060336dfb2e39d06010466f3
 Section: utils
 Priority: optional
 Homepage: https://github.com/yeager/zigbee-manager
-Description: Zigbee device manager
+Description: Zigbee device management via Zigbee2MQTT
+ Desktop application with its own scalable icon and launcher assets.
 
 Package: zscaler-api-client
 Version: 2.1.0
