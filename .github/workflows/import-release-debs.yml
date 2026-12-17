@@ -85,13 +85,15 @@ jobs:
           gpg --batch --yes --local-user "$EXPECTED_FINGERPRINT" --armor --detach-sign --output dists/stable/Release.gpg dists/stable/Release
           gpg --batch --verify dists/stable/InRelease
           gpg --batch --verify dists/stable/Release.gpg dists/stable/Release
+      - name: Update the README package list from the final index
+        run: python3 scripts/update-readme.py
       - name: Check GitHub Pages artifact size
         run: python3 scripts/check-pages-size.py
       - name: Commit and push to main
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add pool dists/stable generate_release.sh Packages Packages.gz Packages.xz Release InRelease Release.gpg
+          git add README.md pool dists/stable generate_release.sh Packages Packages.gz Packages.xz Release InRelease Release.gpg
           git add -u -- ':(top,glob)*.deb'
           git add maintenance/release-assets.json
           if git diff --cached --quiet; then
