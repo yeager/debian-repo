@@ -118,6 +118,29 @@ Description: GTK4 changelog viewer with security reference highlighting
  packages in a modern GTK4 interface. It highlights CVE and distribution
  security advisory references for review.
 
+Package: aspell-sv
+Version: 2026.12.17-1
+Architecture: all
+Maintainer: Daniel Nylander <github@danielnylander.se>
+Installed-Size: 1079
+Depends: aspell (>= 0.60.8), dictionaries-common (>= 1.23~)
+Provides: aspell6a-dictionary
+Filename: pool/main/a/aspell-sv/aspell-sv_2026.12.17-1_all.deb
+Size: 1074236
+MD5sum: c843fd07b3a8262dad17fb2dee1aba34
+SHA1: 119a6b9f9e85fbe509cab46bd55993d844cd471b
+SHA256: 1c682f2b9363fea28c48e43747ddd9a154738efe8af75b268efdf167fe972d35
+Section: text
+Priority: optional
+Homepage: https://github.com/yeager/aspell-sv
+Description: Swedish dictionary for GNU Aspell
+ Swedish word forms derived from the original Aspell list and an expanded
+ Hunspell source. The platform-specific dictionary hash is generated at
+ installation time using the system Aspell engine.
+ .
+ This dictionary disables free compound joining to avoid known false positives.
+ Correct compound words absent from the explicit list may be rejected.
+
 Package: asterics-board-editor
 Version: 0.1.0-1
 Architecture: all
