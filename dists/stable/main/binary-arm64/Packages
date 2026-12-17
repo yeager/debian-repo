@@ -1521,6 +1521,23 @@ Description: Swedish dictionary for Hunspell
  The historical supplementary dictionary is included as an example and
  still requires its corresponding affix file.
 
+Package: hunspell-sv
+Version: 3:2026.12.17-1
+Architecture: all
+Maintainer: Daniel Nylander <daniel@danielnylander.se>
+Suggests: hunspell
+Provides: hunspell-dictionary, hunspell-dictionary-sv
+Filename: pool/main/h/hunspell-sv/hunspell-sv_2026.12.17-1_all.deb
+Size: 1258112
+MD5sum: 7c9c9597992de9b12e1c6f6496fa0724
+SHA1: 656ab28b33b5aaa9fcd99fc4fbf8ea0ecd53740b
+SHA256: eadb91396a6a39e23ef690b999d8c9ddd08526afa69dd5ed6a1f6f5a49eafc84
+Section: text
+Priority: optional
+Multi-Arch: foreign
+Homepage: https://github.com/yeager/hunspell-sv
+Description: Svensk ordlista för Hunspell
+
 Package: ilskehanteraren
 Version: 0.1.0-1
 Architecture: all
@@ -2757,6 +2774,26 @@ Description: Swedish translation workbench for Linux
  JSON files in Swedish, with translation memory, terminology, spellchecking,
  optional LLM assistance and translation-platform file transfers.
 
+Package: ordverk
+Version: 0.7-1
+Architecture: all
+Maintainer: Daniel Nylander <daniel@danielnylander.se>
+Installed-Size: 1429
+Depends: python3-l10n-lint (>= 1.21.4), python3-lxml, python3-polib, python3-svlang (>= 0.3.6), python3:any, python3 (>= 3.11), python3-gi, gir1.2-gtk-4.0 (>= 4.10), gir1.2-adw-1 (>= 1.4), gettext, locales | locales-all
+Recommends: hunspell, aspell, python3-keyring, xdg-utils, language-pack-gnome-sv
+Filename: pool/main/o/ordverk/ordverk_0.7-1_all.deb
+Size: 1131604
+MD5sum: 76c4329e4db0ae183fad704a27cc09de
+SHA1: 196947ec7d3f22f5ffc9128b17ce6aab9d184c8c
+SHA256: 92cd9295625da28c336f012aaaeb838d9d64d0986dba5aac69199b05dc6df9ff
+Section: text
+Priority: optional
+Homepage: https://github.com/yeager/ordverk
+Description: Swedish translation workbench for Linux
+ Native GTK application for translating and reviewing PO, Qt TS, XLIFF and
+ JSON files in Swedish, with translation memory, terminology, spellchecking,
+ optional LLM assistance and translation-platform file transfers.
+
 Package: ovningstavlan
 Version: 0.1.0-1
 Architecture: all
@@ -3194,6 +3231,21 @@ Section: utils
 Priority: optional
 Description: PronounceIt - GTK4 accessibility application
  PronounceIt is a GTK4 application designed for accessibility.
+
+Package: python3-fluent-syntax
+Version: 0.19.0-1
+Architecture: all
+Maintainer: Daniel Nylander <daniel@danielnylander.se>
+Depends: python3, python3-typing-extensions
+Filename: pool/main/p/python3-fluent-syntax/python3-fluent-syntax_0.19.0-1_all.deb
+Size: 16600
+MD5sum: 9d2775c46d61ef7b2ec0a506b7cc4ccd
+SHA1: 67537e8f402026de1fec77fd351e13e4cb7d7294
+SHA256: e918b6457448fc6dbd9075c07f412e120be66566387cdeaac391dfa12f607eb2
+Section: python
+Priority: optional
+Homepage: https://github.com/projectfluent/python-fluent
+Description: Parser for Mozilla Fluent translations
 
 Package: python3-l10n-lint
 Source: python-l10n-lint
@@ -3825,6 +3877,25 @@ Description: Swedish NLP toolkit for translators
  svlang checks Swedish text for svengelska, consistency issues,
  compound word errors, and readability (LIX score).
 
+Package: svlang
+Version: 0.3.6-2
+Architecture: all
+Maintainer: Daniel Nylander <daniel@danielnylander.se>
+Depends: python3 (>= 3.10), python3-fluent-syntax (>= 0.19)
+Recommends: hunspell, hunspell-sv, python3-polib
+Breaks: python3-svlang (<< 0.3.6)
+Replaces: python3-svlang (<< 0.3.6)
+Provides: python3-svlang (= 0.3.6-2)
+Filename: pool/main/s/svlang/svlang_0.3.6-2_all.deb
+Size: 1102856
+MD5sum: 8737a80e69dc7d58f0ea81117b7ac342
+SHA1: 7a1b7f9f3c0a970c3029b55f3312e9d9b70c28af
+SHA256: 5f7e003c8dbffe2bcddc3f066a7bf52c9061776bc7175ffa0e8121f6be6558ee
+Section: text
+Priority: optional
+Homepage: https://github.com/yeager/svlang
+Description: Språkgranskning av svenska texter
+
 Package: swedish-foss-terminology
 Version: 20260918-1
 Architecture: all
@@ -3841,6 +3912,20 @@ Priority: optional
 Homepage: https://github.com/yeager/swedish-foss-terminology
 Description: Swedish terminology for open source software
  Built from upstream commit 73d68c8531a83a8429214fb9fb37cca5b5160f6a.
+
+Package: swedish-foss-terminology
+Version: 20261217-1
+Architecture: all
+Maintainer: Daniel Nylander <daniel@danielnylander.se>
+Filename: pool/main/s/swedish-foss-terminology/swedish-foss-terminology_20261217-1_all.deb
+Size: 29186616
+MD5sum: c68d6228a1a18d9a42e04b8c172c2301
+SHA1: d28dac0a1278c16cdea1da4fb29ecfbb3da1a14d
+SHA256: 3b25a48b3e33ec69f3872266bfceaed3aa5e40140ce95bdc1d25ed0f52e59690
+Section: text
+Priority: optional
+Homepage: https://github.com/yeager/swedish-foss-terminology
+Description: Svensk terminologi för fri programvara
 
 Package: swedish-tm
 Version: 20260918-1
@@ -3873,6 +3958,20 @@ SHA256: bb1f129f12d31573147cd562f9ffa78fca8e0a62ef225a969f939081599915ae
 Section: devel
 Priority: optional
 Description: Swedish localization swedish-tm
+
+Package: swedish-tm
+Version: 20261217-1
+Architecture: all
+Maintainer: Daniel Nylander <daniel@danielnylander.se>
+Filename: pool/main/s/swedish-tm/swedish-tm_20261217-1_all.deb
+Size: 49272272
+MD5sum: cef3afd634ec0f628983d51ed751f3d5
+SHA1: 6985cbb9e165c002f8e3498c307081296ab52dc4
+SHA256: 3ae46e8fb58c81f7de1555d6733d46b5e3b386959eebbc0baade538845c2e082
+Section: text
+Priority: optional
+Homepage: https://github.com/yeager/swedish-tm
+Description: Svenska översättningsminnen
 
 Package: sysinfo-gtk
 Version: 0.1.2
