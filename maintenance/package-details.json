@@ -1,0 +1,181 @@
+{
+  "asterisk-prompt-sv-anton": {
+    "repository": "yeager/asterisk-prompts-sv"
+  },
+  "autismappar": {
+    "repository": "yeager/autismapps"
+  },
+  "bildquiz": {
+    "description": "Picture quiz for matching images and words"
+  },
+  "breathingbuddy": {
+    "description": "Guided breathing exercises with animated cues",
+    "repository": "yeager/BreathingBuddy"
+  },
+  "cert-watch": {
+    "description": "Monitor TLS certificate expiration dates"
+  },
+  "codelingo": {
+    "description": "Learn programming with Swedish commands",
+    "repository": "yeager/CodeLingo"
+  },
+  "communityboard": {
+    "description": "Local community noticeboard",
+    "repository": "yeager/CommunityBoard"
+  },
+  "easybank": {
+    "description": "Visual budgeting with pictograms",
+    "repository": "yeager/EasyBank"
+  },
+  "emergencycard": {
+    "description": "Digital emergency information card",
+    "repository": "yeager/EmergencyCard"
+  },
+  "firestaff": {
+    "repository": "yeager/firestaff"
+  },
+  "flaggleken": {
+    "description": "Learn to recognize national flags"
+  },
+  "foodhelper": {
+    "description": "Illustrated food diary for selective eaters",
+    "repository": "yeager/FoodHelper"
+  },
+  "formspelet": {
+    "description": "Practice recognizing shapes"
+  },
+  "gir1.2-spiel-1.0": {
+    "repository": "yeager/libspiel"
+  },
+  "gnome-shell-extension-system-monitor": {
+    "repository": "yeager/system-monitor-extension"
+  },
+  "grammarbuddy": {
+    "description": "Practice Swedish grammar with explained corrections",
+    "repository": "yeager/GrammarBuddy"
+  },
+  "hardware": {
+    "repository": "yeager/hardware"
+  },
+  "homehelper": {
+    "description": "Visual instructions for household tasks",
+    "repository": "yeager/HomeHelper"
+  },
+  "hunspell-sv": {
+    "description": "Swedish spelling dictionary for Hunspell"
+  },
+  "iphone-import": {
+    "repository": "yeager/iphone-import"
+  },
+  "l10n-conv": {
+    "description": "Convert, validate and compile localization files"
+  },
+  "l10n-lint": {
+    "repository": "yeager/l10n-lint"
+  },
+  "levande-screensaver": {
+    "repository": "yeager/levande-screensaver"
+  },
+  "lexiscan": {
+    "description": "Look up words from other applications",
+    "repository": "yeager/LexiScan"
+  },
+  "libspiel-1.0-0": {
+    "repository": "yeager/libspiel"
+  },
+  "libspiel-dev": {
+    "repository": "yeager/libspiel"
+  },
+  "linguaedit": {
+    "description": "Edit PO, TS, XLIFF and other translation formats",
+    "repository": "yeager/linguaedit"
+  },
+  "ljudjakten": {
+    "description": "Identify sounds in a listening game"
+  },
+  "mediremind": {
+    "description": "Medication reminders with images and audio",
+    "repository": "yeager/MediRemind"
+  },
+  "meetinghelper": {
+    "description": "Visual support for planning meetings",
+    "repository": "yeager/MeetingHelper"
+  },
+  "moneyteacher": {
+    "description": "Practice payments with a virtual cash register",
+    "repository": "yeager/MoneyTeacher"
+  },
+  "moodtracker": {
+    "description": "Track daily moods with pictograms",
+    "repository": "yeager/MoodTracker"
+  },
+  "pronounceit": {
+    "description": "Practice pronunciation with visual feedback",
+    "repository": "yeager/PronounceIt"
+  },
+  "python3-l10n-lint": {
+    "description": "Python library for checking translation files"
+  },
+  "python3-svlang": {
+    "description": "Python library for Swedish language checks"
+  },
+  "readaloud": {
+    "description": "Scan printed text and hear it read aloud",
+    "repository": "yeager/ReadAloud"
+  },
+  "rightsguide": {
+    "description": "Guide to Swedish disability support and personal assistance",
+    "repository": "yeager/RightsGuide"
+  },
+  "safewalk": {
+    "description": "Share GPS location during walks",
+    "repository": "yeager/SafeWalk"
+  },
+  "sensorysafe": {
+    "description": "Map places with high levels of noise, light or crowding",
+    "repository": "yeager/SensorySafe"
+  },
+  "signbridge": {
+    "description": "Camera-based sign recognition and text display",
+    "repository": "yeager/SignBridge"
+  },
+  "simplemail": {
+    "description": "Email client with pictograms and text-to-speech",
+    "repository": "yeager/SimpleMail"
+  },
+  "sleepcoach": {
+    "description": "Visual bedtime routines and sleep log",
+    "repository": "yeager/SleepCoach"
+  },
+  "storymaker": {
+    "description": "Create interactive stories with pictograms",
+    "repository": "yeager/StoryMaker"
+  },
+  "svlang": {
+    "description": "Check Swedish spelling, grammar and style"
+  },
+  "swedish-foss-terminology": {
+    "description": "Swedish terminology for free and open source software"
+  },
+  "sysinfo-gtk": {
+    "repository": "yeager/sysinfo-gtk"
+  },
+  "taskbreaker": {
+    "description": "Break tasks into small steps",
+    "repository": "yeager/TaskBreaker"
+  },
+  "transitbuddy": {
+    "description": "Plan public transport trips with step-by-step guidance",
+    "repository": "yeager/TransitBuddy"
+  },
+  "ubuntu-cloud-sync": {
+    "repository": "yeager/gnome-cloud-sync"
+  },
+  "waittimer": {
+    "description": "Visual countdown timer for waiting",
+    "repository": "yeager/WaitTimer"
+  },
+  "wifi-analyzer": {
+    "repository": "yeager/wifi-analyzer"
+  }
+}
