@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Fri, 18 Dec 2026 02:30:43 +0000
+Date: Fri, 18 Dec 2026 09:52:27 +0000
 MD5Sum:
  8418ad39c1c144ca1e0f134762b15354 111049 main/binary-amd64/Packages
  532ab799cf99b665464a76a8f6dc7eab 29919 main/binary-amd64/Packages.gz
@@ -56,17 +56,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmskmtQACgkQ17Re0nue
-u2NL+RAAlzKGYSQ5/TeaQ/iycO6G0s3QgORWuy95kX48Awne1J6SOnVtrBJXcFlw
-5BIITejZgjrX6bNU4o48KtK3JJCLXEKy3Hl+/0tbtpPbY60RLFkeWhkz9MobIvhM
-dxMRuPwUj4s5YzGyikbyIPnBrCIlakR8CEGxR1k641rA83hYCbhgOYF98+g6Bx4U
-k4mH75SXvgyZvb7ciYh1aHB7h8RZvFefL+O84Q33zyw/dVG7qBflpqd2S9RqYTBS
-ypyPEXLCmBJsKeU4ePdYHQAlpmF/v/n01i6DJUWXns66gvuuK0PDpHiqrAyzPq+B
-qFZblKAkjrwXGX5tUL4ZysUl5KYdjsC4C3OtHWIx1nEgZgsjdXFEokBQw3AoqCxz
-KAwgp/kBeoQUfqkpX3Y+SKtcTozTqO7XNiRkSAn+5A2eDNXvfATyr0fuz6m8kMN7
-l6MJh3B24vUMmKb6j+ABA9LjDZwW9dKTpcHbi5AmD9FoR9UmXzp2T75ihJ/vEZio
-woi31LE/xctjl9o6blQb+e6tWwCfIVBuQ8qTM5vS7zC5TjiNBiSANDfAE91UL1Eu
-ZgcQfriPWTvCdym1DEWFDcFwjTu+zXCGOefSXpSh/sJbaMSZutuJikQ22Pgi/oev
-8cAJ8BqQ7xLfmu6FaXr/4bVUYWwZKWCtNVSIAYBcaoSVZsPZvW0=
-=3fdk
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmslAlwACgkQ17Re0nue
+u2PvEBAA0/TXeB72dBrJtEGHPFy6nhIWzn6xm+8lU1+WR0UEPyDy1bwzhd17ggsE
+pAPV6675Z2/HX7v2n6sYw+1alHtEl984bY7Mhy2rlpKsytI0FCxAoYnfgFn1emx5
+cBOYHviTfvU2IX+Jz93hRL8//ojJEnW6LrFbHGZ2p8BYkToLJTiIJp9y02GkF9tn
+TszsAiNauyZS11htsrOlxDyoNeHGT+f+eedFACP38iitjx2aSW4T0Y/XRfVZcnQq
+U93DXhdwCv6vTzOyytX/Oihx3Lcaz4+3r6KfZ961GUJbX6soM+5F/s2GBxb6ghud
+Mcgzf0eM5n3otjKoMpOBQhAiF6aFF5NVYuK73V9abQ7/yDqBg35UTjvYsxjjnVHd
+l5xvncToCmJUxvI/V6QhLR9QD+elw3Hx5WpTC9+Xo4f//JfJwckh5L9jhoTAXbwX
+bxhDmMtg3yrsnoEKVuI3lSlyqcRcsTq7yP6C+MOTZPQ0vaeisNSHlLdzoE/LYqiY
+ZKSqhaBuZGjXFvzH2mkALShPnHR3ggpSZv8Aeic2il6sYLE+MBB1tBcJ+8vMowVk
+yG7zZVoECPveuqQ63xP47aoRb0o8REOo59DR4GKXcf44av4Q7dS5r8WLWqpveTeM
+88zvT81ZnzRExg7PDLsAfaCrcr6W8lXTIzUbqZHDFXQW9cTqIe4=
+=f9Ot
 -----END PGP SIGNATURE-----
