@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Fri, 18 Dec 2026 16:24:08 +0000
+Date: Fri, 18 Dec 2026 20:40:52 +0000
 MD5Sum:
  8418ad39c1c144ca1e0f134762b15354 111049 main/binary-amd64/Packages
  532ab799cf99b665464a76a8f6dc7eab 29919 main/binary-amd64/Packages.gz
@@ -56,17 +56,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmslXikACgkQ17Re0nue
-u2PcOg//SEzz/xP7lqBRnvclC8Cn/iiWjRgsUVbptbnRGXLsE6EDUPSzGXwvdkoo
-b/gXJWEZLb/W0JmGZM+fVYXbIji0drCqH/uZqrF51gbRmSbRC9YraYKaWmyfs4It
-Qqib4W+s+MmZIKE/t4mUACTkkPCrI9oqzaiEzcsRiXUT2sFuOLHkpaz0UBHUYyib
-cFt+/pcm488poSuC1N1UkgJHAm4vXYp1iGE6B+DkqqL/adia9PUdMfaZktY0blrp
-XEC+BW0qMPH/3VDRcWWl9vYsuL2erl78e8XLdzlDf4T2MVk+1ggRlTc9bLuK5Njz
-hv/ZqVO3zwQLfSx4yO25RxIxz2DuwZei6WQMP1dn0H72VsFOzmw7qqPyuVEB4OV0
-foREsjdEnCU2bBG40dwvawye0X92wAJOVasnZkmai5Oe4phTnhdoW/nq3xieWLP9
-Dw3pPbkmsGa+xfj2994SFFZSGasmvkmzyYad6kpwz5dlEE4GeMhLra09jR2jayqY
-KDl/mDjdJHltg81kv1m7Z6C3AtHlIae+ZcAj0LX+2hQ8z58AGnwSE7JXwLaRNPMo
-3eiWBMGgVUhj4sjGhqHY3EuU0904TpbuAPe5svx/LbsFj/OHhhBsNbzwx7hW+x6A
-ifiBDnUEt9hWMPOsQCqf3BmjCevBc/sq9DroPyjzpUJ7YqlB1no=
-=jznw
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmslmlQACgkQ17Re0nue
+u2NJYw//VSP4r6Lw3ItrRH9TMUweWZChZipEuefv/ZGiXx/BRnucw5C8/Wpj3DWK
+JjBp5RZ8/8YyWJ1YP+0BUUT7ITGHK1xMi2C1hNTZFl5jEbPFPQzGTK/sKtLAQpqh
+I5E1LDVQKZSpG9m54+faFljIHtDQL4YZOOmXm83U5j3FAEQ8srLafcYcZ050TeOe
+OkJWH2fnf7EKT1+ENDedZgFm0m1HHdShETejqrQGnlDbLv5XVLvJOn7kVO5kr7U1
+cro/FUY0zsqmPEWtYWs4QrW8GJARHgyRFXF0C4Wb9YkA4ehdFt4su3R3+b6jEpCJ
+A3YRv8JsVVqkG5htdevhFosrqvLt4We/nWU/mFD5DtsdmyN9VNwoRcOjuN/PbMIW
+WtEkg9OGsFCaqe1TCh11eXjCpv09tFbVsSn0sFnnEHEq2BZlcQ+b6tIj/TOR6KAI
+YybNywyT22ChkYrqmReSBV5JeCN9/K5mF9Wozug8TmjojTNEMIbzutmcqVTilN7O
+26PYZC9uAeYa1A3Gc56zrAwnvLBOW7LwiMVp1iHkrwidP6ZlUIO3rb7NUiJ05Abf
+HGXOxjHgW/0im6Rofqc/Jrwta2NfcP/UIumfeOnGZEym6DUIGOl7AF+udtaW/sfI
+Bex6A8arYox5Xbk0SMfNIL0QbrwsCdKvysslPtcLwi8peHcCX00=
+=K2wP
 -----END PGP SIGNATURE-----
