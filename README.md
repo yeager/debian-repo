@@ -156,7 +156,7 @@ Package mirror links point to the packaged file when no public source repository
 | `github-l10n` | `0.2.7` | `all` | Scan popular GitHub repos for missing translations | [yeager/github-l10n](https://github.com/yeager/github-l10n) |
 | `gnome-l10n` | `0.2.4` | `all` | GTK4/Adwaita translation statistics viewer for GNOME | [yeager/gnome-l10n](https://github.com/yeager/gnome-l10n) |
 | `gnome-shell-extension-system-monitor` | `1.0.5-1` | `all` | CPU, memory, and network monitor for GNOME Shell | [yeager/system-monitor-extension](https://github.com/yeager/system-monitor-extension) |
-| `gnomojo` | `1.0.12` | `all` | playful GTK camera studio for GNOME | [Package mirror](https://github.com/yeager/debian-repo/blob/main/pool/main/g/gnomojo/gnomojo_1.0.12_all.deb) |
+| `gnomojo` | `1.0.12` | `all` | GNOME camera studio with live effects, scene backgrounds and virtual camera output | [yeager/gnomojo](https://github.com/yeager/gnomojo) |
 | `grammarbuddy` | `0.1.0-1` | `all` | Practice Swedish grammar with explained corrections | [yeager/GrammarBuddy](https://github.com/yeager/GrammarBuddy) |
 | `ha-l10n` | `0.2.5` | `all` | Home Assistant translation status dashboard | [yeager/ha-l10n](https://github.com/yeager/ha-l10n) |
 | `harbortown` | `0.3.6+apt1` | `amd64` | Harbor Town Rollabout driving game | [yeager/harbortownrollabout](https://github.com/yeager/harbortownrollabout) |

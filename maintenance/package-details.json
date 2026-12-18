@@ -50,6 +50,10 @@
   "gnome-shell-extension-system-monitor": {
     "repository": "yeager/system-monitor-extension"
   },
+  "gnomojo": {
+    "description": "GNOME camera studio with live effects, scene backgrounds and virtual camera output",
+    "repository": "yeager/gnomojo"
+  },
   "grammarbuddy": {
     "description": "Practice Swedish grammar with explained corrections",
     "repository": "yeager/GrammarBuddy"
