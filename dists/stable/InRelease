@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Sat, 19 Dec 2026 00:42:29 +0000
+Date: Sat, 19 Dec 2026 06:30:15 +0000
 MD5Sum:
  8418ad39c1c144ca1e0f134762b15354 111049 main/binary-amd64/Packages
  532ab799cf99b665464a76a8f6dc7eab 29919 main/binary-amd64/Packages.gz
@@ -56,17 +56,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsl0vUACgkQ17Re0nue
-u2N3zw//dRzDgd2skVPRq/rb5qDKzLx3or3bxr7xA2gvbnyl0GX7sEyAEgeEDZ4d
-UhadnRJNZszJrXUTCB6xlYg86fpCqNFU9nV0I0Bzvcjexe5OhvCEfE+2d12jxWFK
-Ikq8QzTMtKbbUHa19uMBz+suUGbt5v/GqtIMLB0tqE1KNyjUSU7qCOwzVrm4keHP
-7PbbLJrD1SX6J4Ycv+WEiybdOYuSljgq8BAftemndyla+twPgM36GBnIPreyIk46
-qhVnts8Gey4MO12IpinDiQ+xEAWAQigxdBqa24F9H4EmlRABtZXfEKCLsLaj7837
-WOfjX5HyqpRmhG9tvDZOvdi2tt2HbeblTVKXZglHSKfj381DGNM+eCji15Eme1xA
-LcQ+GhqKY2Ot5fyLp5ouOkDTTJZtLiTlvYh1ldP4ZQZDW8pEQofOhh2zKlU/A09K
-VnhrvQx6O2XKKX1JvOxfvX2otfNENrNQlJ1itDrL/P4MxvZf+pryCkRaM/4hlLZx
-45lmG6awe2PC1BwLHWtfco9aWoeXVeZ3OhpfEKrkegW7/vRepTB8lLtx4zVRzDzA
-bgtcMLHBTAxojYzAdu3FQwsiaulphPKGB9kfKITzgMdWAj/toLARPXP+pLnVwFT0
-uaAuLIT1qmF47oDb3FbJXOYEK5jQZ14csdKwRJrh93W8mHRi7z0=
-=3NI6
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsmJHcACgkQ17Re0nue
+u2NCmA/+L4YfHN6/9ZzRwvuqFQkqujIYRInSX+2b6UHMrmhjYkXbm5IUwQpKe9LW
+pGEJNhVhwI7gsnW1IVclBnVZz68c/mV8Rz3yP0uiPDdV0yIabTyy/uqBPAlYEseG
+dW1OQCh07CNYtI9TOvjyIfYWsdCYK5Q5jzCpTv3zwDtj4MiD/JR9j17NgR6J7NFO
+etgUoCU0W9RnJeMzH7FQ5MCT0cIhY1PU7B7QkO3/nhUxhPMGUlofKszbuj52p19f
+0r/+ab2eUgnGQ2m/KNA69YBASKlSVljoS3sGXN0FTvsmAvYXQ2gRwj6Ffgbaw43y
+1+w+y/GhNJU7mV7406h80FnajM4sRigIcjr4tXklx7XmgDbYs+h8RAA6DJG/ic2F
+RjYV4tab3aOYoopX7krR512Ctmc1cgRQJEH+3tRII/Sqrz6oxEnbCsOPa73iNEHE
+sEDGKIEBKASFFxdjFiS0D1B9t7Tdkt8oLscqjBlBvwJVmqSVUJ0ONLTsjrXCydOB
+sSLYEeC1RKH1c6CqHcRNQnRertsJHF+g3sewmDfsp1ZIOqdOzS6eno9SzGmC7++a
+GBY89mumZ2iKGGGez4Xdk1Tw3gSucOfZRPuRRrj+0UlZqDfgaomASg6wO4cUyZwI
+1hYkcn5Hobp1t3XeplQwZULEHOZr35ACMMgm0XZh5nIcU/JvPNA=
+=P4rY
 -----END PGP SIGNATURE-----
