@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Sat, 19 Dec 2026 18:36:18 +0000
+Date: Sat, 19 Dec 2026 22:21:41 +0000
 MD5Sum:
  8418ad39c1c144ca1e0f134762b15354 111049 main/binary-amd64/Packages
  532ab799cf99b665464a76a8f6dc7eab 29919 main/binary-amd64/Packages.gz
@@ -56,17 +56,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsmzqIACgkQ17Re0nue
-u2NPEQ/+PsBF/kekFVq0DLEkMfXNaAZ+GK9GtyzW8HDG/8P3YtHGpGs5fRx8g7sH
-O/xLZQXrB5w0KLmc6W68aQsSR8N4y8fA+urzEdQDj7fobv/0l/rWwAd0c6AG9Qa/
-o5iA61Ne71GPPS4F8upivwjFb2yvoyzYw8KW7De5CLprS0kdxrDHnYsSWPucgQ1V
-572WjYzfEXW8DBmbLm5prtKqwfhT2bDdJSxinuS7V0Z07wfgAkMPAN6IPPQVtV02
-N4AqzdCQGOhEc78R5KonR+mDciTlhqwoC1GwvB3fxN2FD1gc18ZKIXqr1rt72QPA
-amYILTkV6BpjAaS3m/WFZm19nFU0jOHJkBNerTm18txSPWr0j2kBHNwCl/2SoJCm
-6PCkxHIOww1Drr7racSJatdRRJntyFzDQeumI0FKdiHKXQWif19pKb+WFWsyPA+M
-jHDHB4DNkiBATxEnrrUC8ddG9uk7nBNf0//ouIB/LvpnlQfN4HsqAThJLmLstqf+
-rdZKDMkAY2WcYloYuUaxGyATAKmF+FYKsIFdijf2ApvH+sj2tRNY4TJP/k9DiGVN
-KKR3o0t8n3mWuSnGOYuvK2Kg+ZDvPlaOLuOvb3S/1PRuwaRaEfgtVMVZjBZpOvHv
-YwD+qFwk2b7kJkfrNI52mk34fqrEMakupW6hKB9Xs2dFY4DfOtw=
-=rFdE
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsnA3UACgkQ17Re0nue
+u2O6WRAAijW7AkttkjpA1ZXqBDw0E3ZZ/ALcB6+WLcSve6rovbDizrT4hSdC04UQ
+8hs6YPfYORIiy5IeRy4c0hWcF97sPzK3DZNyBbD1sEhSBoMRP3h0jvQi2xx6Z2eP
+lH6RNKTM/PFTEnapLnBE3p397pHvawE5MSvCp6R6zF8GE+FCVcK2DPONHaIndbk6
+owgWirhRYQ88QJZpLi3ldAbfSS8h38cGRMO6SSWZy1g6hoj/7htQdSW5Q/plqroN
+IPgvWJm+jE7P9B3Nmn/bIsjAv85uQbY0wE3k8J98x8iw2+UgHOQFVpyY8GqaliaM
+xbkymJgP94cyEuyaepvI3QfkIDO36nAxS7SoZWqkX80etguioxs59WxR+oDnVVt9
+h6XS/Xie/05+NCgBoyTH8Nf7jxYZ4lfS42kyy0pkhSwTf0gg9GZBCeHEvmheZChB
+Gm1hBacxp71Bwn8DRudTlwq1qz+alfZMkyZkD5jss4LYCpuS9pwWk1FObrOhn6c/
+SdpqpoF2UNoSLsKixfWw4ayx+1Eo+eoXASB7e84KRd7tzFpuac+wNNUMSKct1Iul
+AvtqEuRammao/fmou2wQadcN6A88Xrj44Zx4dnD0xZC3Rsv4SuvUPyeKPlbyNFOq
+2ud+pMNXmbjDZ5LKKtFb8K7f/E1IT9KI+sNwxuLD40yIZXndOA0=
+=0/sb
 -----END PGP SIGNATURE-----
