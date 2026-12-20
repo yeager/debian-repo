@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Sun, 20 Dec 2026 18:38:55 +0000
+Date: Sun, 20 Dec 2026 22:35:16 +0000
 MD5Sum:
  c3c862f89d2432c5f0979f3473862f13 111173 main/binary-amd64/Packages
  788bd719c6941b3f63dd874a68fe7ef4 29964 main/binary-amd64/Packages.gz
@@ -56,17 +56,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsoIL8ACgkQ17Re0nue
-u2M3jRAAsoULgyiwYbNjIuepIB8eGhi5UOw3ISC4xM5cMyVWWRUmzHK806+9JtyO
-9WGFI7JfHjYoLCZu9mKlYAGRZkjAT8BqA98B29ODxlrtsuSbYT+yiGvVFNFMMXxr
-LVuAAmH7SQ1VJzMqPV0Y+JlOgZrJV8utbtFlrjQBQsm+ANLCP9P8oheIi7w4IRge
-EPhOP7mIfWG34Oq1ktZcYR2cz4kETPX5x5t1H99mBlezQ0DJnm8YgYsV4ShiAoGD
-w5+bbLy7t5ezkN6nNAoTpq1jhnPkV6/0RRScW1kph5q7Tea3k2yHaejJHUf/jkvC
-Z+G8XI99OzziAcR+iKdkOJHFYjQNcyQh4yCtmatPnVDgbFWao6/M7r/g1vZjv3vS
-6KPjqdl8L1DaT32Wx33VJy6wRaRnQ4tuZ2WKzc8/c/UFQtvC2YlnrvfU17JXg77R
-/Cjxw1byHsVaZsUUgjbeVdo3+Xv9XsIppSNoIWa3kt6tvdBic8zYZJan1heaa/4w
-nVmcnAfFUWcms/7l/fhgqt+pm7m3Fq1Sb9yg35tZZ9jfrSFGf2QCc1FPA+hSPx1+
-2SKX15FOmH0ccdSB1rHooKaNZd2DiWJTtROl2gW+VATKc0JmJFbeehVoiVw7h6RG
-T1yvbLnZy7A+RIWIw1Hu4D3BS2mHl24MmTrQMzWm2Edhd95LUx0=
-=u6AE
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsoWCQACgkQ17Re0nue
+u2Ptuw/+LYNAZ/uDfrOMj40hjwmiYY1xKP6C0pRPCp7TS1zMCt8lj9OV4SOuen9Y
+4+GogtTxFlNB0hg+trKsqWdZ9Aob64ttHKsQUu/zfCf5v7U3V0HdBFhXioG9SxvM
+gfNUo+57NZineAcN7RAgkHVlYEYAJEPUEcKeaHNuxPFH/W0cOc+mYdpXPFztnFDM
+CDI+bFMJkWcyrKwcrJwSVCDAHKMWmOeDaYEj8m2vz/6jL+rDwFIxG1iyJqyDP1ww
+sCfDBQZzwQP5efJmAoa+vprCw5FPLwesnAg/qc3VUz0C+uCh2GX1B8YsXBuUuIag
++gwCGRPaEpnGCRYAzHWSvWoo8XEQcIDRqDNCzCVAYO/qCYgr/LBF6yVwJia0N5w2
+MklvKDDerU/pWmz9cwzqCoOlAfKhOH7IRe1MIAnhVxVlGyQv39aZ4ADAzIIiBMk0
+/OEcepWoPytzyJuAhwsF2n8LLaC6V1oltnW6tahlXxtpf37TykR9+mPaLuD1Yenx
+7AVeTIElxkFbPAHMW5CP3nSCmEqyCrqwgU5uXWaEoyNKK7qnHmfPC9eahyduTYWL
+pUpq/zEwFxI8BwxkGzzrKwexK8cNuziV+idKw1ANQ5GCREa5Em0Kd1ZJv5Ml1HpR
+ks0IZkr4en2FTUglfzn1sWveRcY1wUbiVuZf87iB3nbRQ2y+zrg=
+=xE7u
 -----END PGP SIGNATURE-----
