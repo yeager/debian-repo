@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Sun, 20 Dec 2026 12:36:41 +0000
+Date: Sun, 20 Dec 2026 13:34:25 +0000
 MD5Sum:
  ba1800d82196bafef74b05734b51f787 111049 main/binary-amd64/Packages
  68c8269224ada418008753cfe1324f8a 29918 main/binary-amd64/Packages.gz
@@ -56,17 +56,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsny9kACgkQ17Re0nue
-u2ObUA/+Mnpo5Y5ZclRy4i1HsJ3yXmrdm9vZi1+2kbiUCmmqlL3Tcf0gPClb9cF/
-T1qC2KMaw4fdWku9Q0jthnLXwMYtL7EQKCCQPx4dFEPNFitDx2IEnxhRd5Upq3Lk
-F2mdwJab6kF+KoXEUvVn7qDBwvw+PndjWJdY3fjdsuVNPnHVc8oDBah2S2U9ruVY
-DiflYqns0EKUivvucHUXZp5t30NhlH/KEnOorleHT4aevZtOS58MO+i7SRtv5Jhy
-GhbSLjoChiFoGta/bu6rbFOlLvOEGZVGDGzd6osHaR46/QyatEO+8YmTbaGBeMHl
-grpoH9Pf2KkHo/SNlzxXUSNE7dEa9kCp/Di06wxcPQG18safORrQybFYINVX6sOr
-oM6yvTK07N/FxlHaRZRLn7om8jlmFJKPXoV9Hm6YYngp3u8ONq8VFF1Cb8NqaBD6
-LNyil3FTi6Bv6zCAea02Q3dNxw0MN6rRhR3XwaXpTmW9HTPpF5VUvoJFDDUHvv4c
-bNIsT2jfCHgkE/cN31YKBzJNUzEycwU70eYw6JGTgBr7JjtojhM1nPX8WmVDYRR1
-Wuu3mFaxZgRboEBPK6WfqMTozHDPZP1/sY9yZnp8ImvvfjPHyX+csCgiyafIE+Mj
-LWNgYbnNcUpYGJMoqrAAQkkgI9ZE6Z9tmPgX6mPSW4AfcaMOW5w=
-=KhT1
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsn2WIACgkQ17Re0nue
+u2Ow9xAAvD00cBkbfdPD010sC/aOTcb+aHlRN686MQlw0CIvfOb0Ai9QINmEV+gJ
+7oCWpUg8IJd6rJCZ+3TYVGkYj365pas4F4Mra8UYOxe5Uvt64Prw8sa9v6K9PwMG
+WEz4pqLiJnoNiiEP2Y6tJTZ/MUBGXJlTxbAF3fp1SYH2FpUlAcpjeXGzwVhs2waE
+j4ZC1/+sJGidJsLv/KFB+Sy2T9S7Sn5dkEGKE8Mw908erwV/FiuMrjshL3kZlLWh
+1IJniLfH4Udu32kWa99tYyYidjzTf6ZM39njJyOfvp+LCotijuEKvqyTgpVUtZxa
+rPA+BdWA7zS/gh+Emnh/A+235tvxznb002VtZ6YLLeFwPWf7Rqob/Wo8TWacuuRU
+JYTjwjxd0qBn+xV+gyhUoJW+BtNpxxjWOxulH1C6DxpgbmrhWw8+ufQ5LQvVZulY
+RDTOAFSy6vL3TKPw5vbBRgrDnMPUzd7ib46bQ3BG60QM4RywHnV4BOMy52Ysj0J1
+jvTwistydops4nEajlU0vJXIEr0m8P7weBj/OJ+ORC6bv47Pa+fV78FQmkGl8q2b
+qVd7sErH2CkADDtf0XGQ4ZsAUDpRUMo41CC2hkz5pDA+FEuWhqcsSWY0rmO+gJd1
+cCWTTfbXYVg0/T+LAm1FHB9xs2SJGz4WkJFrY1BlBaxySHGXcbQ=
+=5iLB
 -----END PGP SIGNATURE-----

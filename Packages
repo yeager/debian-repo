@@ -653,21 +653,6 @@ Description: View Fedora translation progress via Weblate API
 
 Package: firestaff
 Version: 3.0.426
-Architecture: arm64
-Maintainer: Firestaff Preview <noreply@github.com>
-Depends: libsdl3-0 | libsdl3-0-0
-Filename: pool/main/f/firestaff/firestaff_3.0.426_arm64.deb
-Size: 65749998
-MD5sum: 55ba59f8f236b337e7acd4047581a770
-SHA1: ee56a79a3cbbd9485de1270dc7ff6f7ce2c82245
-SHA256: cddd3d437043dd12be010be4069daaf9097807fcb5caff506879e0aec0516b19
-Section: games
-Priority: optional
-Description: Firestaff native Dungeon Master engine
- Firestaff provides source-faithful Dungeon Master compatibility work. This package does not bundle original game data.
-
-Package: firestaff
-Version: 3.0.426
 Architecture: amd64
 Maintainer: Firestaff Preview <noreply@github.com>
 Depends: libsdl3-0 | libsdl3-0-0
@@ -676,6 +661,21 @@ Size: 67820214
 MD5sum: 5a6b92b7792a628f42a256326abbd675
 SHA1: 7d36e8f3596abc715edb6bba55cb56475b3005df
 SHA256: 4e3f6f0a862a6919e3a6f829b25c36170ffa23b553ce9f258ebc325042150d86
+Section: games
+Priority: optional
+Description: Firestaff native Dungeon Master engine
+ Firestaff provides source-faithful Dungeon Master compatibility work. This package does not bundle original game data.
+
+Package: firestaff
+Version: 3.0.426
+Architecture: arm64
+Maintainer: Firestaff Preview <noreply@github.com>
+Depends: libsdl3-0 | libsdl3-0-0
+Filename: pool/main/f/firestaff/firestaff_3.0.426_arm64.deb
+Size: 65749998
+MD5sum: 55ba59f8f236b337e7acd4047581a770
+SHA1: ee56a79a3cbbd9485de1270dc7ff6f7ce2c82245
+SHA256: cddd3d437043dd12be010be4069daaf9097807fcb5caff506879e0aec0516b19
 Section: games
 Priority: optional
 Description: Firestaff native Dungeon Master engine
