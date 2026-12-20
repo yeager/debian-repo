@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Sat, 19 Dec 2026 22:21:41 +0000
+Date: Sun, 20 Dec 2026 01:11:26 +0000
 MD5Sum:
  8418ad39c1c144ca1e0f134762b15354 111049 main/binary-amd64/Packages
  532ab799cf99b665464a76a8f6dc7eab 29919 main/binary-amd64/Packages.gz
@@ -56,17 +56,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsnA3UACgkQ17Re0nue
-u2O6WRAAijW7AkttkjpA1ZXqBDw0E3ZZ/ALcB6+WLcSve6rovbDizrT4hSdC04UQ
-8hs6YPfYORIiy5IeRy4c0hWcF97sPzK3DZNyBbD1sEhSBoMRP3h0jvQi2xx6Z2eP
-lH6RNKTM/PFTEnapLnBE3p397pHvawE5MSvCp6R6zF8GE+FCVcK2DPONHaIndbk6
-owgWirhRYQ88QJZpLi3ldAbfSS8h38cGRMO6SSWZy1g6hoj/7htQdSW5Q/plqroN
-IPgvWJm+jE7P9B3Nmn/bIsjAv85uQbY0wE3k8J98x8iw2+UgHOQFVpyY8GqaliaM
-xbkymJgP94cyEuyaepvI3QfkIDO36nAxS7SoZWqkX80etguioxs59WxR+oDnVVt9
-h6XS/Xie/05+NCgBoyTH8Nf7jxYZ4lfS42kyy0pkhSwTf0gg9GZBCeHEvmheZChB
-Gm1hBacxp71Bwn8DRudTlwq1qz+alfZMkyZkD5jss4LYCpuS9pwWk1FObrOhn6c/
-SdpqpoF2UNoSLsKixfWw4ayx+1Eo+eoXASB7e84KRd7tzFpuac+wNNUMSKct1Iul
-AvtqEuRammao/fmou2wQadcN6A88Xrj44Zx4dnD0xZC3Rsv4SuvUPyeKPlbyNFOq
-2ud+pMNXmbjDZ5LKKtFb8K7f/E1IT9KI+sNwxuLD40yIZXndOA0=
-=0/sb
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsnKz8ACgkQ17Re0nue
+u2OzDw/+J+BHhlYY5rWNGT7r858dCEivhUm9D2F0MkwFMy456XrinQXwhlwF4ehT
+HxS6PCf6n6BzHRzfDzoQ0ED5kIxiLBHW6P9QFfbv51C2ywXEXa9fjq793wBfiSx0
+bJb/D1tXTJ9TA9NF1fBq1rUA41eSlOV5qcTxssti1AdM0RsLYdEfWCXvXkpNzg/g
+e1Mv03meEvZRp931NB4bbCro+dcKmUyzm1oydUvSZeFL8lA18lCIDDrILR5XttSN
+wyizA0LHE9zKJoJlZf4oMbrDZyVB47ODkM7wd703WFp8s2cqAiB5Fbk7P3JyIhk+
+Fg4gxz+6qxJP3pWnUFk4kkv1mj9ZjTt4Yeu/HQJbCHqGqE9dQIkI/9Iz33dSekaQ
+/6703ZseGoYFlNL2UOqtNFBUU8MG+AX+Kyg9iUHTFB4oFP1GuYnh+E5y9fAeboqz
+7N5VOv67yBdlxVbV8TkBxl1awmCTyCdwTvrFkAKftMhGI+7KiyDLoYffPzt6c0Tu
+kxOGmMlz0g69RvQnQv08PiorAA1plB1BHlDyzaQ+qamwWmGLLtYEirkuL5jNt3p9
+XZvbVoeWPJWIkKwDesPavzBuqkl6ZpVYtM8V+yRvVwv/XoHqxdLTR9q13Xa7cHb2
+lQaankFaLlRqsp8BrRaTJy0Ze/jlYcbnaZ4nbBsW9ItCZ9GkEcQ=
+=J081
 -----END PGP SIGNATURE-----
