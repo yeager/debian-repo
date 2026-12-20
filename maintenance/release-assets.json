@@ -177,19 +177,19 @@
   },
   {
     "repo": "yeager/firestaff",
-    "tag": "v3.0.426",
-    "name": "firestaff_3.0.426_amd64.deb",
-    "size": 67820214,
-    "url": "https://github.com/yeager/firestaff/releases/download/v3.0.426/firestaff_3.0.426_amd64.deb",
-    "sha256": "4e3f6f0a862a6919e3a6f829b25c36170ffa23b553ce9f258ebc325042150d86"
+    "tag": "v3.0.600",
+    "name": "firestaff_3.0.600_amd64.deb",
+    "size": 69922170,
+    "url": "https://github.com/yeager/firestaff/releases/download/v3.0.600/firestaff_3.0.600_amd64.deb",
+    "sha256": "e25a2fc16f6afb5ee0a81ba5d5f22a780765aeeff98b0b8205078000a8c20a32"
   },
   {
     "repo": "yeager/firestaff",
-    "tag": "v3.0.426",
-    "name": "firestaff_3.0.426_arm64.deb",
-    "size": 65749998,
-    "url": "https://github.com/yeager/firestaff/releases/download/v3.0.426/firestaff_3.0.426_arm64.deb",
-    "sha256": "cddd3d437043dd12be010be4069daaf9097807fcb5caff506879e0aec0516b19"
+    "tag": "v3.0.600",
+    "name": "firestaff_3.0.600_arm64.deb",
+    "size": 67912180,
+    "url": "https://github.com/yeager/firestaff/releases/download/v3.0.600/firestaff_3.0.600_arm64.deb",
+    "sha256": "69d1b4e8a9842ff1490adbb98453a7ca7ce01e97a7fa940e29245409bb854141"
   },
   {
     "repo": "yeager/firewall-manager",
