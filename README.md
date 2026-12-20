@@ -141,8 +141,8 @@ Package mirror links point to the packaged file when no public source repository
 | `emergencycard` | `0.1.0-1` | `all` | Digital emergency information card | [yeager/EmergencyCard](https://github.com/yeager/EmergencyCard) |
 | `energimataren` | `0.1.0-1` | `all` | Visual energy level tracker for children with NPF | [yeager/energimataren](https://github.com/yeager/energimataren) |
 | `fedora-l10n` | `0.2.10-1` | `all` | View Fedora translation progress via Weblate API | [yeager/fedora-l10n](https://github.com/yeager/fedora-l10n) |
-| `firestaff` | `3.0.426` | `amd64` | Firestaff native Dungeon Master engine | [yeager/firestaff](https://github.com/yeager/firestaff) |
-| `firestaff` | `3.0.426` | `arm64` | Firestaff native Dungeon Master engine | [yeager/firestaff](https://github.com/yeager/firestaff) |
+| `firestaff` | `3.0.600` | `amd64` | Firestaff native Dungeon Master engine | [yeager/firestaff](https://github.com/yeager/firestaff) |
+| `firestaff` | `3.0.600` | `arm64` | Firestaff native Dungeon Master engine | [yeager/firestaff](https://github.com/yeager/firestaff) |
 | `firewall-manager` | `0.1.5-1` | `all` | Firewall Manager — GTK4/Adwaita frontend for UFW | [yeager/firewall-manager](https://github.com/yeager/firewall-manager) |
 | `flaggleken` | `1.0.1-1` | `all` | Learn to recognize national flags | [yeager/flaggleken](https://github.com/yeager/flaggleken) |
 | `flashkort` | `1.0.0-1` | `all` | Flashcard Fun - Interactive flashcard learning app | [yeager/flashkort](https://github.com/yeager/flashkort) |

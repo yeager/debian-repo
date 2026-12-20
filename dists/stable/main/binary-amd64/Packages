@@ -652,15 +652,15 @@ Homepage: https://github.com/yeager/fedora-l10n
 Description: View Fedora translation progress via Weblate API
 
 Package: firestaff
-Version: 3.0.426
+Version: 3.0.600
 Architecture: amd64
 Maintainer: Firestaff Preview <noreply@github.com>
-Depends: libsdl3-0 | libsdl3-0-0
-Filename: pool/main/f/firestaff/firestaff_3.0.426_amd64.deb
-Size: 67820214
-MD5sum: 5a6b92b7792a628f42a256326abbd675
-SHA1: 7d36e8f3596abc715edb6bba55cb56475b3005df
-SHA256: 4e3f6f0a862a6919e3a6f829b25c36170ffa23b553ce9f258ebc325042150d86
+Depends: libc6 (>= 2.38), libsdl3-0 (>= 3.2.14) | libsdl3-0-0 (>= 3.2.14), libsdl3-ttf0 (>= 3.2.2), libvorbisfile3, libxcb1 (>= 1.11.1), zlib1g (>= 1:1.1.4)
+Filename: pool/main/f/firestaff/firestaff_3.0.600_amd64.deb
+Size: 69922170
+MD5sum: 91d9760d952c8894657b548be6cd9e10
+SHA1: ef55d4d4a7716cfc61768e73c1d9e4d468ce7b2f
+SHA256: e25a2fc16f6afb5ee0a81ba5d5f22a780765aeeff98b0b8205078000a8c20a32
 Section: games
 Priority: optional
 Description: Firestaff native Dungeon Master engine
