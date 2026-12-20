@@ -159,7 +159,7 @@ Package mirror links point to the packaged file when no public source repository
 | `gnomojo` | `1.0.12` | `all` | GNOME camera studio with live effects, scene backgrounds and virtual camera output | [yeager/gnomojo](https://github.com/yeager/gnomojo) |
 | `grammarbuddy` | `0.1.0-1` | `all` | Practice Swedish grammar with explained corrections | [yeager/GrammarBuddy](https://github.com/yeager/GrammarBuddy) |
 | `ha-l10n` | `0.2.5` | `all` | Home Assistant translation status dashboard | [yeager/ha-l10n](https://github.com/yeager/ha-l10n) |
-| `harbortown` | `0.3.6+apt1` | `amd64` | Harbor Town Rollabout driving game | [yeager/harbortownrollabout](https://github.com/yeager/harbortownrollabout) |
+| `harbortown` | `0.3.7+apt1` | `amd64` | Harbor Town Rollabout driving game | [yeager/harbortownrollabout](https://github.com/yeager/harbortownrollabout) |
 | `hardware` | `0.2.2-1` | `all` | GNOME app for hardware and driver inventory | [yeager/hardware](https://github.com/yeager/hardware) |
 | `homehelper` | `0.1.0-1` | `all` | Visual instructions for household tasks | [yeager/HomeHelper](https://github.com/yeager/HomeHelper) |
 | `hunspell-sv` | `3:2026.12.17-1` | `all` | Swedish spelling dictionary for Hunspell | [yeager/hunspell-sv](https://github.com/yeager/hunspell-sv) |
