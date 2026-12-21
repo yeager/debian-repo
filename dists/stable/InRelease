@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Sun, 20 Dec 2026 22:35:16 +0000
+Date: Mon, 21 Dec 2026 02:22:06 +0000
 MD5Sum:
  c3c862f89d2432c5f0979f3473862f13 111173 main/binary-amd64/Packages
  788bd719c6941b3f63dd874a68fe7ef4 29964 main/binary-amd64/Packages.gz
@@ -56,17 +56,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsoWCQACgkQ17Re0nue
-u2Ptuw/+LYNAZ/uDfrOMj40hjwmiYY1xKP6C0pRPCp7TS1zMCt8lj9OV4SOuen9Y
-4+GogtTxFlNB0hg+trKsqWdZ9Aob64ttHKsQUu/zfCf5v7U3V0HdBFhXioG9SxvM
-gfNUo+57NZineAcN7RAgkHVlYEYAJEPUEcKeaHNuxPFH/W0cOc+mYdpXPFztnFDM
-CDI+bFMJkWcyrKwcrJwSVCDAHKMWmOeDaYEj8m2vz/6jL+rDwFIxG1iyJqyDP1ww
-sCfDBQZzwQP5efJmAoa+vprCw5FPLwesnAg/qc3VUz0C+uCh2GX1B8YsXBuUuIag
-+gwCGRPaEpnGCRYAzHWSvWoo8XEQcIDRqDNCzCVAYO/qCYgr/LBF6yVwJia0N5w2
-MklvKDDerU/pWmz9cwzqCoOlAfKhOH7IRe1MIAnhVxVlGyQv39aZ4ADAzIIiBMk0
-/OEcepWoPytzyJuAhwsF2n8LLaC6V1oltnW6tahlXxtpf37TykR9+mPaLuD1Yenx
-7AVeTIElxkFbPAHMW5CP3nSCmEqyCrqwgU5uXWaEoyNKK7qnHmfPC9eahyduTYWL
-pUpq/zEwFxI8BwxkGzzrKwexK8cNuziV+idKw1ANQ5GCREa5Em0Kd1ZJv5Ml1HpR
-ks0IZkr4en2FTUglfzn1sWveRcY1wUbiVuZf87iB3nbRQ2y+zrg=
-=xE7u
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsojU8ACgkQ17Re0nue
+u2N0PA/+PRL9O9hhnrsf7QXFJiEiRCrjN+KSYHM8Urd9wXnAcB5RJWYfSEqcik23
+jdEQoP0uLJQp7ulA51rtFQoaDjueOgXyzjPUgHTBdfqh+aKD8y2AutO0hjA4tycX
+HF9EEOsosubTPJEIDY7RBK3/lbXTKHxXnJXNYgDG+/vMEBZTe1Eb9aZ8C+poL9H+
+SbJi2ieoxDDbVj1SkuQWxa25F8mls33lkQZZI9neSXWmNO4mUTxzLJIXxi5FEgz5
+PFX+ZO2kWS8zwqgD6H29RCRXXWEdqIUFh5Fb9j7rnJLIsLbYx5FTEe7jckOyS/Y/
+Esi1pObLLSa42jhL0/Fa2D9AResFtHERO8iFZ4YAOg7M48coRM0qHlKyI+pegWbb
+Ft/ZqryYiQq1OXQguXrxey9lT56bZaKgfz9sm3w0r3UiA4LRBC/4/EqlthG9eteM
+tsfIReS9xfQVoT5CH/L7oJ0yYB4fpCosSpRhY0RdXDxB6+n37R2XI3j3dU+s2BZc
+5TTlEnfF2+uldsFH2JkD/H+G9B/W9rt5XDXZXQLs7FHJZvUac0HWP7r0He+IeflO
+hDKvG/QKdiDq8yeBireZHnzJELNFS7iwfMqj/Wvu57DvESiF/OLI0wF+8vewQOdM
+oJ8y/VKFdpOO6G1mk38S+UJIT47t1IIbn1DrtWVbqsyhCAyqZSU=
+=KKbi
 -----END PGP SIGNATURE-----
