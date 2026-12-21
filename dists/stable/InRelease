@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Mon, 21 Dec 2026 12:21:29 +0000
+Date: Mon, 21 Dec 2026 19:15:10 +0000
 MD5Sum:
  8ed86709316d81ceec3b7703701a6270 111173 main/binary-amd64/Packages
  2fd11c620e482fed2370e880afee18e3 29961 main/binary-amd64/Packages.gz
@@ -56,17 +56,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmspGcoACgkQ17Re0nue
-u2NKUA/+Ny/nos+GZMe5p77HmUWbu3ttKNtWvhKHKgGCMV0XKAMOy+rtFtn4pxIV
-nSRAR76jYWnNl4hvu1XUFVRn4Sjys26paC0zyDooduXec3iC2C2QiPHSo9FSlEX+
-wTlm1GkcH0haEbvzEnR9OOJzQJD1lcEIVmqNSkO9TrlHbEtNVH2IsvNUkB7l8Zyy
-kugCbqwhL9O1KrC+RgHL1o8HUNZvpMKLVwBChQkDXk3GOL4iIqeV2AVnMlmx1Ynk
-Do4NlxK67ttgxL6GVLiQvTkkB+eQAXPalqYxtu5igDHP2Nzc6zEyscKa9EkWg5NO
-WdLn7kNffHp7k1bAlU2JzkMvB0oqmEzgTQgkqbCcrmdVl+en5AHbFgU4WhDmit+y
-dxaHTw7A2sPMO+hlLFvFq5hD5ztSP31jmeobsmQaAJw+hLhdwJDMqpN+8d3qKn5f
-3c0/ag1+o764lvzXENPT3Buz2Be+z70Jj3l5d1FKxNu/eB03L+AtACPhqYFsu0WQ
-mqPjDwG24B8C/FsT6s+JfDkBfasLsJoOZJSp1VJ6+WAWREYjOWOWumVZ8L6L8Kv2
-uAdSEx1yNb7Kb8Xdh5v4zgdRPE4reK5nXONi8d8fRf9jMdS0zPZBv2zCtnE+FGhE
-eDen3OcMH6JxFe+Rh7GjzUiPq4MMjGCuAccOl1AihnCAZrD6/5c=
-=0uWW
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsper8ACgkQ17Re0nue
+u2PNcA//c4BfSysTjZoWTgZkUNF8LlzWg62j6vUMmSs+MUsRy7BTPTSPdAmS9QRk
+bxJfGAqF4yqVtT/fbVoxuGwsIaE/CbsBjdy3EbP5F6+JEYBc7ZoYVLJUbiMPjf30
+B6mZxMPnE2H6Uy4QFiBfNdiNosgAi8BFOKQxjjGBEIs8JVa1jUE5hJQfFjuVXwiM
+Gf8D0r1AOvUcou5wlMXSOInyGhOkgYtaRQ6ZXQyVMa6NbljYo/VQJDX58/ToGzDJ
+6Ex4LGprMyQHDB/JP+4Qw5aWHeRS8XjrNDtpfh7adlJsLNib7Ixty8PMatPB/Tdt
+crwViDlAE00iyrpLD7Wl9FDpFUpC2dPAyew6v/T3J69BA83QcFlODxlMt8XuCKen
+EumFGLul9GVBK+ES0bejaMFGaccM3gMqYdpizquQ+LboqrFhJ7bzwlfSEbhOQ70T
+PMyZIiA6CM2cIxUEvdtW2sYS3NF+/5GzANZo8r5333aiHPTxXNzMfv6/c1N6oLh4
+ZB7YCtjwNLQHinELUm5eyEa62r5q0iNovrIKaLt22sVoWtvZUYYShXIb29VqrfN0
+cXeEj6ytrY+VKZuN1cWgZatLqduWbdmA7G1ioWJazfXRaNYtV0b5YBf/HrX9DwPB
+kgM1Y5CNFni3qvggGtRiypuKrIpbyfNvFUnLEoC/M3T4EhPhOJg=
+=JcWP
 -----END PGP SIGNATURE-----
