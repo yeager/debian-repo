@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Tue, 22 Dec 2026 17:00:22 +0000
+Date: Tue, 22 Dec 2026 22:12:31 +0000
 MD5Sum:
  8ed86709316d81ceec3b7703701a6270 111173 main/binary-amd64/Packages
  2fd11c620e482fed2370e880afee18e3 29961 main/binary-amd64/Packages.gz
@@ -56,17 +56,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsqrKcACgkQ17Re0nue
-u2MYrhAAyRnINyfz3grP6xAlSNDzz0R8+MU0fA0NkJDNNL66YeS3rYCA3bQ3Ix8p
-QmEGtmTJdcqrn7GmF8VxOv2Ke3JiLga+BAqgQUSLi3yxO0+lOFGOAnQFdvlEKtEQ
-4fsQmrtOnAqobPDaD2MtPufztGU5JBkZc/900D5g93O4ImiIIGH0XOMSL27d+92i
-0sMd0/GrnWICkb8zU+jXeAruF/LzCHq8tUhXs+mzjUDO5Ufd5K70EMkNDhriJhG6
-O8hxq51Jklnu8SQRmjVGCyEiiIXgzTW0obDzjcII/f4mGiufNgKQI0ELHT6MENAc
-0ghArg2s2Pb6OGs2GZ//ydhFUZGcDjXjtQMbHoGLNBdtYXCvKj+fXq4MLZfNnmGy
-lqyOlB85ekNATrDkx72MzN935W8CLgDUajt0NrYAlWVwsdH3lI7+17MzI/qy5qBk
-1lj/4Tbx/cgLQqzv8bxtKLG/udVipZIWuadcQouQEKEyKq+HLM8+ffU/7BbkZE1E
-h4x3qEesSZacwGq8sWza1qL0WQ/v97M4qvPTxbxudOZycAcO43jTDVUUVCQeD2AV
-7qKWV9l2vB+0j/5gnO5BzqX/nOQiVuu+oKYDoj6AxU8/SSB/ACX5vKX03gXpmHiF
-tG8ZKVDjNajJkQ95dzo1gJiDCpyv+YqrBS/2ZXHsRuoh+Ixp3Nw=
-=zFOK
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsq9dAACgkQ17Re0nue
+u2MPkA//SwYj40boSfYW+nQzO1etjZSZ0T7CXdna1u3r2j7TV3pEjf4k5lQQ0pWn
+w9N8+gi4rOcOmWnX3T7q1+MrR3vESpFrqeROmNgYcMQSuSA2x1UcIpU6uWTM+2hm
+Y1z+LTLTI45WBwf/6jR5tb1Pu1Zs6iebAsXlsJp1RvMh0TJC7A/KGF/5+Riwq60E
+Ydpfl9xAdVNt22SYQ8w9t7vxo1ol8NrKEszAHjqGbuniEvJKtkWZIuSW1ByUK5tL
+vPdCxiiXL2Kkf/CEh8r1U0+VBje+h10vx70Ib30evb5RHAdjP8b49w5Bk/gnmymz
+51kHBcYFa+XXAAQoGUODZdh1oQQHJlR8P2z/UUK8sf6M1Ulw1NC610WQcz9sVmBv
+oIpKcsu9wyyZd7JcA/B8/VNaKnDyh/aqko/ue5vQ+4bVRAJCa2bKEHjaNRphFdmO
+Fef78OxowINzPGJYe6MlkC76JZqpkHvA4pCwKTx0JhK8q9Jtm2ChbMQrWqPwlstd
++ZAxxv33G84LeWxw0XKYPFDP9Gz0o8mVk9H0bUEmkgyNbD1MMiHyMGXne83Ff6Qk
+9IAziU4Y78ge7fg9EyTEmW3efs09lqE1fIEvJs/Lhlkq798t8KhDXVp+lEbw4+Mn
++aCmhLH2l59bRjqCv+7cGKDWKLk7+4YzkiMHVPlTIE+XBWR132M=
+=CoKe
 -----END PGP SIGNATURE-----
