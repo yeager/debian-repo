@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Tue, 22 Dec 2026 09:12:52 +0000
+Date: Tue, 22 Dec 2026 17:00:22 +0000
 MD5Sum:
  8ed86709316d81ceec3b7703701a6270 111173 main/binary-amd64/Packages
  2fd11c620e482fed2370e880afee18e3 29961 main/binary-amd64/Packages.gz
@@ -56,17 +56,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsqPxQACgkQ17Re0nue
-u2PySxAAj9g5Ne1jOfbIuvt3Y9w2jsCXT/mutGZZJ34l3Nigbohyad0/h6k5CEo/
-FhemynFNdXUFGm1144hVNQUYWC+J2QLbkrBVYz6XNBQlBmfIyXn+PxK1djmzAiG8
-RCfFszafxQzljOg6XsM4zFlZYiIVL6RRKcu8WS3OQY6NPyAY/mn+qaPk/d68Kub4
-CWO+4CBic/Pyvoo4s1mK0a9O4aEiIaz3QqvpNp7tN3Cm+4hMG0PnWWZM9aj6L/hC
-9jRdIYxnA8GMae6bmthEHk5Bv36eIhBmET+ij2aw5bIdBFaRc+pYrJcGsGPiWdaL
-NjmTa49NtdJAVK55155GKf4aXkTVfEkyZmPU33dpDpFEt9BDdJTB4X9ski6a6v15
-dQMAjPF4uCyMeCNuGRcQguwD+5VyvnUAk+7kebLj5WMl92DnLgMo6AFEUtDE6H3j
-S+Z79/gtZl+UAah+xDw+7eS8vSI9kNz6H8YbdCySOA3Nxp9MlukN41zgKN5VNpD7
-g8kG+u3PpMTY5Urb42kbPFU4VBo7zZG6Q61um13QEOmUKq1VHNHFk4af+kwS/dVG
-a/kAtFhmAH2wdu/sSgwEcBVWhv1xvzij2vvQ38KF90fe9g0oC+aq7uWVmqw6QQsw
-c8CkFpt+gSypWmq6HpHBkOf3ZyFx15yCI+bUMAPR3OOPdLJxStY=
-=dNvm
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsqrKcACgkQ17Re0nue
+u2MYrhAAyRnINyfz3grP6xAlSNDzz0R8+MU0fA0NkJDNNL66YeS3rYCA3bQ3Ix8p
+QmEGtmTJdcqrn7GmF8VxOv2Ke3JiLga+BAqgQUSLi3yxO0+lOFGOAnQFdvlEKtEQ
+4fsQmrtOnAqobPDaD2MtPufztGU5JBkZc/900D5g93O4ImiIIGH0XOMSL27d+92i
+0sMd0/GrnWICkb8zU+jXeAruF/LzCHq8tUhXs+mzjUDO5Ufd5K70EMkNDhriJhG6
+O8hxq51Jklnu8SQRmjVGCyEiiIXgzTW0obDzjcII/f4mGiufNgKQI0ELHT6MENAc
+0ghArg2s2Pb6OGs2GZ//ydhFUZGcDjXjtQMbHoGLNBdtYXCvKj+fXq4MLZfNnmGy
+lqyOlB85ekNATrDkx72MzN935W8CLgDUajt0NrYAlWVwsdH3lI7+17MzI/qy5qBk
+1lj/4Tbx/cgLQqzv8bxtKLG/udVipZIWuadcQouQEKEyKq+HLM8+ffU/7BbkZE1E
+h4x3qEesSZacwGq8sWza1qL0WQ/v97M4qvPTxbxudOZycAcO43jTDVUUVCQeD2AV
+7qKWV9l2vB+0j/5gnO5BzqX/nOQiVuu+oKYDoj6AxU8/SSB/ACX5vKX03gXpmHiF
+tG8ZKVDjNajJkQ95dzo1gJiDCpyv+YqrBS/2ZXHsRuoh+Ixp3Nw=
+=zFOK
 -----END PGP SIGNATURE-----
