@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Tue, 22 Dec 2026 01:39:08 +0000
+Date: Tue, 22 Dec 2026 09:12:52 +0000
 MD5Sum:
  8ed86709316d81ceec3b7703701a6270 111173 main/binary-amd64/Packages
  2fd11c620e482fed2370e880afee18e3 29961 main/binary-amd64/Packages.gz
@@ -56,17 +56,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsp1LwACgkQ17Re0nue
-u2NyGRAAraP+YGJl0Sdfnae3eXzcBEs0fcb83C+6bbNNIeWuYmPfxNYoJlc9DVoE
-n3JU8p6l7dyw9lEytNhJsWdyWl+yt9HFnYEeENkmoRScYY8MuGe6NzoYx2RTeq2W
-uYhrrJzOwydeEnbTntRJ3SeRmfP7m5ZAaZ1sVY8zYiUomfaOur3nvP4koL8IH9CJ
-7YBi90LaZdWlxlO6gi7urRXa0MWN+1evqCLpKk7Y1jWcx21y6dEmj99JwN1HaSwI
-45TBPrpr+pUJiUVfh9GTQz26TASiDNuUX1owR9hiEr25W4lvM0Yl5hL9q/kPywLV
-5gD1HZQ0XTYnqGY3BndgdNMEjCi4NMzxo7+hpvGzfxm9YM10HQMm2nXCNWfbmGfj
-EvocQ8HVwpt5roaYF85Ui358gMPs4fvDLRiI4+4KGYbTbpHS9iXxhbK6+GyJDkCr
-5OJ6MTeCEGEu8acxAieKU1cC850h1aRrTjtnUdm4aLpUgmTWm0UOSAF04Yf+d7jL
-tWKyRONoYu45N3HY/BHAQgmZ5oWU+wpymrCtx7llZdY2a5yNGzmbj8+4Le8tGCpi
-6+RxiLuC2BSYRQZfMce42KDokuObdkCuwkVBsLKlx6cBwIvjjJs7RPqeZxLK4vQP
-01bCFp8QZnAJbM136AvdnB/mEUMGmujk6sceBHBb3h2mEZvBWlU=
-=hurh
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsqPxQACgkQ17Re0nue
+u2PySxAAj9g5Ne1jOfbIuvt3Y9w2jsCXT/mutGZZJ34l3Nigbohyad0/h6k5CEo/
+FhemynFNdXUFGm1144hVNQUYWC+J2QLbkrBVYz6XNBQlBmfIyXn+PxK1djmzAiG8
+RCfFszafxQzljOg6XsM4zFlZYiIVL6RRKcu8WS3OQY6NPyAY/mn+qaPk/d68Kub4
+CWO+4CBic/Pyvoo4s1mK0a9O4aEiIaz3QqvpNp7tN3Cm+4hMG0PnWWZM9aj6L/hC
+9jRdIYxnA8GMae6bmthEHk5Bv36eIhBmET+ij2aw5bIdBFaRc+pYrJcGsGPiWdaL
+NjmTa49NtdJAVK55155GKf4aXkTVfEkyZmPU33dpDpFEt9BDdJTB4X9ski6a6v15
+dQMAjPF4uCyMeCNuGRcQguwD+5VyvnUAk+7kebLj5WMl92DnLgMo6AFEUtDE6H3j
+S+Z79/gtZl+UAah+xDw+7eS8vSI9kNz6H8YbdCySOA3Nxp9MlukN41zgKN5VNpD7
+g8kG+u3PpMTY5Urb42kbPFU4VBo7zZG6Q61um13QEOmUKq1VHNHFk4af+kwS/dVG
+a/kAtFhmAH2wdu/sSgwEcBVWhv1xvzij2vvQ38KF90fe9g0oC+aq7uWVmqw6QQsw
+c8CkFpt+gSypWmq6HpHBkOf3ZyFx15yCI+bUMAPR3OOPdLJxStY=
+=dNvm
 -----END PGP SIGNATURE-----
