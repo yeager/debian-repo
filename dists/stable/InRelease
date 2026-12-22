@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Mon, 21 Dec 2026 19:15:10 +0000
+Date: Tue, 22 Dec 2026 01:39:08 +0000
 MD5Sum:
  8ed86709316d81ceec3b7703701a6270 111173 main/binary-amd64/Packages
  2fd11c620e482fed2370e880afee18e3 29961 main/binary-amd64/Packages.gz
@@ -56,17 +56,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsper8ACgkQ17Re0nue
-u2PNcA//c4BfSysTjZoWTgZkUNF8LlzWg62j6vUMmSs+MUsRy7BTPTSPdAmS9QRk
-bxJfGAqF4yqVtT/fbVoxuGwsIaE/CbsBjdy3EbP5F6+JEYBc7ZoYVLJUbiMPjf30
-B6mZxMPnE2H6Uy4QFiBfNdiNosgAi8BFOKQxjjGBEIs8JVa1jUE5hJQfFjuVXwiM
-Gf8D0r1AOvUcou5wlMXSOInyGhOkgYtaRQ6ZXQyVMa6NbljYo/VQJDX58/ToGzDJ
-6Ex4LGprMyQHDB/JP+4Qw5aWHeRS8XjrNDtpfh7adlJsLNib7Ixty8PMatPB/Tdt
-crwViDlAE00iyrpLD7Wl9FDpFUpC2dPAyew6v/T3J69BA83QcFlODxlMt8XuCKen
-EumFGLul9GVBK+ES0bejaMFGaccM3gMqYdpizquQ+LboqrFhJ7bzwlfSEbhOQ70T
-PMyZIiA6CM2cIxUEvdtW2sYS3NF+/5GzANZo8r5333aiHPTxXNzMfv6/c1N6oLh4
-ZB7YCtjwNLQHinELUm5eyEa62r5q0iNovrIKaLt22sVoWtvZUYYShXIb29VqrfN0
-cXeEj6ytrY+VKZuN1cWgZatLqduWbdmA7G1ioWJazfXRaNYtV0b5YBf/HrX9DwPB
-kgM1Y5CNFni3qvggGtRiypuKrIpbyfNvFUnLEoC/M3T4EhPhOJg=
-=JcWP
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsp1LwACgkQ17Re0nue
+u2NyGRAAraP+YGJl0Sdfnae3eXzcBEs0fcb83C+6bbNNIeWuYmPfxNYoJlc9DVoE
+n3JU8p6l7dyw9lEytNhJsWdyWl+yt9HFnYEeENkmoRScYY8MuGe6NzoYx2RTeq2W
+uYhrrJzOwydeEnbTntRJ3SeRmfP7m5ZAaZ1sVY8zYiUomfaOur3nvP4koL8IH9CJ
+7YBi90LaZdWlxlO6gi7urRXa0MWN+1evqCLpKk7Y1jWcx21y6dEmj99JwN1HaSwI
+45TBPrpr+pUJiUVfh9GTQz26TASiDNuUX1owR9hiEr25W4lvM0Yl5hL9q/kPywLV
+5gD1HZQ0XTYnqGY3BndgdNMEjCi4NMzxo7+hpvGzfxm9YM10HQMm2nXCNWfbmGfj
+EvocQ8HVwpt5roaYF85Ui358gMPs4fvDLRiI4+4KGYbTbpHS9iXxhbK6+GyJDkCr
+5OJ6MTeCEGEu8acxAieKU1cC850h1aRrTjtnUdm4aLpUgmTWm0UOSAF04Yf+d7jL
+tWKyRONoYu45N3HY/BHAQgmZ5oWU+wpymrCtx7llZdY2a5yNGzmbj8+4Le8tGCpi
+6+RxiLuC2BSYRQZfMce42KDokuObdkCuwkVBsLKlx6cBwIvjjJs7RPqeZxLK4vQP
+01bCFp8QZnAJbM136AvdnB/mEUMGmujk6sceBHBb3h2mEZvBWlU=
+=hurh
 -----END PGP SIGNATURE-----
