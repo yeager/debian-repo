@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Wed, 23 Dec 2026 08:35:33 +0000
+Date: Wed, 23 Dec 2026 10:30:19 +0000
 MD5Sum:
  b5d56a13a1d3d210ed8bfd0e432644d5 111175 main/binary-amd64/Packages
  d772ca12b002b19dd45787ab3234dd02 29966 main/binary-amd64/Packages.gz
@@ -56,17 +56,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsrh9UACgkQ17Re0nue
-u2PqIhAAnIOZjO28S/+ouKElbRM7paIjl3MCV10d/ZyTSVMjjG4k/OQ55DeQN+2i
-4wuF51pbWqqv5FbBn5Y1oN8FFNR1cibKoAh1+aGmHFC0wMMqIKAw/Xn85+98mcCX
-EwpB3x+uyuDpfwOElCPAG/qPyhMUZtE5VnqiVYFcstOLbnUTtXXm+v8/jiDibPOf
-uZfA7JwYGGgwkiawufNEuDag7vkwH+ZU9dIt4mxxK2M/BCmxiJoGM07WYnNXmYUQ
-Z61wS6jkk9udRuBhktQkYzc1YMy2ZzdgeEEzMo/emh1l1Iameu1tLXKggkKppMPT
-AB1kIt8DNR9HYdaCN24dZed1fg7/bBZWpPuyoWH0LoqDBOAT142lD3rprkCjQdSm
-SmYgYcb3Do3EljtTs4gaDQGt4NDMmsaYejxqupoRiVhWjmRAtjKROETGDjQHF78X
-AWB0j57iBOM2C1YR0y/S+puEhseEdv4iBSpB93J+2l3P1HJqWppr5ssc1u8kIw1N
-3M+g3tv6vYN/lYTlSUQIUuJ2qdIkXlv1aWUs1kpxOvd8WqKEgeci+RkmOMt++ATu
-irrZR+BMkiBy4AdwJqLqs8J22gIV7OoEWc2DEMmBCvsoYd9/TD+wLkjLEgPsihjd
-qHd77hNrrpev4yfQt7/iPyCFv9nvg0DC1MH2IQm1AmRY0zgsp0M=
-=of/f
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsrorsACgkQ17Re0nue
+u2MpkA//djAEYwJQlGmP9M8gNc3dTSC9VZLKS8ih9Mq8WYK1YxF7uhuXgTQgM/Do
+6zgxdrOinZFRQf05AyZe4PhnnwlP21uXWQ96Bjb1yP/JD/KYYdrph5kbRY1wBJPB
+5mXlWsUYx/D+4jd3JChp6/2q5YMaw1S8mF50qZlOypAri+9rbYJDYCow6XW0lSQ6
+z6LJPkcT0shMY0Tix49oaqfwMQpZBViNiObhzPKpjICAWC+9rrs4kaC9KhTK+9J8
+06yc6yzPSGskrunErO+zKB+dWdSiS2BrIjcTrrrHpX6NjgRIwdmJzerbSH9InFdu
+cwfKurWfwrjBXujfoZHfECeVVFVA54rdcZAe57ohnoLDuoZD2v/4Q02RfjP2WNg+
+Zlln1OQnDThsuAg4IsvSaAGHLCzSUTpjz7XgCtKg1U351FQ+fHJC8sy7omJLPtyA
+riNxJ05MQ+HkreoxbJpivZHBJxoV1LeNeYL+ZCQtJBfqdXDz9AIrNPJOfbbK2MT2
+1+8h3o0QKSunTObqkNiD3hWelHW43Rakm2cBlGaP+PkL72ASNrRmxTzTHxHFBqPc
+TgPjJ4h9hAHq3y1l7IqDgqhmCF4G4USLHkt0k4MPe/4jiwMU3UBozMzF88m13u14
+8FMRTVq10ByQ2z5Ts0TUHOEFcuaA1S7XqeMsMRAGDm7BL8vIuw0=
+=HOea
 -----END PGP SIGNATURE-----
