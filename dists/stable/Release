@@ -5,11 +5,11 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Wed, 23 Dec 2026 02:37:25 +0000
+Date: Wed, 23 Dec 2026 07:30:32 +0000
 MD5Sum:
- 786f3baaca31e5edc77db2d52bd48dd3 111173 main/binary-amd64/Packages
- 71d76cb45f9cf01352b01410a4808c10 29961 main/binary-amd64/Packages.gz
- caccecdf2156993c04a9dfe73a0b8295 26052 main/binary-amd64/Packages.xz
+ b4002bf7c5dc49c6ef95d9fd75becb19 111175 main/binary-amd64/Packages
+ 48b40d22be2c61ae1f5f936841797a72 29962 main/binary-amd64/Packages.gz
+ ae33f2b7a053665d0c59d8e522d07a53 26044 main/binary-amd64/Packages.xz
  12f9e70f2d6dfd72623ece08babde330 51848 main/binary-amd64/libvisio-ng_0.6.0-1_all.deb
  0d2eb0b57eb565c774cdd6ed9e7a3104 104745 main/binary-arm64/Packages
  eb06a8029424e57f883d8a3e5ccd890c 27676 main/binary-arm64/Packages.gz
@@ -22,9 +22,9 @@ MD5Sum:
  5edb2922bf2043b6de40ab17ecad81b0 19188 main/binary-i386/Packages.gz
  81534340f14f729bf083b470f758954e 17092 main/binary-i386/Packages.xz
 SHA1:
- fa7f89cc1e6c636a3104b41e24bf76f2b47158b8 111173 main/binary-amd64/Packages
- a632a5eca24cc55d1fee9c1a0a36b2e4c338e0ad 29961 main/binary-amd64/Packages.gz
- df249b23322183f4fd9c84b1ab03f0d4a96f6d99 26052 main/binary-amd64/Packages.xz
+ 7674b7f215df7f6d80828ca406112254561006f0 111175 main/binary-amd64/Packages
+ f2293e8b03d660308ea71beffa3f30cbe0717ac4 29962 main/binary-amd64/Packages.gz
+ 31de771e0ceb8d23ea651754c4eb41f36f303084 26044 main/binary-amd64/Packages.xz
  3fd61803430d7b45c75490585917102d36a6aff5 51848 main/binary-amd64/libvisio-ng_0.6.0-1_all.deb
  8f75a0e5dc47729f27fdd789dc1efdd914f8ced2 104745 main/binary-arm64/Packages
  2ad10876c6f154759d7deadf6e3666c92796e2e3 27676 main/binary-arm64/Packages.gz
@@ -37,9 +37,9 @@ SHA1:
  410b97217f96f64386eec832106339ec654ac2e0 19188 main/binary-i386/Packages.gz
  ee9bec651be6a7b297070d77d78555fb8de6a573 17092 main/binary-i386/Packages.xz
 SHA256:
- e3f19889f72a5e12fc3beef49fa954af311a64f47d003bd9ae6ededcb7e2181c 111173 main/binary-amd64/Packages
- c90162e3515c2983f537b9785021fdc09e2aa73111d722dff7c6e7e47102b444 29961 main/binary-amd64/Packages.gz
- 5f8365e01f4fba0c03c9d3d6efb372043b704e768d810e63bdcf8d16a6c666c7 26052 main/binary-amd64/Packages.xz
+ 9315b7b252766ed245d23f6ad9a95539cd846caf177d8a4d96af62f8c7b1012d 111175 main/binary-amd64/Packages
+ 556e968bf7697d41df4ede532b8ce91d785185b9878ebd24f4e0de93191730fd 29962 main/binary-amd64/Packages.gz
+ bba33cdadcd571388ee45442508c92ad344e19d61d4af4f920bb4ad610761bd6 26044 main/binary-amd64/Packages.xz
  85e5e470c6bb960e4cb2b2097fde5952f1c8834f82a97e568919ee990570ef75 51848 main/binary-amd64/libvisio-ng_0.6.0-1_all.deb
  bc28a6878c269a80da5bbd249e93246754b6d0a169bffc589adfe63ce461d1fc 104745 main/binary-arm64/Packages
  a40de09151c87a1e3d55ecbf8d5d410a6d1cbfaede6fd59774a9fc8b5a2538fb 27676 main/binary-arm64/Packages.gz
