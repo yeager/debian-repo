@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Wed, 23 Dec 2026 10:30:19 +0000
+Date: Wed, 23 Dec 2026 17:59:21 +0000
 MD5Sum:
  b5d56a13a1d3d210ed8bfd0e432644d5 111175 main/binary-amd64/Packages
  d772ca12b002b19dd45787ab3234dd02 29966 main/binary-amd64/Packages.gz
@@ -56,17 +56,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsrorsACgkQ17Re0nue
-u2MpkA//djAEYwJQlGmP9M8gNc3dTSC9VZLKS8ih9Mq8WYK1YxF7uhuXgTQgM/Do
-6zgxdrOinZFRQf05AyZe4PhnnwlP21uXWQ96Bjb1yP/JD/KYYdrph5kbRY1wBJPB
-5mXlWsUYx/D+4jd3JChp6/2q5YMaw1S8mF50qZlOypAri+9rbYJDYCow6XW0lSQ6
-z6LJPkcT0shMY0Tix49oaqfwMQpZBViNiObhzPKpjICAWC+9rrs4kaC9KhTK+9J8
-06yc6yzPSGskrunErO+zKB+dWdSiS2BrIjcTrrrHpX6NjgRIwdmJzerbSH9InFdu
-cwfKurWfwrjBXujfoZHfECeVVFVA54rdcZAe57ohnoLDuoZD2v/4Q02RfjP2WNg+
-Zlln1OQnDThsuAg4IsvSaAGHLCzSUTpjz7XgCtKg1U351FQ+fHJC8sy7omJLPtyA
-riNxJ05MQ+HkreoxbJpivZHBJxoV1LeNeYL+ZCQtJBfqdXDz9AIrNPJOfbbK2MT2
-1+8h3o0QKSunTObqkNiD3hWelHW43Rakm2cBlGaP+PkL72ASNrRmxTzTHxHFBqPc
-TgPjJ4h9hAHq3y1l7IqDgqhmCF4G4USLHkt0k4MPe/4jiwMU3UBozMzF88m13u14
-8FMRTVq10ByQ2z5Ts0TUHOEFcuaA1S7XqeMsMRAGDm7BL8vIuw0=
-=HOea
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmssC/oACgkQ17Re0nue
+u2PWqxAAvNVcDfx+di5BkOZBNraZwp/YBq4x7vaWRzOOMJnJnBPxJ+JtVmyajpdb
+H6v/QjLroi9dBnHD+7x9xFkA3RQKBo+tZh9O2QhzxuBoQ+unsXzsqKP7D9k/Z83S
+T5/4Y2jgIesqN1RTYol6HXf1OaLYoYx22wzYxdtzYMf7aN8x77239nlTuSQppG/F
+HtVxLq2oq595QtPCFBt6m3jkRUVLa5RVSV9LyWvxp0RLGtV1S4NQOIKwFjchUCRf
+zm68Ngz0qhJbMcwBUGFW6aQK0gEwfBPSTQ2X4NgpRBJUlybyt+b2c0nvEvuaQKLT
+OF0IWK2k3qB0QQJkqVZ0Pmk/FLvNBFiv6OOlpIXuiaolGtbiJzEcY0ZY8Mj1PWDn
+9slREvGbOAwjmqJbiZ2nrF3AROutdrErBPSqqyl6/19kAwYmAtdUykVif/LsvF6x
+cScTTyShKTKjz6UjiQX0JlacHAQ3huhGbRGtBhs08moEjlg04UPFABR5biA0SU7w
+13EEqFecJI/jELXLVZTjmDZysh9MAuoirNLc4qbj1rMqX2C0h9e6UgcdJf/2lDO4
+Qy+eNIcTfUHLIGYqyfYxWyY5GA5ID/tmFMhy/7QstAgdd64ii0R/VN2hEIt1FsIs
+idTUHhjdViK1Sy4YQ0h4G2rONvqE278LgNam5Th2RrUrGpyeH6o=
+=2w0M
 -----END PGP SIGNATURE-----
