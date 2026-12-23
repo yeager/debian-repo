@@ -121,11 +121,11 @@
   },
   {
     "repo": "yeager/ddtp-translate",
-    "tag": "v0.14.4",
-    "name": "ddtp-translate_0.14.4-1_all.deb",
-    "size": 41666,
-    "url": "https://github.com/yeager/ddtp-translate/releases/download/v0.14.4/ddtp-translate_0.14.4-1_all.deb",
-    "sha256": "768bef20cee9ec6332fbed429a5c3e38f45c813fa839c1a68f5ed5a2912f6206"
+    "tag": "v0.14.5",
+    "name": "ddtp-translate_0.14.5-1_all.deb",
+    "size": 42328,
+    "url": "https://github.com/yeager/ddtp-translate/releases/download/v0.14.5/ddtp-translate_0.14.5-1_all.deb",
+    "sha256": "10045308d0d8c7048dd8021b2a6a4813af7215d7f7d2322b27637a4d16cea0e6"
   },
   {
     "repo": "yeager/debconf-translator",
