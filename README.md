@@ -128,7 +128,7 @@ Package mirror links point to the packaged file when no public source repository
 | `communityboard` | `0.1.0-1` | `all` | Local community noticeboard | [yeager/CommunityBoard](https://github.com/yeager/CommunityBoard) |
 | `cve-monitor` | `0.3.7-1` | `all` | Monitor CVE vulnerabilities for installed system packages | [yeager/cve-monitor](https://github.com/yeager/cve-monitor) |
 | `dagboken` | `0.1.0-1` | `all` | Picture diary for children with autism | [yeager/dagboken](https://github.com/yeager/dagboken) |
-| `ddtp-translate` | `0.14.6-1` | `all` | Translate Debian package descriptions via DDTP | [yeager/ddtp-translate](https://github.com/yeager/ddtp-translate) |
+| `ddtp-translate` | `0.14.7-1` | `all` | Translate Debian package descriptions via DDTP | [yeager/ddtp-translate](https://github.com/yeager/ddtp-translate) |
 | `debconf-translation-manager` | `0.7.0-1` | `all` | GTK4 tool for managing Debconf template translations | [yeager/debconf-translation-manager](https://github.com/yeager/debconf-translation-manager) |
 | `debconf-translator` | `0.4.2-1` | `all` | GTK4/Adwaita tool for managing Debconf template translations | [yeager/debconf-translator](https://github.com/yeager/debconf-translator) |
 | `debian-installer-companion` | `0.1.3` | `all` | GTK4 Debian installation companion with hardware checks | [yeager/debian-installer-companion](https://github.com/yeager/debian-installer-companion) |
