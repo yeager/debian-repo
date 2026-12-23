@@ -424,16 +424,16 @@ Description: Picture diary for children with autism
  Picture diary for children with autism
 
 Package: ddtp-translate
-Version: 0.14.4-1
+Version: 0.14.5-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
 Depends: python3 (>= 3.9), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
 Suggests: po-translate
-Filename: pool/main/d/ddtp-translate/ddtp-translate_0.14.4-1_all.deb
-Size: 41666
-MD5sum: d7737faab7a57f280919e0922056b0cf
-SHA1: 8932a720c5fb83bce400a66f97be8edceb0d1b46
-SHA256: 768bef20cee9ec6332fbed429a5c3e38f45c813fa839c1a68f5ed5a2912f6206
+Filename: pool/main/d/ddtp-translate/ddtp-translate_0.14.5-1_all.deb
+Size: 42328
+MD5sum: a53a37c3a44fced123149133adbc48d3
+SHA1: 31895cfe6b490d1b41ea6fc32b6bae7a8884c6e6
+SHA256: 10045308d0d8c7048dd8021b2a6a4813af7215d7f7d2322b27637a4d16cea0e6
 Section: devel
 Priority: optional
 Homepage: https://github.com/yeager/ddtp-translate
