@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Wed, 23 Dec 2026 00:04:46 +0000
+Date: Wed, 23 Dec 2026 02:37:25 +0000
 MD5Sum:
  786f3baaca31e5edc77db2d52bd48dd3 111173 main/binary-amd64/Packages
  71d76cb45f9cf01352b01410a4808c10 29961 main/binary-amd64/Packages.gz
@@ -56,17 +56,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsrEB4ACgkQ17Re0nue
-u2M0dQ//cyeoDJHF7oO58snPec88wXl4sChHb3qDAV7quW2QnsFUIrw7JwYkfA2i
-vjIuj6FwItAJmCIi/7sHb94cKa5M4NN3iQaptWlFosnya8vHKBW+z2BMgajBTp/y
-SyK+XYttnY8z5hqnTq2y0Jj454gMEYiiuz07t6vBHhNR3oVlZCIDakhhWo+ENJ6C
-lkvsF2pwHdi2y4/TlzNVaHR+MimzyTG22W5knY73Ozoh0nz4sDKKONOTefhURGWM
-kpuhTKt+lkwoMZwCv15WS22DouW8obZzvjOYJrdMK/Ali5pMLdeyg6/7zinBIlm2
-+uGlNKaK+MYeZavOH4Tp8eF8oL9YAmYMZqSP6OtS/MJNvXe1sU6scW0gKweh6f9c
-MiTTwyop1SrMMCb7fsdADNZ3RxgjqBKeoq+cVmtFGnSp4rlwNBVsZezlkOXNPnOQ
-OaPw6+EzbcMo27TSgRF3nRyAB3C05vZHTt0vGBgk2RU/8Vdn7t4i9JBNyCSYzSEO
-CN1QaQPxxP5pRiyYUHHR58lX0ywo0zCliCfiIrInLGqw+tznlIheGAFdvaB7HfuK
-ePKAz2nzxQCmVoQIulmtugHBff5hmAIg/Ogjfvcj2AIjyaC416Zih1ZoIsnPP11M
-5TYEorXc5VOuL8LIzCBxoDjOx0oi875DymKj2UAAB7fa7jjb9Y8=
-=Kgk4
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsrM+YACgkQ17Re0nue
+u2NE1g//QEYN4Jw7DRPVNDcUiT1eoRbf/jNRtLkuBBz0AXxLlI+Dob/eLqAnqbYL
+Jv2IPisfXSGTpSs5DRFy2tRly5N6ev32jsp//CWybt6QQb9tmbOXjukD+NVUn9lw
+Z2HVaEnsSFGW8NvrBec4bqN0mr689eGuaOeh3V70BZFtzdUHdt0YJJGWdYVK9xZK
+FOjAxO9RRbIOzWhVzLHGuGcZ4UPXH4YQbF8G5EKuB63TNdfWcLaxavWlsgpq2MFZ
+MsfnOTABDjoaPJ9KQF0hBzrYqvB1NiM0eZf5mtKMDSa6AuuWNVYk/Dm7x56/vCUE
+lT+te336qt8/H1qydFWbW42tvFZhJEw+AnqVbLFK0lB+RMTa7n0VnWjvkUhrTQ82
+vhgH0EXJTrCYBud5vTN1OYbeB8d7rTRKwKqUvm4tcqWRteKfY9u3akff/TtrXIVu
+OQOqk8sMV1F4BQUDksj0BXqJ+hjwpCiMRqnDX3jj4jcwhmxFnG0HKH2CsSunIT23
+7RkReV9WsCH8k56+FTWLXpk8ZAo5UdDdYZ866R1y0DarAzr+wmyfvJ+v7EQWzIrg
+0GSYioDTT1iGKI+o9E2UfKIh5aZZAoa3N+d2Tk14/h7nAgnkUKDCMH96z+flQHVA
+6vmsMg8UEP+Uv5MFyWhqDOSc1O4aIacaLCOihIg4TMcC+9fre8o=
+=0jLm
 -----END PGP SIGNATURE-----
