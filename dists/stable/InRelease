@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Thu, 24 Dec 2026 18:58:58 +0000
+Date: Thu, 24 Dec 2026 23:37:32 +0000
 MD5Sum:
  b5d56a13a1d3d210ed8bfd0e432644d5 111175 main/binary-amd64/Packages
  d772ca12b002b19dd45787ab3234dd02 29966 main/binary-amd64/Packages.gz
@@ -56,17 +56,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsta3IACgkQ17Re0nue
-u2P3uBAAytzfFNllYk5s8xKlUtuxrlYxXcC4aI1Qs9oCkJ/OoiCwFRRgEady3JHM
-cIv39C4JQ7qPWRLC0t4SOTVhYfVVX9N/VgcR/AlW2TSZzSpc6dnpb1oGDTlM56Rv
-n/xdJ0IU6UXZ8G69Biq49GO+IiV9g7wcpCXNn+cU+beCl7kIodd9S2MpIjIj8tkd
-xtmphRp172E2u5jlGTZEdsmRtCj17kiCmsyAh6525YzfL097pOFEVWagEmXugS4f
-7H8rxysSdfa+4Gk7wEQw3eHaM639VV03FJfMOSp9fYKqHIgdgE2m/U4qph0Wwd5N
-g0EGZimzizFmP1Fp+LokgWrwWLJ1/FDK1SxjEdkLbYTvn87uI0INLc2uUQ8y8/i9
-sr0yBOqRt7e4dA5UvP7NzylzCO1gbqyFdm9LIkAZf7Y+xjFQSaMneNOA5gDtks7+
-PdLdVdbx7gVSzgbLbr9dHStPPohtYAiAN8XDKSmVltDv+s3sEimHUtpL/ccF0SHb
-QzkJDM18lsN2tiGvjyoOP0YH8LbFR+DlCD38Grz10xesicD3Vaof81xtVxQ6Fux6
-rmKRCXKxelfKBnIEpN7NlgikwuQF2TVLNlTQtrOgq0Wd/soOj27uCK0ZspBYmQ/E
-w8Bvz6ijATYNws7Jtj9m6O/CNrxuFHYdrBvEPFhV/OtWVQGrnT8=
-=KJ8H
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmstrLwACgkQ17Re0nue
+u2MFPRAAt+Ci1TJCirOVcCSJkszq2f2ln3oEw+cvOIC+vrCJxyu4tHyHSse1Wc8o
+/jeMC5XcF2/F9agOfkKYiZhcNLloPRUVvvXOmIc/YGFCqnIoWLIAGuwtcV8HecZI
+aCk1LAYppmKEVSrUtH6AhMF3RsJm85UJE6CHdo2o1kljRxmZIFrYZDpD35CJfURq
+pHwZFaLWP9vZuHOo02XFRUQIkNJ/R3oDOYQKJLb7tcppOhtvOSGi6NcbAVUpa4c6
+6BcOPH/0OSMCjyQ6u+x+xaE127caoPjAduOCLN+l2xP9zLGhkZzg9SMmbeUcNFfV
+hLMjTXtngpG1GAUQdy5iUgLQZGwqaqPRYWXUf8eVDn9tI4Gybk2ls+O00UO+Dxib
+B/kCZO9eFeU/FkWSJA9FG3ge9KxuD+vcQGJo0jHp+1TYHUXkQywqlfZPkRXN1ciL
+rRR/FpRKtuc02G5OaVd2nMC3s4O4LK2EPMzu1Xivb/AG/uMvlp0D9NqFV8LFQlxT
+d+m5Rry3TmKRIPf9n3YHoYXquwmOVoMccq1HRMrsD9hgrMbR0pNCdIld3fmGJi3u
+XLCRDJH1O1RFbFu/RMwPBeUmeCLh83GnXeO4tD8W+F/taqzKBckaC/7Sc/fO9OgZ
+64KTxWAvImLJIup8+m+Y0lq6cVbD28xw8krd9nMZ4UzafYhreLE=
+=kMnG
 -----END PGP SIGNATURE-----
