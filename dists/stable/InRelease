@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Wed, 23 Dec 2026 23:17:00 +0000
+Date: Thu, 24 Dec 2026 03:29:24 +0000
 MD5Sum:
  b5d56a13a1d3d210ed8bfd0e432644d5 111175 main/binary-amd64/Packages
  d772ca12b002b19dd45787ab3234dd02 29966 main/binary-amd64/Packages.gz
@@ -56,17 +56,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmssVmwACgkQ17Re0nue
-u2Ng7w/+M3tnChvNwSplQgpaIaqJqBC+nXe7iAu7o/dmOF6+IWREVpG6+b1lNInV
-3zTW6hn3FVaDAaz0uerD2QNA4lWI0yz25phcRd0bOjRlYIwJgzzzOaXihex6Jw9O
-yUeeqtGuBC3ZYWy521ILdbuoPjfIrAiH+EnMC72Q+LWtULcwCFgIfblOSbr42TvP
-T3cioER2CHIjZF3RabWCc8Mo0yErmfuQdAPyAyUWWYGB03o8+O9Zuj5HGr7yU6KR
-celxQ5x0XB0ovNDkXcRw/XZyHUeSFN6T+1ZPdDV/076Ct/8i6kMJTFZVJcryUHU4
-Zf6toVe57bIkAmCtDqWscp7KKEJfJ8q/RApYXojczw8SrLPkUtu+mI1WSlMp2SX6
-FXU/t3ZXe3pl0Wthrp0UrtXnPNCkXEjHHm71TBK95Ku4aWRiHEwfyI9JqOzc/9yF
-Mq1Ngw/UOZS+UQJzYPU8rApRFZMqiMJ3g7z0B9/4nvfyf60+PU9sjICdrD+fGvDi
-ZrodbdJcW5AeLtS+XZ6eWJLgNRZWFsCsIMc1qiSDSucxkSUhyxNtBEAunWMJJgTv
-rj6/+CWws/HGLARDf4SUBEziuf+0Nvk2Ciu06RSwNI9SQnSSaDBUxclhuquyr+Gh
-ySZ7/anaI1S6M13jRt62CESyhLQ0zKqlL9AQitg+bDv5wXJr+rM=
-=jUDW
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsskZUACgkQ17Re0nue
+u2MdQQ/9GQKRcX2xusIBZ1MDn84c8ZWMm+CY9itgmH9ZdeV0sbMblr7Mkupxkctq
+cDeIXLns7UJBsNOdMhoUpnHLw+9n0yylwc09t9sbZkLlcEics8elDhhCOvQU5Mig
+23xozW28OxuWjT7ZLv/YAT5pm8/b9eqR+Et5/msRWMeUvqJ4ven3IWF4/r17kmVP
+YOuqFgTwFnXBZxLV0vMCdjQKXJlEisIwXG9Af+9tOsGldhesxtLHQWPWEoGCBlaG
+0V/hNle1WEijBph1T5/puPwERPN4UmIjrEC6NO5CIH15tgJ5UpWf8FK5u2jvycMd
+a0fAd+UOlXZcXQPCFHnZJ7YfkcclwWw3cj4Z/3fLrZdZ9uFxwAU5rHxe8iu9giSG
+61nKa2eRuUwfnlldQPS6NbPysb70LcFkwcxuTueRAZGqEbrDCop6PR+QWO9DYlmX
+67b7MYiLqPrHjC3hnN9o5TzR1dYqFPmTakKuKgnO+8wqdSGXJ/5FhKzBQyzP5tCm
+v0ftBH8vuDlTZPbmI/vIg89Hg7l2ZqdiLkY727wFfO0H2YmXks8yOvn+oJu1SeWV
+gfwlqvKY8dWMDLkSwS+U04TCs+uC0lszl1vv2SVrCIw6gVf2IMQtvTdEV+Tm0jJA
+7pn+5daaXQ87qXgq1mwAo/6HHrFbtGMh0gLOd5ag9S8PHTLO/lU=
+=G5Iv
 -----END PGP SIGNATURE-----
