@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Fri, 25 Dec 2026 06:30:33 +0000
+Date: Fri, 25 Dec 2026 14:55:54 +0000
 MD5Sum:
  b5d56a13a1d3d210ed8bfd0e432644d5 111175 main/binary-amd64/Packages
  d772ca12b002b19dd45787ab3234dd02 29966 main/binary-amd64/Packages.gz
@@ -56,17 +56,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsuDYkACgkQ17Re0nue
-u2OFLw//SzPlMhRJBPC7vvmsFI6kya82am/0+WkPHsu1ysEimomgw4N4NXhn7dUK
-TAfPhzjcaNHtgdJeSSY3vYeZsH4fA17P2l5/EbmQ/P5CmNQM8pw9RlGWV5rw08l6
-3AuoiNIe7gC4ZRC3ZJUrP6DfEo2Y5D2N8j9atBw17upkS4TnVv5Y+g0gl2HADeox
-wQXOG4+qsdCZM9af1fmefU6zZRghHKjm7WnqiyaDKPJNqjLmst+Bz5riCRn72hQL
-atj3UMVEQqBSpyaECH4KM1ys0ryR3xEKQHWJvjrEYdz7sp8jGI425rYiVFFi9aPJ
-UpzZe0sfmCJojtJGQPA9y+E2FiZxRjGetxUYJizitGKECDzoDbCL5qAiSg42dcFl
-QSNiez4jWqpKySQmRCr2Mm3pVu9uoVJvWWXWtyXHesrR7ZBnRdP3EiZx/aAGWZoL
-ZDiOylJHd/mM1V+eSlPyINmAHQDRhVRBuxOC/KRGjtY+mpyIbun8seO93Lny4E87
-TgntiMfTEw86WgMC2MFgqyvdF8GiEH8hRudZF21TFs7lowt41XBYNAzfb6d/FgR7
-G617fl8lPGNt6b0+qUcXt0xh+P+5p7RsjYO4DxnnJEwHusczJl1pQ6ItVbvHFPI/
-wz9n99u7zmayFdKsm37E/lLdIsgCvYP2TN5WPHQQ//dpxJdqb0I=
-=ODn5
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsug/oACgkQ17Re0nue
+u2NzIxAAgaLl50OMomyeLeg4MfM+RkYSLzqRKgnQnlpGF4WiDYB4nfTn9mh4DTcQ
+wIq9hVdjI5mxg9O25x7FXwwlCpye8UdN3FKw8fRQCjRZNBFGnAcSzaaxNBSg6phy
+rckwppg8IQtJFw9eWvkp0RGOgQsPVewv3uBuPo27QN6vIrVKLzvhtO/8PmA+pMP3
+0xzT3mGYnZryjdYim4BK3y9Kq9S0XE7iI75CgY7SbcpSPYYcYENHYvabxs5LAjbT
+AhoHSC2BxAirO4VIQkLY//zqjL37+9KbfniZJSC28kRUYocqUlH9TUtLM+E7ZxbE
++kP530OKmXEVL1SHSlj28/zVbJONXEY10CdmTqsKZMPg30g9d5xr9lY/o2I1Nfje
+eu65dK59mlZzFxhbDdL3dIdtgV7WtW/A/ytmpBO3gGQ9bxOdBRn2tNAV2riIUazl
+22+D2N3WHKcIvf9hLYX+Th0g+9N/0936sj/6SxauSfpnKYYj6E4XOZF4m00nA+IX
+HDsY7+9RDZ6vKJc+fnXLuR2iW5Phl/fEOuaariQBNEy5cHRf61VsNJuEtAB9ZTgF
+ekVd9y+xiu6oYDT2NgHm+ZaXMCxosooxzq5TryuBNnEQeKMi8+XPbKadZyt0u3EA
+RmIBzBDbQP/cpwS+Kl1985CFezWJfT+x2pYoBofUIGDbi41xjII=
+=c3WK
 -----END PGP SIGNATURE-----
