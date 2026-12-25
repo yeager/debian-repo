@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Fri, 25 Dec 2026 14:55:54 +0000
+Date: Fri, 25 Dec 2026 20:41:11 +0000
 MD5Sum:
  b5d56a13a1d3d210ed8bfd0e432644d5 111175 main/binary-amd64/Packages
  d772ca12b002b19dd45787ab3234dd02 29966 main/binary-amd64/Packages.gz
@@ -56,17 +56,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsug/oACgkQ17Re0nue
-u2NzIxAAgaLl50OMomyeLeg4MfM+RkYSLzqRKgnQnlpGF4WiDYB4nfTn9mh4DTcQ
-wIq9hVdjI5mxg9O25x7FXwwlCpye8UdN3FKw8fRQCjRZNBFGnAcSzaaxNBSg6phy
-rckwppg8IQtJFw9eWvkp0RGOgQsPVewv3uBuPo27QN6vIrVKLzvhtO/8PmA+pMP3
-0xzT3mGYnZryjdYim4BK3y9Kq9S0XE7iI75CgY7SbcpSPYYcYENHYvabxs5LAjbT
-AhoHSC2BxAirO4VIQkLY//zqjL37+9KbfniZJSC28kRUYocqUlH9TUtLM+E7ZxbE
-+kP530OKmXEVL1SHSlj28/zVbJONXEY10CdmTqsKZMPg30g9d5xr9lY/o2I1Nfje
-eu65dK59mlZzFxhbDdL3dIdtgV7WtW/A/ytmpBO3gGQ9bxOdBRn2tNAV2riIUazl
-22+D2N3WHKcIvf9hLYX+Th0g+9N/0936sj/6SxauSfpnKYYj6E4XOZF4m00nA+IX
-HDsY7+9RDZ6vKJc+fnXLuR2iW5Phl/fEOuaariQBNEy5cHRf61VsNJuEtAB9ZTgF
-ekVd9y+xiu6oYDT2NgHm+ZaXMCxosooxzq5TryuBNnEQeKMi8+XPbKadZyt0u3EA
-RmIBzBDbQP/cpwS+Kl1985CFezWJfT+x2pYoBofUIGDbi41xjII=
-=c3WK
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsu1OgACgkQ17Re0nue
+u2P/Zw//QintNj9OB6wKPFaOdWypRTn6EM2iAczgDmzHAZRMrghdG1m4208DFmVt
+UAqFhSVeEyzsOUeRt+qkEBvgdOUHO1iZEafIkAuZ9UqnsEQ/EHapfdWnYro9Ag5G
+ra7LzjUe7Xsktg2WCZhJpReDx1FI6KlNRqePgP6mk+RmI5wwtLZdmBx0CVtlrEyu
+i+Ec84P5zz74kN1nsckIactp70VoH3+SlDbZD1LByvdOznSL84xegzY7fchEg9KK
+o3yaQTJGMLxTefw5WsbTM87JrC0w1nhf++d2jCqZLSm+PA5NfSz+naXxb2yRE6Sn
+vLJ9m+b0/gEcKeBLmaNM0niPMZ1Z/lkoQVWhnvHZzXLJ74cb0VlyBlps1LCwEbuv
+uKm6dYnMX1yzWJ21/rMDQbncuQ9qVfYtiU7yHmmJBS3XMY+2n0gT01p9bP8l7pNo
+oM4eei0EugqP0+RyYBEIt5EFO8EifEeWSP4BSPzze7Y67DPG1I07CoGLQSLxF4b2
+pUAhzV1T2aCSe1YFbdi7mzCxQhK3MP1pKg/+wpNLJoWAJ02pO5412dSQJmCxJDcA
+CSqpyQN1AvZDSksZRiE5WjwAzb2qYXp8v8YLISXSZoItvttpm+Hkk2HHDCt5kRMO
+jwsVGhBjrN0T7xHy0OzQu9LkOqC7xY9965BvagdEQpBe1+KQ61g=
+=zRFi
 -----END PGP SIGNATURE-----
