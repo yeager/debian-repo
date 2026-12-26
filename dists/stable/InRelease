@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Fri, 25 Dec 2026 20:41:11 +0000
+Date: Sat, 26 Dec 2026 01:22:41 +0000
 MD5Sum:
  b5d56a13a1d3d210ed8bfd0e432644d5 111175 main/binary-amd64/Packages
  d772ca12b002b19dd45787ab3234dd02 29966 main/binary-amd64/Packages.gz
@@ -56,17 +56,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsu1OgACgkQ17Re0nue
-u2P/Zw//QintNj9OB6wKPFaOdWypRTn6EM2iAczgDmzHAZRMrghdG1m4208DFmVt
-UAqFhSVeEyzsOUeRt+qkEBvgdOUHO1iZEafIkAuZ9UqnsEQ/EHapfdWnYro9Ag5G
-ra7LzjUe7Xsktg2WCZhJpReDx1FI6KlNRqePgP6mk+RmI5wwtLZdmBx0CVtlrEyu
-i+Ec84P5zz74kN1nsckIactp70VoH3+SlDbZD1LByvdOznSL84xegzY7fchEg9KK
-o3yaQTJGMLxTefw5WsbTM87JrC0w1nhf++d2jCqZLSm+PA5NfSz+naXxb2yRE6Sn
-vLJ9m+b0/gEcKeBLmaNM0niPMZ1Z/lkoQVWhnvHZzXLJ74cb0VlyBlps1LCwEbuv
-uKm6dYnMX1yzWJ21/rMDQbncuQ9qVfYtiU7yHmmJBS3XMY+2n0gT01p9bP8l7pNo
-oM4eei0EugqP0+RyYBEIt5EFO8EifEeWSP4BSPzze7Y67DPG1I07CoGLQSLxF4b2
-pUAhzV1T2aCSe1YFbdi7mzCxQhK3MP1pKg/+wpNLJoWAJ02pO5412dSQJmCxJDcA
-CSqpyQN1AvZDSksZRiE5WjwAzb2qYXp8v8YLISXSZoItvttpm+Hkk2HHDCt5kRMO
-jwsVGhBjrN0T7xHy0OzQu9LkOqC7xY9965BvagdEQpBe1+KQ61g=
-=zRFi
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsvFuEACgkQ17Re0nue
+u2NivhAAlXlNhDc0pV8xM5aTyuJI0cPB7ei3rEvRKXwdlhhOJHmJ7VN1ok7quwnT
+ksH4z3lnXhC7Vc05eMRq0ne++Pwbi53kqGUFPmfktwTdPKG9PRQJq+C1YcXbOoJo
+4254nMt/p77kDaMPfuH7SXCeAA4EMpE3QL5+iPrEuQdtht8e2Yxv3NehIuQapNkq
+FCBdEZtF/8Z7a7leaRSl9UevZ73MChuflF6Bu9N8rV/qKp+E00dlYRgtECTd8dpV
+ReSulsCplS16fTRFtUMWJJl6x5f46v2JbNgKDP/svXCethgXt0N9NqIJWuvE3ITh
+EU9pRRZJ+HrMvm18j+R9Oem4Z6CnmY7SRjNDryFw/b4tiaX5GLt0O4TIYqd1UY6W
+VvxSZli6IoDTt+qpWLvggkdHP3CC1oOLB3FV5+1H0H3Sr7ftrXm120BiEvMeMFsh
+WSv0fB50RzExuw9L875voYAmfIHik1E+etQLfxJVbfYGF9W96VD3+6hjzUw3ZIGa
+CXpasP0v4CrHDrWxz3V7YClBt0qbDvqlV4mVblO4rk7gkiqbek0GBcz/Mvk27qv+
+Hnduowo6BGS1C4sCR2jgiFJ4Cqhm7pA1D51kyQPOrVmxda/yuKaR7p910ekzHHHS
+9v8mvSJ/dMFIfCbfhSQfrccDyGPae/VhBrb+qYvIJwbGIGn2TiY=
+=WxaX
 -----END PGP SIGNATURE-----
