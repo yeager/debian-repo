@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Sat, 26 Dec 2026 01:22:41 +0000
+Date: Sat, 26 Dec 2026 07:28:21 +0000
 MD5Sum:
  b5d56a13a1d3d210ed8bfd0e432644d5 111175 main/binary-amd64/Packages
  d772ca12b002b19dd45787ab3234dd02 29966 main/binary-amd64/Packages.gz
@@ -56,17 +56,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsvFuEACgkQ17Re0nue
-u2NivhAAlXlNhDc0pV8xM5aTyuJI0cPB7ei3rEvRKXwdlhhOJHmJ7VN1ok7quwnT
-ksH4z3lnXhC7Vc05eMRq0ne++Pwbi53kqGUFPmfktwTdPKG9PRQJq+C1YcXbOoJo
-4254nMt/p77kDaMPfuH7SXCeAA4EMpE3QL5+iPrEuQdtht8e2Yxv3NehIuQapNkq
-FCBdEZtF/8Z7a7leaRSl9UevZ73MChuflF6Bu9N8rV/qKp+E00dlYRgtECTd8dpV
-ReSulsCplS16fTRFtUMWJJl6x5f46v2JbNgKDP/svXCethgXt0N9NqIJWuvE3ITh
-EU9pRRZJ+HrMvm18j+R9Oem4Z6CnmY7SRjNDryFw/b4tiaX5GLt0O4TIYqd1UY6W
-VvxSZli6IoDTt+qpWLvggkdHP3CC1oOLB3FV5+1H0H3Sr7ftrXm120BiEvMeMFsh
-WSv0fB50RzExuw9L875voYAmfIHik1E+etQLfxJVbfYGF9W96VD3+6hjzUw3ZIGa
-CXpasP0v4CrHDrWxz3V7YClBt0qbDvqlV4mVblO4rk7gkiqbek0GBcz/Mvk27qv+
-Hnduowo6BGS1C4sCR2jgiFJ4Cqhm7pA1D51kyQPOrVmxda/yuKaR7p910ekzHHHS
-9v8mvSJ/dMFIfCbfhSQfrccDyGPae/VhBrb+qYvIJwbGIGn2TiY=
-=WxaX
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsvbJUACgkQ17Re0nue
+u2P/dw/9F3h04hREXkwH1Mr7JmQWaJCNGn48jLzEXGryTYer7Mcn0x7XQQAWhUf6
+AGe966QRQR8QsmMU0Y9tt+lJ2hCDk5QGf3JbRSlnTwhPbw7WWzWdEdEascLEQa1i
+g1qDMBT+h1FSoEC7GolKcU9AJQZ7DDILmTEzxUS6SXP0QcibLayJXAkj1UAzzldf
+m7IhTNKRRTcm77z97L+oiCiWW3YxnedEdd2PnQbsbmubZAdynLYXD8Fd5w6kSFPt
+ANGMmlEZgfEB6YLF5wqZsd2xOcOBlu88+wBsumWNIbthqlVoFXJCyQ3XcA6rMVb+
+N9AdNuR9wbUaBnajzDDbZmyLfpTzL06MBGDPLT7oFLbE5KRqZ/aHudhkpZEFjEY5
+cdjnyNzNCRQ//hw/8thmsdg8Cmsx41NbIagvswqhAl96tSzml/gtuCqcszvES0pU
+KubyyLD/6zGU8GyFOvuhSuvgytT3n2VB9ug7Ld8OumSzPpip3JahDYVbdFPJWn7W
+5wNHl3/FeoI88vsEjCoujUqCCiluBuH2pPPVE5/XOwuyyLZhucXhYrLhHdDHKP1z
+735b6zkYAmB5kvJSRxsS1dtVN60a7MiIu/T4LrA3PHZ/8CJOZzWaU6xzTQRslKmq
+eVR8XabQVzBppDY0zCdFPV91EVHUwD2J0dVng2249PD8ug27zHs=
+=OGcS
 -----END PGP SIGNATURE-----
