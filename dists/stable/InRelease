@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Sat, 26 Dec 2026 19:30:54 +0000
+Date: Sat, 26 Dec 2026 23:48:46 +0000
 MD5Sum:
  b5d56a13a1d3d210ed8bfd0e432644d5 111175 main/binary-amd64/Packages
  d772ca12b002b19dd45787ab3234dd02 29966 main/binary-amd64/Packages.gz
@@ -56,17 +56,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmswFe8ACgkQ17Re0nue
-u2NsghAA1Z6mxavvmFHAOtBHC1ecYHTub54X3rdeygnFmnZFq5Mw4t/y6LmtTeFf
-p1oSZ//NrxSZoyrv5lD3odRCwAApOFz0/1LnlVDE4MWYhO9D9oXUag2wVI9zWoA3
-1nRDtxWYHBcFXdtTEY754/RTZYZ/d0Fw773gQe7I/qjDSeZ3psCfg7YN9RJZS5v8
-0Nc2oGL0/wUlosFB7vXfLg7yTe1GS2NskUPBkHEyXruYjcp28swY9oqL93/XHJGf
-KLBflTpHdr8kH5jdpmE6aDPzlUKqK8WFJ4cIqKqJG2PoNbcz03EP1HTZLqspevuA
-X7xaqDl7KG4hviq9MwZPyyXa+Ioswu/5/Cwe0V/fXLhRKEOFXl34qMs4rciEi5Wc
-rGsbtyJP66dZXmbPysseObPZ2oWDyJGMSzE5tbuo7aq6jFHjo5RNKlMoclxy3fnR
-jjL8zbUtiM+FKP49xLBHNmTBQH5yiNMaEvYSweFpBoDmw//zeqeQpTsUct9bUauK
-/uynnQxB2t4bKYrvl3ar2MUxIKFo7OJY1H2vEPrPYBx7Gp/ohkGI1iH1qGYv9wmQ
-tY4jK+UyoF6VKAFCHLaqyEc9CunrJndTLrqPO2qOjw3JC64CzG7M4fCNj/o57Yca
-g8tM6AcPyuC/YRz/N1v66P65xbf4GAA48xVADS2RmXam8DsbwoI=
-=LYn0
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmswUl4ACgkQ17Re0nue
+u2Nr+g//ecqs1bP7UlqjPEo6+Sb20M3wb8ABElnYyoBr40o23i4hTxUNrySR6JgO
+inyBurBobiZ6tqTOSId3y6U82ZsR8it0llzIL6gUmAwyG2giGP9u/wBpgPY5b4G6
+sYEWf1Zp22SZGiOtI6mBmOQd/VuxfQDPaoc9VTmtTFcVfeNQ8atQhuas4F2NrlqO
+ZCj/WkbdKwardhTEb3KDUmbH54PO374Kd/UkxQ9ja4NkogrDR9lQY72oi3PPuneO
+EpbnrINuuu34kxkJXAD0Gt8jim9kZqFhCiKkuaQxiWkH86f7s/WsG3p98ZsYNVNF
+F7qvM2YMw2C2Ujx/a60RRwuTB1GzbxWk/ZyU243Ox5DBiH1zvN2BCk/LmKbwqVGz
+Om46XnUx9OvArm9wqK3bgdiajHiSyG+/o65AXygfzU3o6VsEO5F+/TAG/Au6x37a
+Y9VjWEDPkJNGJPGHkNZRHMx2q/EgaUT7cva7Nftlqjsq/0LuGS5iNDrgK2e8vs4L
+N/T7GggNtYqo4vpia9oSLUoBVohwQg5yyUbLX+s2O13XEVCWqsOH2HOXkx6pGwBy
+xEVBBZg6ijd7qH7r+cyasrEFyLDWytCFl5e76vuM6HHsp40I0OIbYWTyNxvgXgNC
+K+EUPqbG9JjAGB8jCr0vKYxPnEXPe1fo8jZUWQgeIu4J0EavS2Q=
+=BlcY
 -----END PGP SIGNATURE-----
