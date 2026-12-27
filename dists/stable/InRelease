@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Sun, 27 Dec 2026 06:02:34 +0000
+Date: Sun, 27 Dec 2026 13:39:53 +0000
 MD5Sum:
  b5d56a13a1d3d210ed8bfd0e432644d5 111175 main/binary-amd64/Packages
  d772ca12b002b19dd45787ab3234dd02 29966 main/binary-amd64/Packages.gz
@@ -56,17 +56,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmswqfoACgkQ17Re0nue
-u2PG2A/+Nwos75QY9yMJqTFRhyRFG83lWc4gdyOFz+ISsYFkFR/VNlmdnuOyJIN5
-rOFA44pVM8ges/fPUaDU9Qa7LdN6s+K+99SNJfQhZeINU42+t/sb1piQq1P5JXe1
-oidS4qX+bHdJwp5u8DWyuKhPa1Tsf8hnbIhcL6vhoyqPrZ+pohkGrXutlDCE9Klm
-HQHLPeBIAzNqvqyg66K/lXZZTpZjCIQGThiuMVqXEy45AEdHCxuMEi9OIBqjZuJs
-80wQlfmbRAMQcIWkTSAwRrDrqaN9MCxizwIM+mYAmyzQ+PkuX/HFTUzHQZg3XrSI
-jhNkk4w+O1ULZ6B2G7DZXp8KOdhNX+a36EMNtqXoohRZWbYf39B8YOKr5rgJXDmx
-zS6w6xCIl1ZBIajC2n42rj/GGlkqZKvIhViG4yo21yJM0vutYiIB54DIDykHotHK
-pkyaEVM+57GWIbYs/V+I+V/VX28ztiCiu00Dfz2i6eFqbhHUGmjl1xRfl77Db78X
-vMkb+6F+e0jLx/pK86dAsFAmLij+OIvUN2azuO/iX8BPyYphH9RdcMgrZ6NhOlpl
-lzgSuPWFEuWV2G3Lr3+rpzaKkEx1dZlBZf84pF3pl+VxFkWiiYAtFkinwqES/CZ/
-PtPoJ7wf8SM39Rrwz2SO2RIrWBoQroShumMSZlM3PcvqjbHPiMM=
-=mKj0
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsxFSoACgkQ17Re0nue
+u2OZWw/+NWB4xnjISdiYX6Y2/cU5NHjk/TrYLNXRJfP2EkkqKiB8vBA8p5pIqnQT
+eGP3uLULh9njmIF8eGnJ7uL7WTdJEuAMM6A+gzr6HsWGZqinImnGd+fi7ED7ptN7
+DrVARtJdMVP1kGiiHCi9A4nBYWrN8B39cujU+CZRC7uPECQQO5ieOiW7/9pEKy5W
+zeifZYhDZMbIxqDCzYg8U20KDjdvGxfmoWNlyMzi6RRQ92yhZ81sxYrS1iTthaz4
+kQC3NOwXlUHjClsAqX1d2RfYTWFI4fflXtZOoVzyEYd1K0wsfFTyDxOeuIRcGxU/
+1IcuTTzveMP8dmOXa73UNE3ocyt/SWVo12a+Ayv8KdTLwWg2mNR2gb4Cae9YwpOV
+TbixVUVqFNTaZmju/vgjOB9bgHRcSp4N5cJdE35S/MoA/04zS2VnGhScykOn8mZr
+4Uq4DlFg2FcCbNg6fAFu35qqwho/RIwo/rWbPXoDEKlIs/FJDAZ9Hp4QiV3GhZqq
+rD4V6r8ckBvwsbzaXLJSRPM4a5UHiNbY7xnrOxQz0eK8Mf8ZjG3AktdSQa1y/fLW
+j76xS4cQOxagZlAPLhzaM6fFMZCKgTAA8MksXEibEjKbTxh2wm6XzJqrupTJNTAH
+CKxLe+BP+xRAEHdzrdty4Jaj27Sd0n3iCSwZfPLYLId12ufx9rI=
+=NHfs
 -----END PGP SIGNATURE-----
