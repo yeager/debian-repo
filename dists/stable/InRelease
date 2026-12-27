@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Sun, 27 Dec 2026 18:58:59 +0000
+Date: Sun, 27 Dec 2026 22:59:41 +0000
 MD5Sum:
  d2746e59cbf3715e4ef0a67493d86958 111175 main/binary-amd64/Packages
  bffeaca3db1aa4a88698d7dbbd2be923 29970 main/binary-amd64/Packages.gz
@@ -56,17 +56,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsxX/MACgkQ17Re0nue
-u2PKFg/+OmcHqcwadN+sa4l3qCha3xtaw3SwvXClhYMyVpzZusBfFEXAaF2vBF7e
-wzdilV8eK3wagNxy0ep74qJH6mzu7xumgzekyac1htIAY/FHJJ28/FGgaosAMW0D
-u5K1hs2c259jkaTxooKPpyaYYN8YPdXvFUKRC/iSSysQOmt9ML7WTQskK/YXXuGW
-DYr4Ddn+yJIwtLZvvy3Hrl1jkwiej/CxN1bPsao3Df3ljr939bToswyBoilNVXYM
-Ca3mL/e4w1CZFUnAwjyrQ7JpZ7R+GS/j4jfzJ4fWftHkgr8aVU/p5c+SWQFLcoIu
-sb8F1tu75LP3t8NxNKT2ZI2fGvA89ed+03iD9cZjjCe41KyM22jL8461K5jwsdIz
-jtTOlWiJDIQ6nXPTN6OBTbQ3dgoOvPCiOcZVroEoiTv+7eyH6dADoWr4ZqV9nAHS
-MnyiH8RiNOnqjIxTmwoMEPAwvvym9TY9MDsermlrysfKyeyGkc+PShLLhf9rvaB7
-Dy0CMI5HPL0d4fKjsAi6TAQDsHT71t2muW9uILiQ875rhZ2vcx0CyloM3fiBLdCL
-ZQIzn3LKd7IhspRwSpUdiv3ozhnB+H+5KSiIu18VZyVgFTYy4MgDy+MsBHjCj2fv
-DXaLO4QGUS8cdfc/TSM0/9Ji4RrIwFr4Kn1C81hIoNpC3QWCQBI=
-=ljQW
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsxmF0ACgkQ17Re0nue
+u2NbNA//RlRxbuXdIP7Qmlj+JsvRIrB+l3PHG01HScM/5HX/jPGajGI31zw/qI6w
+RV7Kxpugf/Fsrw8h01sF7EBLJZ5hR2/eyJ+vcJgtc+EYqC0nXNmKvxD4QIk+E/0I
+6TXLhYRA2Ic797IqIWRnxB0rixiXLcpiqCgpMUzwvey2BX3nFDMq9YN08QIKlnje
+j5kb4iV9bj5LfG1cL0WwbtZVAlwJ8COZCq+TU7kCMEBujT9gCs1Yy4NRWqVjzXUS
+cnLer30g0NHnZ4etzTrlNmPgSJPHuHlvW7mjU1SVmU2DAg0UuKe8yFTEnWKNBUyv
+TBMlAfIozClrN4meVcO6zkI3aHupMrcePEbhhvescj7uMwyLi/ntXH0oIaAQACPh
+X7CB8Y3d32ljTYVdXOQmmLWCeVPhnBxDW71Z6v+h/8P8NPaLfimJxIj3XNFDMDks
+mr0RIDIJA+5ak5AEmOe089zbn0QIYJhaA576w/c0yKir+b7wEv/Twy3qpdhD/0C4
+c2IhHanhNRk0zbU6VEfiosrH5cBgn2CrBvbj3X0eRQl28NVHyVmwxY9Op4MVEk5h
+N8aFHrmQvEay299/u+fMhI1vKRUHx0N1bJ2XKM6Xp86RMU8uWtS6tiz/feUGNQ1b
+ED1KrU4AUdH2AaqztHGZZbtmE/eJ2hPdsbUY+ByE4SEV60opuug=
+=ehTD
 -----END PGP SIGNATURE-----
