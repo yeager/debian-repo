@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Mon, 28 Dec 2026 11:55:02 +0000
+Date: Mon, 28 Dec 2026 22:44:35 +0000
 MD5Sum:
  d2746e59cbf3715e4ef0a67493d86958 111175 main/binary-amd64/Packages
  bffeaca3db1aa4a88698d7dbbd2be923 29970 main/binary-amd64/Packages.gz
@@ -56,17 +56,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsyThYACgkQ17Re0nue
-u2MtaRAAlt3DZQBGTf3vfmmqvR38t47m1Q9H4qusqiB6D2PhZX3AnUJM8nvkImUH
-l0qDk+K8PcE+dUoaW22UQMEJsXuF6U6eQ95eoN6FzUPIrjt5UUCraba9XY3tBaDb
-+Lcdw9jDM7bsoy12HD1M953g7tli6kr0NxsvfMgT619w7QESS6/eS0ePbQfvLKv4
-vLHLS6+OPcgc+9QFkDh7pBOmxG3/bvavZwjiUbhXarJ+4c+ufcZWvdnJAlGOhGY2
-B5OfvaV5Z+EJeWqCVcW9fsMLYhwaHo37oTEXCrCLSHsw+5zXjqPWAGwgbhVGui0y
-0Bv0087apTdHz0C+nOfutewiPqusym+sRim68mtnvPmXKyMa5NR+WCd5L4WM+2co
-PYihBZ23hKyAY1Vm59Af5KJZsXauOAYQ13GPjNpS6s9Kr4XbmG4N9KV15OJPAMMS
-crUg1p9wpyD2hDkxxzl/NTJAoFt8+DOAd1i6v2c9BIUkwCFaNDy4gQH0HX504FiM
-RasQ+nc8Az7KcfK2Qotft8ZDnSg+fMnGu09AGKsGReeaFI9GlS6b1ZsdAbmVz+Qv
-wGTR+UjKq9cJFoP2Osz7QdzCzA3Fescjh8uUML365Csr2ZW55v90WSvzCvlY14ko
-lah5n6kJk1UwL1GYuUJn29v5nwQ3fYISICd/a5CEsrQ8VaYvUdk=
-=/POY
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmsy5lMACgkQ17Re0nue
+u2N/sg//Sz1mgazZKdzPdBVegu5skP191pTzOrJc7o7NmsTLia8S26/5PQ9ywlY4
+YsV/A3ma7AUt1a24w7t4feUJLcjQspVaddUJmIh7HvvD/pbfwL/cL/xEE26rhCTJ
+ZPIXn0z7JZMMsUV/IQ4WAvq9r0hy/QIgsRYBRgk/HSWGXk5jpr4sGhC983iCKVsr
+znk9Wkgrtak9Nm8C9LPbLecEb9tXlqe5q19cQ8ISJUVbNlknOrTGCerN3mQVR9HB
+ZUWzJNFfXFtYPFTami4GedTwmTnrvx1j1FpofZUiGOeD5tBB0lK2Ow60efDCiBKY
+Ys/bh96jpgc11lOq95j1EAXDEdVrvs4u6zSp9DXQWvmZa4qKu6ZiIRz0lwClSl7S
+hSeNcxOCur5PgYFCxpVxqrdtTR79VVLe3EmEWU15YPt43IBY3d/9ORToAgPw8G6p
+lWgGxwdQkflaUGLsJSmcox9NYLSc+rH6uzHV8vuxrN/zwDr1NDhouCG1s5udxPUi
+D1Kf0S8zKIMy/rixDuBdcZBjO9kpQvnIRGdcD7S8s4mlbTcoB096MWvVkqtgY5bh
+8/B6YWd0d8BhDOKjwdoDM9iIWXt5mXkkKXehikxtrfhGUR+aG6uNUNZAUpyrhd4g
+nnWi1Fm7U2G/tBkCSr4wpIwe1EJKvUxKLs8QfAe5EZ4PiIV9e8o=
+=JnBT
 -----END PGP SIGNATURE-----
