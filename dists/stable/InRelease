@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Tue, 29 Dec 2026 09:53:00 +0000
+Date: Tue, 29 Dec 2026 13:44:19 +0000
 MD5Sum:
  d15a0eeb02e1673b7e0bb36a1242674b 111930 main/binary-amd64/Packages
  52fd55d684b7d369dd28ef281777dffa 30320 main/binary-amd64/Packages.gz
@@ -56,17 +56,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmszgvwACgkQ17Re0nue
-u2Pwdg/9Goy8DCbgVD8mHZrClpezQRbct83b0TQdVZSPvnFQu8ViCmtaDSLj9bMO
-1fbs43gKh7SOVC033A58NSh0tyDa8Q9SUIbOzIKLCEjI7QptyhnXfsIB/kfOGvp5
-Ydx3jI1OORFVERtSxkCubawOOzkydL9qIiBqd3Fk/0Gu5lFe2ZwrDeAWlaVOEWa1
-rJ8IvqTyY1tTm5U2WS1FwnuNHfRtO7nQnwMIKuv0xgiXMwZZGGksZQYMPM7AxUil
-4wWCjm/sY43RGlBjlb+8qqiG7XKQ32cgWLCOhgqjyhXAnzzbfyCOYUehe1fCQGWW
-nHUHyknZtyormiJCsmj2bDqUcqv2lLnG2kfSr/NO23ZCNRNLC2pWUW1dK22C3tWt
-SPEnvz45Qlv/j70Esob643fGtWk/ka98GpLMRIcjIhfw/Jvcrew9CmBjLJEqQvxi
-9fsUH5V4Log27C28WvtLpEV9wjtpwXjW0JPUR1ff3TbpzvreY9Hoa+7mceB4sFsK
-T8DAzO+IVEfuW+Y5kT1zjNR6iey7QzNoan0rCM5Cl0C8e+o6uvhd40SmakuXy2xb
-DogVOqeclGxex8LuLw9PcozF5HTyrRExo4Etd4MosvFonrq5Gbpiau+8gWagt65l
-cpwv+JDhjY4N/LIUzTP0eGN4yvUGgIZGWZ1agMGOlI0cmahIhaY=
-=QQf/
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAmszuTQACgkQ17Re0nue
+u2NADhAAlc40CoaDKPfd1iABQAiQ+Vc4vuIixpMcybY1U78kg9YO+1/SrQ2UGGhM
+VtGcJEHox33LE3Ml775tw9d1Btnxzwr76HIFSJLwqFYtfBOhHpf4HqKjh0Q8CZzF
+hBe1CY2zrIqb2ST0clPzj2l3rZySiYizWyCYl4v9P+NdW0OnoxK9jym3I4MDOQ/O
+RUmPGlsViKEDjX7wv9XiyWDATcjYpDxodfeCQCL5lChsDC1QJJDRJyNRPYenGLf3
+H2CQU8MBk/ZVzSNVJDbMyQ2wLzoESWtxQq/uNBglxkFktKrCt6F8BP1wXHDRp2QO
+KYLGMNqKrjYSp8Aa6TrpycdprztV5DtTGK1w1Coiw8PBi37PoSVxVIhE3QKoAZm0
+EaFppDc/oUl0EzlzLH39wu4CHcMDYg9Vk2a2Dm4zC6e9DgT540eFruMSt1wi7xeU
+IuH3EQFdMsuljNyKe+j7jjA7pJvAsT9hIrJLGcoe1j5s8B/m+X478OC5sn+W/jXO
+UlyrfwSJ8Hgeu7/irtcc5tOcoSu7p/M8e0zMKw5l7jbbO+DW7dRlv2zaFUNiBrjZ
+qGv5Xpsdm614zI4HT0g1wrioC/c6aw1pYPJLl1mkhJevrj5PbGt4I0WYKv3cuCB9
+xKQM1eJXFWEJKnMbfyDlDAMDU1C2BztnVw8tIG2AMqTdpJMSQvk=
+=nB8E
 -----END PGP SIGNATURE-----
