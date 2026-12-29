@@ -1,5 +1,13 @@
 # Nylander L10n Suite, Debian Repository
 
+
+## Localization tool releases
+
+The scheduled import refreshes release pins for l10n-lint, svlang, hunspell-sv,
+swedish-foss-terminology and l10n-conv. Available binary DEB packages are
+verified by SHA-256 and indexed by the repository workflow. If a release has no
+packages yet, the previous pins remain in use.
+
 Debian and Ubuntu packages published via GitHub Pages.
 
 [Browse the current package list](#package-list)

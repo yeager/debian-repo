@@ -256,14 +256,6 @@
     "sha256": "2f5fd2464abaf62d3f81bbbce7c8d719fdb1629da7b92105c19ef5638253bca5"
   },
   {
-    "repo": "yeager/hunspell-sv",
-    "tag": "v2026.12.17",
-    "name": "hunspell-sv_2026.12.17-1_all.deb",
-    "size": 1258112,
-    "url": "https://github.com/yeager/hunspell-sv/releases/download/v2026.12.17/hunspell-sv_2026.12.17-1_all.deb",
-    "sha256": "eadb91396a6a39e23ef690b999d8c9ddd08526afa69dd5ed6a1f6f5a49eafc84"
-  },
-  {
     "repo": "yeager/iphone-import",
     "tag": "v0.1.1",
     "name": "iphone-import_0.1.1_all.deb",
@@ -280,28 +272,12 @@
     "sha256": "814f844763f5fb41b8b2cf62c03129c23b48d0c46f56b4fe241752bf2f75198b"
   },
   {
-    "repo": "yeager/l10n-conv",
-    "tag": "v1.0.9",
-    "name": "l10n-conv_1.0.9-2_all.deb",
-    "size": 16902,
-    "url": "https://github.com/yeager/l10n-conv/releases/download/v1.0.9/l10n-conv_1.0.9-2_all.deb",
-    "sha256": "9b5a95d4af5ec17d9d68b3ab00841e4ab0c5c0fc0c3768de128b40268f2f5bc0"
-  },
-  {
     "repo": "yeager/l10n-glossary",
     "tag": "v0.2.11",
     "name": "l10n-glossary_0.2.11-1_all.deb",
     "size": 28846,
     "url": "https://github.com/yeager/l10n-glossary/releases/download/v0.2.11/l10n-glossary_0.2.11-1_all.deb",
     "sha256": "3cdeacc2d4d29b6be39aabef53ad32053e8dbe85fff983981b6792b6b426fd3d"
-  },
-  {
-    "repo": "yeager/l10n-lint",
-    "tag": "v1.23.37",
-    "name": "l10n-lint_1.23.37-1_all.deb",
-    "size": 256190,
-    "url": "https://github.com/yeager/l10n-lint/releases/download/v1.23.37/l10n-lint_1.23.37-1_all.deb",
-    "sha256": "6577d32a2b9b9d6495eb19ccaa0fa3fa7174e84225dab0a08bafa4df821e372f"
   },
   {
     "repo": "yeager/l10n-preview",
@@ -568,22 +544,6 @@
     "sha256": "e918b6457448fc6dbd9075c07f412e120be66566387cdeaac391dfa12f607eb2"
   },
   {
-    "repo": "yeager/svlang",
-    "tag": "v0.3.6",
-    "name": "svlang_0.3.6-2_all.deb",
-    "size": 1102856,
-    "url": "https://github.com/yeager/svlang/releases/download/v0.3.6/svlang_0.3.6-2_all.deb",
-    "sha256": "5f7e003c8dbffe2bcddc3f066a7bf52c9061776bc7175ffa0e8121f6be6558ee"
-  },
-  {
-    "repo": "yeager/swedish-foss-terminology",
-    "tag": "v1.1.4",
-    "name": "swedish-foss-terminology_20261217-1_all.deb",
-    "size": 29186616,
-    "url": "https://github.com/yeager/swedish-foss-terminology/releases/download/v1.1.4/swedish-foss-terminology_20261217-1_all.deb",
-    "sha256": "3b25a48b3e33ec69f3872266bfceaed3aa5e40140ce95bdc1d25ed0f52e59690"
-  },
-  {
     "repo": "yeager/swedish-tm",
     "tag": "v1.1.37",
     "name": "swedish-tm_20261217-2_all.deb",
@@ -694,5 +654,45 @@
     "size": 11868,
     "url": "https://github.com/yeager/zigbee-manager/releases/download/v0.1.5/zigbee-manager_0.1.5-1_all.deb",
     "sha256": "7deadfaea4032c852b2b9d0417c71c1bee3bec67060336dfb2e39d06010466f3"
+  },
+  {
+    "repo": "yeager/l10n-lint",
+    "tag": "v1.23.38",
+    "name": "l10n-lint_1.23.38-1_all.deb",
+    "size": 132504,
+    "url": "https://github.com/yeager/l10n-lint/releases/download/v1.23.38/l10n-lint_1.23.38-1_all.deb",
+    "sha256": "765e679339276521f1a01ace1a59893f518c74924e91ea63af6135ca0755b0e5"
+  },
+  {
+    "repo": "yeager/svlang",
+    "tag": "v0.3.7",
+    "name": "svlang_0.3.7-1_all.deb",
+    "size": 1127946,
+    "url": "https://github.com/yeager/svlang/releases/download/v0.3.7/svlang_0.3.7-1_all.deb",
+    "sha256": "3e6f7e8612ee37c5cebf697fcacbff96a49f041fe3a89604fac5b013a69f02fa"
+  },
+  {
+    "repo": "yeager/hunspell-sv",
+    "tag": "v2026.12.29",
+    "name": "hunspell-sv_2026.12.29-1_all.deb",
+    "size": 1332722,
+    "url": "https://github.com/yeager/hunspell-sv/releases/download/v2026.12.29/hunspell-sv_2026.12.29-1_all.deb",
+    "sha256": "fbc99ed6d2c035f7d270efb4ba6a3e47be5480e4619080d7ea67c84833126657"
+  },
+  {
+    "repo": "yeager/swedish-foss-terminology",
+    "tag": "v1.1.7",
+    "name": "swedish-foss-terminology_20261229-1_all.deb",
+    "size": 28282516,
+    "url": "https://github.com/yeager/swedish-foss-terminology/releases/download/v1.1.7/swedish-foss-terminology_20261229-1_all.deb",
+    "sha256": "2beb760103ab229631f411b4b3ba1f298a4b33891eda87c4cc42afcec8e838c5"
+  },
+  {
+    "repo": "yeager/l10n-conv",
+    "tag": "v1.0.11",
+    "name": "l10n-conv_1.0.11-2_all.deb",
+    "size": 16888,
+    "url": "https://github.com/yeager/l10n-conv/releases/download/v1.0.11/l10n-conv_1.0.11-2_all.deb",
+    "sha256": "32b059e3ddbef7c2a0d4b4bc62e8ddfb1002dbf52fa428770e592eb71f45d270"
   }
 ]
