@@ -5,15 +5,15 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Tue, 29 Dec 2026 04:44:05 +0000
+Date: Tue, 29 Dec 2026 09:53:00 +0000
 MD5Sum:
- d2746e59cbf3715e4ef0a67493d86958 111175 main/binary-amd64/Packages
- bffeaca3db1aa4a88698d7dbbd2be923 29970 main/binary-amd64/Packages.gz
- 62ad6ec3485e6ad4f981941ba2545d97 26056 main/binary-amd64/Packages.xz
+ d15a0eeb02e1673b7e0bb36a1242674b 111930 main/binary-amd64/Packages
+ 52fd55d684b7d369dd28ef281777dffa 30320 main/binary-amd64/Packages.gz
+ 94f9a9aca96fa6cae6f7ed2832fc14ae 26324 main/binary-amd64/Packages.xz
  12f9e70f2d6dfd72623ece08babde330 51848 main/binary-amd64/libvisio-ng_0.6.0-1_all.deb
- 18d9b6289b18479f5aa5e613ce77a379 104745 main/binary-arm64/Packages
- be592422e8318817115aba21b1ebd07f 27681 main/binary-arm64/Packages.gz
- bc8c3e83478e32d77d714bf8f9d616e7 24068 main/binary-arm64/Packages.xz
+ 336efe1caa545c5fdb96bfb0a50d8d46 105500 main/binary-arm64/Packages
+ f890db0acdbe07aa002f410a422236c0 28040 main/binary-arm64/Packages.gz
+ 6c96a11b8ff5ee5f8aa8d67dafadef22 24348 main/binary-arm64/Packages.xz
  12f9e70f2d6dfd72623ece08babde330 51848 main/binary-arm64/libvisio-ng_0.6.0-1_all.deb
  67f3717e1068497253a1984bb60e7fe6 78129 main/binary-armhf/Packages
  5edb2922bf2043b6de40ab17ecad81b0 19188 main/binary-armhf/Packages.gz
@@ -22,13 +22,13 @@ MD5Sum:
  5edb2922bf2043b6de40ab17ecad81b0 19188 main/binary-i386/Packages.gz
  81534340f14f729bf083b470f758954e 17092 main/binary-i386/Packages.xz
 SHA1:
- cbf5c2501a8876e71c8da664fbac4d6c69764f28 111175 main/binary-amd64/Packages
- 14abd31acb9e6044a3d78d5e2923a4de465fd69a 29970 main/binary-amd64/Packages.gz
- 8918c1570c58e6b6cea29ef38d5468260a9bf500 26056 main/binary-amd64/Packages.xz
+ affe0a21a017637158a9a6ba84aee853ae2278b6 111930 main/binary-amd64/Packages
+ 080fb6cb64eeee4f475046b90c20c204a60de14f 30320 main/binary-amd64/Packages.gz
+ 433f4eabc9b75dc3a7a989d6d69d10c70cb5fe6a 26324 main/binary-amd64/Packages.xz
  3fd61803430d7b45c75490585917102d36a6aff5 51848 main/binary-amd64/libvisio-ng_0.6.0-1_all.deb
- 0b20591e5285971818d67e1276715d522e0f7e28 104745 main/binary-arm64/Packages
- 8f4e9c6bd9c48fbd17bc5bfa57e02f477bc47b1c 27681 main/binary-arm64/Packages.gz
- c54ccf02fa2d82659d17cfaba983ea294a24041c 24068 main/binary-arm64/Packages.xz
+ cafb4aebcb8a7e53516b5887ba64089c256d33b3 105500 main/binary-arm64/Packages
+ 3316106fa4f8f0e23249bb0349ca3055f0c38397 28040 main/binary-arm64/Packages.gz
+ ccafc9714083200a55fd5ca92f59dfe8d067f2ef 24348 main/binary-arm64/Packages.xz
  3fd61803430d7b45c75490585917102d36a6aff5 51848 main/binary-arm64/libvisio-ng_0.6.0-1_all.deb
  5ccddada5f87453a8c6794701edda1333862d28b 78129 main/binary-armhf/Packages
  410b97217f96f64386eec832106339ec654ac2e0 19188 main/binary-armhf/Packages.gz
@@ -37,13 +37,13 @@ SHA1:
  410b97217f96f64386eec832106339ec654ac2e0 19188 main/binary-i386/Packages.gz
  ee9bec651be6a7b297070d77d78555fb8de6a573 17092 main/binary-i386/Packages.xz
 SHA256:
- 303cf67f679ac5e1e1a089418d7bcdf7a9717492a2ad03626ebe4d3b66afdc48 111175 main/binary-amd64/Packages
- c391ca5096aac4bee5c8e84613fc5653d5f9574f966eb76caa7434c7cf91e3ad 29970 main/binary-amd64/Packages.gz
- 7e4173299af29dd8308dc92318551ba75916f77deed737f7b72167b6aa2b0263 26056 main/binary-amd64/Packages.xz
+ 0408fc524e29d654ebd78d83a0d127d1f61ded4b9449527fd1ad54a520c5ff42 111930 main/binary-amd64/Packages
+ 2c5d7301e84e75767c46f5af2587418138f3d3f0818123ea684a4008490c303f 30320 main/binary-amd64/Packages.gz
+ d036eb858049bff2d05056cdc1a57ac0ea71661a37e0064007513e1ab7864b13 26324 main/binary-amd64/Packages.xz
  85e5e470c6bb960e4cb2b2097fde5952f1c8834f82a97e568919ee990570ef75 51848 main/binary-amd64/libvisio-ng_0.6.0-1_all.deb
- 344b5cccc28cb0a6939e20e8795fd320fecd3b3a5ff4f876b21e4f97931df7d8 104745 main/binary-arm64/Packages
- 49a1668638c01542f03d4214eeac2127d8f12618c438173f9a7a23cc162197cc 27681 main/binary-arm64/Packages.gz
- 152313aab4fce82637cc06044b828d6b4d4fce70f23e2921d63e26d919420b69 24068 main/binary-arm64/Packages.xz
+ da6e45aa947e4aae1bacaac1caf3e8db0ee97d0110bce34ed59be7114c359401 105500 main/binary-arm64/Packages
+ 54631714292517f8a3e83522a17a9c92d2413411a2f4c0cf6a1b477a4f9a3198 28040 main/binary-arm64/Packages.gz
+ fddb68c0f7be222c06666ab050d0c972ab26f19f074cd9dc5a83afd204414dae 24348 main/binary-arm64/Packages.xz
  85e5e470c6bb960e4cb2b2097fde5952f1c8834f82a97e568919ee990570ef75 51848 main/binary-arm64/libvisio-ng_0.6.0-1_all.deb
  2ef0d50e6499e47d98d5e2fd566032d096cc67612d1d4c7e1e3affad3d009fbf 78129 main/binary-armhf/Packages
  481f7e8e28ddfdd970eceeabe7af2911c074df142446c1ab3fbbe73686e5d667 19188 main/binary-armhf/Packages.gz

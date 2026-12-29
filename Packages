@@ -1010,21 +1010,31 @@ Description: HomeHelper - GTK4 accessibility application
  HomeHelper is a GTK4 application designed for accessibility.
 
 Package: hunspell-sv
-Version: 3:2026.12.17-1
+Version: 3:2026.12.29-1
 Architecture: all
-Maintainer: Daniel Nylander <daniel@danielnylander.se>
+Maintainer: Daniel Nylander <github@danielnylander.se>
+Installed-Size: 6537
+Depends: dictionaries-common (>= 1.0)
 Suggests: hunspell
+Breaks: hunspell-sv-se (<< 1:6.1.0~rc2-3)
+Replaces: hunspell-sv-se (<< 1:6.1.0~rc2-3)
 Provides: hunspell-dictionary, hunspell-dictionary-sv
-Filename: pool/main/h/hunspell-sv/hunspell-sv_2026.12.17-1_all.deb
-Size: 1258112
-MD5sum: 7c9c9597992de9b12e1c6f6496fa0724
-SHA1: 656ab28b33b5aaa9fcd99fc4fbf8ea0ecd53740b
-SHA256: eadb91396a6a39e23ef690b999d8c9ddd08526afa69dd5ed6a1f6f5a49eafc84
+Filename: pool/main/h/hunspell-sv/hunspell-sv_2026.12.29-1_all.deb
+Size: 1332722
+MD5sum: 8a55ae1276d87d7cbef97224a70084bb
+SHA1: e391d323c4aa98f6ef97e48b2b664db475abfc7e
+SHA256: fbc99ed6d2c035f7d270efb4ba6a3e47be5480e4619080d7ea67c84833126657
 Section: text
 Priority: optional
 Multi-Arch: foreign
 Homepage: https://github.com/yeager/hunspell-sv
-Description: Svensk ordlista för Hunspell
+Description: Swedish dictionary for Hunspell
+ Swedish spelling dictionary with affix and compound rules, including
+ vocabulary for software, information technology and modern Swedish.
+ .
+ The main sv_SE dictionary is installed for Hunspell-compatible applications.
+ The historical supplementary dictionary is included as an example and
+ still requires its corresponding affix file.
 
 Package: ilskehanteraren
 Version: 0.1.0-1
@@ -1115,15 +1125,15 @@ Description: Learn to read the clock for children with IF
  Learn to read the clock for children with IF
 
 Package: l10n-conv
-Version: 1.0.9-2
+Version: 1.0.11-2
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
 Depends: python3 (>= 3.9)
-Filename: pool/main/l/l10n-conv/l10n-conv_1.0.9-2_all.deb
-Size: 16902
-MD5sum: e8ad4bf58fc85c541f27a3c17430d8de
-SHA1: 6ad3a2dbfe79944d52dc22a3db199309844954cd
-SHA256: 9b5a95d4af5ec17d9d68b3ab00841e4ab0c5c0fc0c3768de128b40268f2f5bc0
+Filename: pool/main/l/l10n-conv/l10n-conv_1.0.11-2_all.deb
+Size: 16888
+MD5sum: d309011a759d650f38f02414d66e3ae0
+SHA1: 0ac90c78b5a41d3663c50fd3ae8b3516e28e6166
+SHA256: 32b059e3ddbef7c2a0d4b4bc62e8ddfb1002dbf52fa428770e592eb71f45d270
 Section: devel
 Priority: optional
 Homepage: https://github.com/yeager/l10n-conv
@@ -1148,18 +1158,23 @@ Description: Glossary editor for localization — manage term lists, flag incons
  Desktop application with its own scalable icon and launcher assets.
 
 Package: l10n-lint
-Version: 1.23.37-1
+Version: 1.23.38-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.11)
-Filename: pool/main/l/l10n-lint/l10n-lint_1.23.37-1_all.deb
-Size: 256190
-MD5sum: 46cfee9619e9b6b4827f080d0aa5ce74
-SHA1: f26d8217b460ac228f2b5c6f9450020da2d7e790
-SHA256: 6577d32a2b9b9d6495eb19ccaa0fa3fa7174e84225dab0a08bafa4df821e372f
+Depends: python3 (>= 3.9), python3-tomli
+Recommends: python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
+Filename: pool/main/l/l10n-lint/l10n-lint_1.23.38-1_all.deb
+Size: 132504
+MD5sum: e0fd244b33b9c2f88717e2e0456dfd32
+SHA1: 610f307330a06ec90b9d87d28d2333c1907bc9d8
+SHA256: 765e679339276521f1a01ace1a59893f518c74924e91ea63af6135ca0755b0e5
 Section: devel
 Priority: optional
-Description: Swedish localization l10n-lint
+Homepage: https://github.com/yeager/l10n-lint
+Description: Linter for localization files (.po, .ts, .xlf/.xliff, .json, .arb, .toml, .resx)
+ l10n-lint checks gettext .po, Qt .ts, XLIFF, JSON, ARB, TOML and ResX localization files for
+ common issues: missing translations, fuzzy entries, placeholder
+ mismatches, and more.
 
 Package: l10n-preview
 Version: 0.2.8-1
@@ -2506,37 +2521,35 @@ Priority: optional
 Description: StoryMaker - Interactive stories for children with Piper TTS
 
 Package: svlang
-Version: 0.3.6-2
+Version: 0.3.7-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10), python3-fluent-syntax (>= 0.19)
-Recommends: hunspell, hunspell-sv, python3-polib
-Breaks: python3-svlang (<< 0.3.6)
-Replaces: python3-svlang (<< 0.3.6)
-Provides: python3-svlang (= 0.3.6-2)
-Filename: pool/main/s/svlang/svlang_0.3.6-2_all.deb
-Size: 1102856
-MD5sum: 8737a80e69dc7d58f0ea81117b7ac342
-SHA1: 7a1b7f9f3c0a970c3029b55f3312e9d9b70c28af
-SHA256: 5f7e003c8dbffe2bcddc3f066a7bf52c9061776bc7175ffa0e8121f6be6558ee
+Depends: python3 (>= 3.10)
+Filename: pool/main/s/svlang/svlang_0.3.7-1_all.deb
+Size: 1127946
+MD5sum: f008ddb001ee9ee27d3996adf794dabd
+SHA1: e0cac6565f986bfce30242de2cde70c9a37a571f
+SHA256: 3e6f7e8612ee37c5cebf697fcacbff96a49f041fe3a89604fac5b013a69f02fa
 Section: text
 Priority: optional
 Homepage: https://github.com/yeager/svlang
-Description: Språkgranskning av svenska texter
+Description: Swedish NLP toolkit for translators
+ svlang checks Swedish text for svengelska, consistency issues,
+ compound word errors, and readability (LIX score).
 
 Package: swedish-foss-terminology
-Version: 20261217-1
+Version: 20261229-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Filename: pool/main/s/swedish-foss-terminology/swedish-foss-terminology_20261217-1_all.deb
-Size: 29186616
-MD5sum: c68d6228a1a18d9a42e04b8c172c2301
-SHA1: d28dac0a1278c16cdea1da4fb29ecfbb3da1a14d
-SHA256: 3b25a48b3e33ec69f3872266bfceaed3aa5e40140ce95bdc1d25ed0f52e59690
+Filename: pool/main/s/swedish-foss-terminology/swedish-foss-terminology_20261229-1_all.deb
+Size: 28282516
+MD5sum: 0c7b1e0300b5b210d5d8ba7b56e123f8
+SHA1: 7b59181492683442e9cf24feb114d03c796ad52d
+SHA256: 2beb760103ab229631f411b4b3ba1f298a4b33891eda87c4cc42afcec8e838c5
 Section: text
 Priority: optional
-Homepage: https://github.com/yeager/swedish-foss-terminology
-Description: Svensk terminologi för fri programvara
+Description: Swedish free software terminology
+ English and Swedish terminology in CSV, TBX and JSON formats.
 
 Package: swedish-tm
 Version: 20261217-2

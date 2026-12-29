@@ -170,15 +170,15 @@ Package mirror links point to the packaged file when no public source repository
 | `harbortown` | `0.3.11+apt1` | `amd64` | Harbor Town Rollabout driving game | [yeager/harbortownrollabout](https://github.com/yeager/harbortownrollabout) |
 | `hardware` | `0.2.2-1` | `all` | GNOME app for hardware and driver inventory | [yeager/hardware](https://github.com/yeager/hardware) |
 | `homehelper` | `0.1.0-1` | `all` | Visual instructions for household tasks | [yeager/HomeHelper](https://github.com/yeager/HomeHelper) |
-| `hunspell-sv` | `3:2026.12.17-1` | `all` | Swedish spelling dictionary for Hunspell | [yeager/hunspell-sv](https://github.com/yeager/hunspell-sv) |
+| `hunspell-sv` | `3:2026.12.29-1` | `all` | Swedish spelling dictionary for Hunspell | [yeager/hunspell-sv](https://github.com/yeager/hunspell-sv) |
 | `ilskehanteraren` | `0.1.0-1` | `all` | Step-by-step anger management for children with NPF | [yeager/ilskehanteraren](https://github.com/yeager/ilskehanteraren) |
 | `iphone-import` | `0.1.1` | `all` | Browse and import media from an iPhone on GNOME | [yeager/iphone-import](https://github.com/yeager/iphone-import) |
 | `kanslokartan` | `0.1.8-1` | `all` | Emotion recognition and journal for autism and ADHD | [yeager/kanslokartan](https://github.com/yeager/kanslokartan) |
 | `kladvaljaren` | `0.1.0-1` | `all` | Choose clothes by weather for children | [yeager/kladvaljaren](https://github.com/yeager/kladvaljaren) |
 | `klocklararen` | `0.1.0-1` | `all` | Learn to read the clock for children with IF | [yeager/klocklararen](https://github.com/yeager/klocklararen) |
-| `l10n-conv` | `1.0.9-2` | `all` | Convert, validate and compile localization files | [yeager/l10n-conv](https://github.com/yeager/l10n-conv) |
+| `l10n-conv` | `1.0.11-2` | `all` | Convert, validate and compile localization files | [yeager/l10n-conv](https://github.com/yeager/l10n-conv) |
 | `l10n-glossary` | `0.2.11-1` | `all` | Glossary editor for localization — manage term lists, flag inconsistencies | [yeager/l10n-glossary](https://github.com/yeager/l10n-glossary) |
-| `l10n-lint` | `1.23.37-1` | `all` | Swedish localization l10n-lint | [yeager/l10n-lint](https://github.com/yeager/l10n-lint) |
+| `l10n-lint` | `1.23.38-1` | `all` | Linter for localization files (.po, .ts, .xlf/.xliff, .json, .arb, .toml, .resx) | [yeager/l10n-lint](https://github.com/yeager/l10n-lint) |
 | `l10n-preview` | `0.2.8-1` | `all` | Preview PO/TS translations in simulated UI elements | [yeager/l10n-preview](https://github.com/yeager/l10n-preview) |
 | `langpack-inspector` | `0.2.10-1` | `all` | GTK4/Adwaita app to inspect Ubuntu language packs and find missing translations | [yeager/langpack-inspector](https://github.com/yeager/langpack-inspector) |
 | `levande-screensaver` | `0.1.0` | `all` | Animated screensavers for GNOME | [yeager/levande-screensaver](https://github.com/yeager/levande-screensaver) |
@@ -256,8 +256,8 @@ Package mirror links point to the packaged file when no public source repository
 | `speech-provider-piper` | `0.1.0-1` | `amd64` | Piper Speech Provider for GNOME Spiel | [yeager/speech-provider-piper](https://github.com/yeager/speech-provider-piper) |
 | `stegvisaren` | `0.1.0-1` | `all` | Break down tasks into visual steps for children with ADHD/autism | [yeager/stegvisaren](https://github.com/yeager/stegvisaren) |
 | `storymaker` | `0.2.0-1` | `all` | Create interactive stories with pictograms | [yeager/StoryMaker](https://github.com/yeager/StoryMaker) |
-| `svlang` | `0.3.6-2` | `all` | Check Swedish spelling, grammar and style | [yeager/svlang](https://github.com/yeager/svlang) |
-| `swedish-foss-terminology` | `20261217-1` | `all` | Swedish terminology for free and open source software | [yeager/swedish-foss-terminology](https://github.com/yeager/swedish-foss-terminology) |
+| `svlang` | `0.3.7-1` | `all` | Check Swedish spelling, grammar and style | [yeager/svlang](https://github.com/yeager/svlang) |
+| `swedish-foss-terminology` | `20261229-1` | `all` | Swedish terminology for free and open source software | [yeager/swedish-foss-terminology](https://github.com/yeager/swedish-foss-terminology) |
 | `swedish-tm` | `20261217-2` | `all` | English to Swedish translation memories for free software | [yeager/swedish-tm](https://github.com/yeager/swedish-tm) |
 | `sysinfo-gtk` | `0.1.3` | `all` | GTK4/Adwaita system information and benchmark tool | [yeager/sysinfo-gtk](https://github.com/yeager/sysinfo-gtk) |
 | `talrytmen` | `0.1.1-1` | `all` | Speech rhythm and prosody training for verbal dyspraxia | [yeager/talrytmen](https://github.com/yeager/talrytmen) |
