@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Wed, 30 Dec 2026 09:35:17 +0000
+Date: Wed, 30 Dec 2026 17:49:48 +0000
 MD5Sum:
  908ff06f014bf09ec081a015fea7adf8 111930 main/binary-amd64/Packages
  9a64a05dd63dd3da202a2486d2ccaf5d 30323 main/binary-amd64/Packages.gz
@@ -56,17 +56,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAms00FUACgkQ17Re0nue
-u2NRtA//ad6CBplZyV23JDAYVEGKsIlTZho29m21Xd8/Ph8wVVCtOr0sVHttkA9s
-FJXfRCR3SuUQyOLcd8/YhaYeZ6lPRQfJV4c80s3RQoaRGr3AMqls7FE10U+Ene6c
-iKGxSFNwHmKUx/kEb+7t7vslEM0wVsz+gyCK1ey2D2kA9ScknysiPD9aqc64i0wD
-oCWtssGIvMbzBatCSlDZgDIqWw32M0UwpJSKPnfnioGv4sWx6RWVpFXu0/kMMPRQ
-B+rsYzZ4MxF8FqO+vNzEko15a82A03JLmcLwGSqa6wxU+Kn/vu4CTHcavRGQ7uKA
-bHIzAgRxjrdLA0TC/n2Y2UQ+eij9NmALh1cQfxPCZp1U26ILQGeF2yl1XBYoKJxq
-+xCzUoko+38oQoc5DFst+tGi//b39CllvGHQRriWW8kqPQHT2bD5NEoLtrFp2i0e
-4lX3qQoxBnP++9T5vKtKg9Eds4O2cuFuKEO1pVOU2ew8KzBj5dKk09XrCM/NI2dK
-WTjKOzAjQ6fhWCcsGSjnb7e7ReLd+z53b3Wvty7yJNVDbEEKyBqn4CoohZSpTqfA
-anZLYwK+bkQJXWbHdvb9Bx9kxIZxNF6aiFOkT2C19v51k/DM5iIoJoAW4A3kDlW7
-gqTHM8aeaC3enjkYirglUzKSCz33uJtpaMW2PymchZHuPEr6dxk=
-=V9SU
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAms1RDwACgkQ17Re0nue
+u2Oikg/+Nf0q2EdKwf8/Vn/EJ1SPcYdb3lkOfuBfElyQsu2OLfhSvNYDyzzvJDqW
+YabTWUS1+N1IPX6rVKAsQuXzTbcBkK8wawl+KWVjM+1q75KBHqcWcQrZ89gC27Wo
+7XAuuiPuDbpJFCurhruOSYMmOuHF28/za2943Co2aUDVyITjfpV8ODMwFAm7PuiK
+TmIKRftshFMleTkGz3xTC9wDM1lXLydget2T+243zpJpnzokcaUO3IuQopwjapwG
+rFNJ29dE/O4cmj+lA7LEU0h0XLykajfmRDgSDECTl/Yl4Kt6I3/0S8nTg11bK2u+
+NDTQ0b5ACEuAc/q/OL42RUg4E0IUqbH6KqBrB79mndoYGXKE2gxWRB8NGwc/+Inl
+EgLJe9oDLxBOIonDZ/YZCWaW8zrmtRyZY0JmwdELOUDraMb0/XDZK5nG/SqSn1zr
+cxEJY6k6/gxETXubJsAFJsvzeYoutiv4cHFWZaI7NZoB3V3Nbs+Ns6adRmMKOWMR
+ziPS3j5jvvKg8zdTH+hkG2gXpljKCtKSPx6u3o1cSPDhdQjo0ffVr1KRyxfCstzv
+CWaIgwscT6fcSpRKkOxL9aRDy+C1zoAAm71Cp0xiztAVE3OmMmtxfxWYQiWL6/Qy
+/C5qXttpX+Mizd7123LxKAq2+PUUuhnWACbxeGOiENaW8Q5GutA=
+=VTs2
 -----END PGP SIGNATURE-----
