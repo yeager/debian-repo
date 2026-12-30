@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Tue, 29 Dec 2026 21:22:32 +0000
+Date: Wed, 30 Dec 2026 01:59:54 +0000
 MD5Sum:
  908ff06f014bf09ec081a015fea7adf8 111930 main/binary-amd64/Packages
  9a64a05dd63dd3da202a2486d2ccaf5d 30323 main/binary-amd64/Packages.gz
@@ -56,17 +56,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAms0JJgACgkQ17Re0nue
-u2OMqRAAtyizIAawBWuQNcSJlE3CiYmXIjYRQ3N/RJ7FsxTm5fiV4M3JwCsewrdf
-PvxBsf9Wyv9Kr9n3OFIcAyffZLozqN+LkTY/s/ecfsHpBg65ajB0LV8GC3HxltWI
-x0mar1g3WVHZW99jEbhn8qVsQ2BP5Hi2PqX8vCZkQaxfIhEi9AtMTYy9T/5QJKYG
-dvZOEfC6fsWQb7yEygvC+G9/ubR3C5X3Jqqe95qpiJ4bqprTu7tKuSLcNmAZFLb/
-aFy6MNtIgSaresY3+vJVxr24h51DybrJwoXKYSEvMqsp2+kTVG72rFqC0ff0LRKU
-F5yj/wfAUzQAbzm7szj9xwTIyWbnFiD4rOVoQbaxK1va+KQXnb++qBVyFvwJLMI0
-Bu1aJ6v54l/MX2JjQngJg/AX/hIoKkB26+PDHl95ytyC8Oki6PyTuVn3g5p6aKw/
-W2xUVleihYvRMokfVH6gt83L2tf0GfaKqy/2GEautZxzbVfOBP3NCRPr2jGAm6Lu
-BHa7rEwOGjHJK9KvGRBR4Y7AureTAqBhuTqUT9SdNjCt6vutXXi2SBJxcCwjp2o5
-4rdANF8FxmJHIvcV46TJUtAXqiJ6nwH3Kf+WnOFX62iPKz9AoQQQT4aObAARFngp
-eqbWEd4ik5zVSegBV94h/xCKj5l7m9yzxPRqljGD7YaK87uVUKg=
-=4qgu
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAms0ZZsACgkQ17Re0nue
+u2MW5xAAhaP8DDFqgUmPpWywIgHmpUOKZcMFSc8NIG98vYO6eezbAGbeACZoyQj5
++b1Meh1dIVA2NvLFQdbM8BJj/SGmzuEAvb6WCMcwbqwy0GrpdIsAoIRnA+glZ7qP
+MSbjV0xQC1+Mr7epZykNXVj7Z+tf/LINwnZ/LxUtQj7fbEoZPvkQTGJ3pGQtWz30
+gz3YwPKb6O9OmG/okBlfUN2EL2x+Rn90fTnFEMP3cpDVPQ2eN4nmrX7CmfzynSyk
+KHuRBXLuSRzPCX9mSNxgz5ttbpBoVslCJjNwSdaFrOEVaHokres1F6ZRLVDZyZSf
+1XQoaGoVccbCo0P+usONLfJ0uFNyLLB54/AAcOwr5TbOEsKQ1uy5m8UiGuM8eyt/
+Czs3SCuizMUXtZu4NtO6UuTc+vartQup/nDXbzq5JpWYrwIaiYDdcvbB8wDwMi9+
+H2r2qy6p+03fyV5Bp5dLHlaT//eMaYyBL7dnVHKaNRz8gwyStenjcd2iPBuEs7NR
+Ap/L/hajOej8MtGNJgvhQgR00mtHxndMY+47zQrKm/73X+Cl5NR3orhtYUM+Hdl2
+q9EXYD1nokAKiTib0fvnP2rzG47+RA7eYBiybAk439Sm4excSNsO7ax8ucs3KDL4
+wLWm6IA9mzesGlXmRdBXC5HzzFJ8S3tz90ZnMFIHe+U72IYyHaE=
+=/h/1
 -----END PGP SIGNATURE-----
