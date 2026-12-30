@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Wed, 30 Dec 2026 01:59:54 +0000
+Date: Wed, 30 Dec 2026 09:35:17 +0000
 MD5Sum:
  908ff06f014bf09ec081a015fea7adf8 111930 main/binary-amd64/Packages
  9a64a05dd63dd3da202a2486d2ccaf5d 30323 main/binary-amd64/Packages.gz
@@ -56,17 +56,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAms0ZZsACgkQ17Re0nue
-u2MW5xAAhaP8DDFqgUmPpWywIgHmpUOKZcMFSc8NIG98vYO6eezbAGbeACZoyQj5
-+b1Meh1dIVA2NvLFQdbM8BJj/SGmzuEAvb6WCMcwbqwy0GrpdIsAoIRnA+glZ7qP
-MSbjV0xQC1+Mr7epZykNXVj7Z+tf/LINwnZ/LxUtQj7fbEoZPvkQTGJ3pGQtWz30
-gz3YwPKb6O9OmG/okBlfUN2EL2x+Rn90fTnFEMP3cpDVPQ2eN4nmrX7CmfzynSyk
-KHuRBXLuSRzPCX9mSNxgz5ttbpBoVslCJjNwSdaFrOEVaHokres1F6ZRLVDZyZSf
-1XQoaGoVccbCo0P+usONLfJ0uFNyLLB54/AAcOwr5TbOEsKQ1uy5m8UiGuM8eyt/
-Czs3SCuizMUXtZu4NtO6UuTc+vartQup/nDXbzq5JpWYrwIaiYDdcvbB8wDwMi9+
-H2r2qy6p+03fyV5Bp5dLHlaT//eMaYyBL7dnVHKaNRz8gwyStenjcd2iPBuEs7NR
-Ap/L/hajOej8MtGNJgvhQgR00mtHxndMY+47zQrKm/73X+Cl5NR3orhtYUM+Hdl2
-q9EXYD1nokAKiTib0fvnP2rzG47+RA7eYBiybAk439Sm4excSNsO7ax8ucs3KDL4
-wLWm6IA9mzesGlXmRdBXC5HzzFJ8S3tz90ZnMFIHe+U72IYyHaE=
-=/h/1
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAms00FUACgkQ17Re0nue
+u2NRtA//ad6CBplZyV23JDAYVEGKsIlTZho29m21Xd8/Ph8wVVCtOr0sVHttkA9s
+FJXfRCR3SuUQyOLcd8/YhaYeZ6lPRQfJV4c80s3RQoaRGr3AMqls7FE10U+Ene6c
+iKGxSFNwHmKUx/kEb+7t7vslEM0wVsz+gyCK1ey2D2kA9ScknysiPD9aqc64i0wD
+oCWtssGIvMbzBatCSlDZgDIqWw32M0UwpJSKPnfnioGv4sWx6RWVpFXu0/kMMPRQ
+B+rsYzZ4MxF8FqO+vNzEko15a82A03JLmcLwGSqa6wxU+Kn/vu4CTHcavRGQ7uKA
+bHIzAgRxjrdLA0TC/n2Y2UQ+eij9NmALh1cQfxPCZp1U26ILQGeF2yl1XBYoKJxq
++xCzUoko+38oQoc5DFst+tGi//b39CllvGHQRriWW8kqPQHT2bD5NEoLtrFp2i0e
+4lX3qQoxBnP++9T5vKtKg9Eds4O2cuFuKEO1pVOU2ew8KzBj5dKk09XrCM/NI2dK
+WTjKOzAjQ6fhWCcsGSjnb7e7ReLd+z53b3Wvty7yJNVDbEEKyBqn4CoohZSpTqfA
+anZLYwK+bkQJXWbHdvb9Bx9kxIZxNF6aiFOkT2C19v51k/DM5iIoJoAW4A3kDlW7
+gqTHM8aeaC3enjkYirglUzKSCz33uJtpaMW2PymchZHuPEr6dxk=
+=V9SU
 -----END PGP SIGNATURE-----
