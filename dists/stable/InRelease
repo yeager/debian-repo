@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Thu, 31 Dec 2026 06:52:47 +0000
+Date: Thu, 31 Dec 2026 15:30:25 +0000
 MD5Sum:
  908ff06f014bf09ec081a015fea7adf8 111930 main/binary-amd64/Packages
  9a64a05dd63dd3da202a2486d2ccaf5d 30323 main/binary-amd64/Packages.gz
@@ -56,17 +56,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAms1+78ACgkQ17Re0nue
-u2OjFBAAiQOoJq+E167hP9k1g5uakGrdzk3cnbLpUQVhu8nFOgUZilxIypcIXtwe
-8JsDx1FXmwEBCgVmOEliMunP6Wq7hmsOcV7Cc/b3NujPu24nHScpa1LIZm02QwwI
-7UtFtpT92Tdm4FjUbPQ8dR7HgSy3bcywOT0dIrX3rTEvne8y7fte59KU4RIvxGq2
-MJ6zf11S8rwf/BpUtB5n2O0BNjrDjAx7Pu4Ph77Sx8jReT7eXVqIKxcnGciRQqYl
-39E6HU4qdmrW8kZBZa31sKLhgARacQ75lXsmymJwyDdqnn6uxrbavHovpZ/+z6Ao
-yP/G6TfakAmVRN0erOS/+t/1td6nO5DUVqKiG1bfZ5ZKAuCcVUDwCGcJvprRtoKs
-nYN6PGSckPc8FYrCFmuLE+MhtuNin5XD+QMRwGnwsqBU4Twm1Vx/3hzTVGgM5CQv
-Y6Ce1oxFvS9lMJWHutP+CRNOObjsJyArnUNDxBxHDmrwkAWWzdlY/1YHM+gYeIhH
-now9v5D/zl1hyU6qjZ6ssMZbhDNfYJXZTJFqBlT+R37rDoRbKTbArkNXL3CfEnML
-0ZF3nnpUCmLhLdivKfIR5iZqAXKCq9V3MLQt2C3kEUJvFEtNTsYHc3pLPXz/w44D
-uSkut8WL/PNO9FliECdqICsCVn8uBwpuOADL5J26cYHUelwJkfU=
-=qD6s
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAms2dRIACgkQ17Re0nue
+u2MRCA/+M5rdElPTiSEZu5/6mnSVQbcu15l/0cEW6JrPY8NP+HRKW37NTPVsaGve
+kyn0WBS28BGXe1zFpcdyHUQwkTCQ4AXmzqkippGWD9nfKp1XSSQ0UOoqXPfuiOMf
+yeCawYf+mCDkiRWl2uiIbXRXbdWvPbUC45usqyxcc5xrVwPQNAt7aQwoMhiC19OH
+ux+L5UHG12DqTQ3ZGPvk80ScM6lU1UIL/u+ywXTmc7f0zLHgL3JiKfEMuVN0Qu2r
+IFDRbhsEsFkxALTD0hu44JjYLhcAPQcckMwCqV57nwFf0YczoQ8DvoURqAo1h9Ic
+O1/OBX0zfAZDweqY+Z4VmaICKAn9OZGuOWCqA2/R3vk5A+y3RonJfyjfgZ5m6nYb
+61hRU1mLmF8l9kk0d9/4iBtxHJRC6uOezMKxSIY/Jz6Yh+HtCzJPfQNUl8B4sdnD
+i5uuSbhXxPWxcUd+LFvL2IUJPaAbuEO11W5+lzt+U/bArNAbiqDRgzKmAzAChiiJ
+7GdQfqzAjFAXbd7RmA5h1u6dYXnsEH73ox9ATrgbjCU3t5WnLs/tvTlVQ1NWw4M+
+oUyjIuypEor34Gh+US2R/YfYViOOWBguynXpmdSVrueYWyj9SrJwDEyx0GzJcIlI
+BztlMrhKcXqaF6ZTaImIaSqzzkclZL0Brf4HtjKC8tE70fxxQFU=
+=4ZrA
 -----END PGP SIGNATURE-----
