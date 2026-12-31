@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Wed, 30 Dec 2026 23:48:05 +0000
+Date: Thu, 31 Dec 2026 06:52:47 +0000
 MD5Sum:
  908ff06f014bf09ec081a015fea7adf8 111930 main/binary-amd64/Packages
  9a64a05dd63dd3da202a2486d2ccaf5d 30323 main/binary-amd64/Packages.gz
@@ -56,17 +56,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAms1mDUACgkQ17Re0nue
-u2O1HhAAq5yaf7luNsYpLljNaXSqsBVYKmEi8rIudVeZnH3x6o8E8UNJ9MwpLtmn
-TmdxiLH1nwHNH/HDA/rloWn7sPxSI2xQEDR0Kzz6A55/ND5IJhB5hIksvaoUDgP9
-pGUkd2yVezsXQwriMgAFkOLFkWzfYifJom3gRmOrC4O0S9pUseRCkqGPMNhTFwEO
-+QPFkNnc0bJ/yeVWLLtMezjwlVf54acNaGvlXaulz0evd3pB3tEzFUTc3F6+N7Jm
-WG3SxhfyG5Z39rNO7XXE81bs6nIcHcTC0K9tPos1bh/WEfoRJV9n7lALw7Dastbr
-TZ4jLJvAGOeXb7E/IXENgyaGzQLCqCISOYlxmn8dZIFEV8YP7uPhMIPAAY1B5VNL
-rc3OVjOrIAmd5H+NhHRM7IGXlsP7vx3Exj1Ru0gRJ+dn3KOONf/INHyXKUcn1t8K
-RzvlFXsq9ZK31q+mqtm1as+xyfTkAwULzSNqdYbVglTJ6wsM0mCw/p17o8bnMI++
-i3iJJniGBrHuHqTAe1z1F1AAPdTlNYbhz1za7ct3M+WS1qbPAKgd1/BGfhXxgcJZ
-HexovondhEBYz7gYGOm6M+zr5kgwoHUqJbcVHlxcJF4lQ7SrpSsjVkzjw41mD6pL
-uuqF4BwddwKiS4v7g5HMKQUbuxms4uIwYWaleHjxMHCe49rPcaU=
-=a7sY
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAms1+78ACgkQ17Re0nue
+u2OjFBAAiQOoJq+E167hP9k1g5uakGrdzk3cnbLpUQVhu8nFOgUZilxIypcIXtwe
+8JsDx1FXmwEBCgVmOEliMunP6Wq7hmsOcV7Cc/b3NujPu24nHScpa1LIZm02QwwI
+7UtFtpT92Tdm4FjUbPQ8dR7HgSy3bcywOT0dIrX3rTEvne8y7fte59KU4RIvxGq2
+MJ6zf11S8rwf/BpUtB5n2O0BNjrDjAx7Pu4Ph77Sx8jReT7eXVqIKxcnGciRQqYl
+39E6HU4qdmrW8kZBZa31sKLhgARacQ75lXsmymJwyDdqnn6uxrbavHovpZ/+z6Ao
+yP/G6TfakAmVRN0erOS/+t/1td6nO5DUVqKiG1bfZ5ZKAuCcVUDwCGcJvprRtoKs
+nYN6PGSckPc8FYrCFmuLE+MhtuNin5XD+QMRwGnwsqBU4Twm1Vx/3hzTVGgM5CQv
+Y6Ce1oxFvS9lMJWHutP+CRNOObjsJyArnUNDxBxHDmrwkAWWzdlY/1YHM+gYeIhH
+now9v5D/zl1hyU6qjZ6ssMZbhDNfYJXZTJFqBlT+R37rDoRbKTbArkNXL3CfEnML
+0ZF3nnpUCmLhLdivKfIR5iZqAXKCq9V3MLQt2C3kEUJvFEtNTsYHc3pLPXz/w44D
+uSkut8WL/PNO9FliECdqICsCVn8uBwpuOADL5J26cYHUelwJkfU=
+=qD6s
 -----END PGP SIGNATURE-----
