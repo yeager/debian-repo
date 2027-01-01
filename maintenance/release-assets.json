@@ -694,5 +694,13 @@
     "size": 16888,
     "url": "https://github.com/yeager/l10n-conv/releases/download/v1.0.11/l10n-conv_1.0.11-2_all.deb",
     "sha256": "32b059e3ddbef7c2a0d4b4bc62e8ddfb1002dbf52fa428770e592eb71f45d270"
+  },
+  {
+    "repo": "yeager/svlang",
+    "tag": "v0.3.7",
+    "name": "svlang_0.3.7-2_all.deb",
+    "size": 1127122,
+    "url": "https://github.com/yeager/svlang/releases/download/v0.3.7/svlang_0.3.7-2_all.deb",
+    "sha256": "5173b78f95ae2e5ab741ec294dd31cb42a823a95889dc903d7122291b0a1a4d5"
   }
 ]
