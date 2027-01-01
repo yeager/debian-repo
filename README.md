@@ -256,7 +256,7 @@ Package mirror links point to the packaged file when no public source repository
 | `speech-provider-piper` | `0.1.0-1` | `amd64` | Piper Speech Provider for GNOME Spiel | [yeager/speech-provider-piper](https://github.com/yeager/speech-provider-piper) |
 | `stegvisaren` | `0.1.0-1` | `all` | Break down tasks into visual steps for children with ADHD/autism | [yeager/stegvisaren](https://github.com/yeager/stegvisaren) |
 | `storymaker` | `0.2.0-1` | `all` | Create interactive stories with pictograms | [yeager/StoryMaker](https://github.com/yeager/StoryMaker) |
-| `svlang` | `0.3.7-2` | `all` | Check Swedish spelling, grammar and style | [yeager/svlang](https://github.com/yeager/svlang) |
+| `svlang` | `0.3.8-1` | `all` | Check Swedish spelling, grammar and style | [yeager/svlang](https://github.com/yeager/svlang) |
 | `swedish-foss-terminology` | `20261229-1` | `all` | Swedish terminology for free and open source software | [yeager/swedish-foss-terminology](https://github.com/yeager/swedish-foss-terminology) |
 | `swedish-tm` | `20261217-2` | `all` | English to Swedish translation memories for free software | [yeager/swedish-tm](https://github.com/yeager/swedish-tm) |
 | `sysinfo-gtk` | `0.1.3` | `all` | GTK4/Adwaita system information and benchmark tool | [yeager/sysinfo-gtk](https://github.com/yeager/sysinfo-gtk) |

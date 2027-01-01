@@ -665,11 +665,11 @@
   },
   {
     "repo": "yeager/svlang",
-    "tag": "v0.3.7",
-    "name": "svlang_0.3.7-2_all.deb",
-    "size": 1127122,
-    "url": "https://github.com/yeager/svlang/releases/download/v0.3.7/svlang_0.3.7-2_all.deb",
-    "sha256": "5173b78f95ae2e5ab741ec294dd31cb42a823a95889dc903d7122291b0a1a4d5"
+    "tag": "v0.3.8",
+    "name": "svlang_0.3.8-1_all.deb",
+    "size": 1127894,
+    "url": "https://github.com/yeager/svlang/releases/download/v0.3.8/svlang_0.3.8-1_all.deb",
+    "sha256": "4fbf23aac68ee847792fdbeed31965a05e5f55d3f4542918dc8a892c874bea85"
   },
   {
     "repo": "yeager/hunspell-sv",
