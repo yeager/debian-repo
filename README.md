@@ -178,7 +178,7 @@ Package mirror links point to the packaged file when no public source repository
 | `klocklararen` | `0.1.0-1` | `all` | Learn to read the clock for children with IF | [yeager/klocklararen](https://github.com/yeager/klocklararen) |
 | `l10n-conv` | `1.0.11-2` | `all` | Convert, validate and compile localization files | [yeager/l10n-conv](https://github.com/yeager/l10n-conv) |
 | `l10n-glossary` | `0.2.11-1` | `all` | Glossary editor for localization — manage term lists, flag inconsistencies | [yeager/l10n-glossary](https://github.com/yeager/l10n-glossary) |
-| `l10n-lint` | `1.23.38-1` | `all` | Linter for localization files (.po, .ts, .xlf/.xliff, .json, .arb, .toml, .resx) | [yeager/l10n-lint](https://github.com/yeager/l10n-lint) |
+| `l10n-lint` | `1.23.39-1` | `all` | Linter for localization files (.po, .ts, .xlf/.xliff, .json, .arb, .toml, .resx) | [yeager/l10n-lint](https://github.com/yeager/l10n-lint) |
 | `l10n-preview` | `0.2.8-1` | `all` | Preview PO/TS translations in simulated UI elements | [yeager/l10n-preview](https://github.com/yeager/l10n-preview) |
 | `langpack-inspector` | `0.2.10-1` | `all` | GTK4/Adwaita app to inspect Ubuntu language packs and find missing translations | [yeager/langpack-inspector](https://github.com/yeager/langpack-inspector) |
 | `levande-screensaver` | `0.1.0` | `all` | Animated screensavers for GNOME | [yeager/levande-screensaver](https://github.com/yeager/levande-screensaver) |

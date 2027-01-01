@@ -1105,16 +1105,19 @@ Description: Glossary editor for localization — manage term lists, flag incons
  Desktop application with its own scalable icon and launcher assets.
 
 Package: l10n-lint
-Version: 1.23.38-1
+Version: 1.23.39-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
 Depends: python3 (>= 3.9), python3-tomli
 Recommends: python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1
-Filename: pool/main/l/l10n-lint/l10n-lint_1.23.38-1_all.deb
-Size: 132504
-MD5sum: e0fd244b33b9c2f88717e2e0456dfd32
-SHA1: 610f307330a06ec90b9d87d28d2333c1907bc9d8
-SHA256: 765e679339276521f1a01ace1a59893f518c74924e91ea63af6135ca0755b0e5
+Breaks: python3-l10n-lint (<< 1.23.39~)
+Replaces: python3-l10n-lint (<< 1.23.39~)
+Provides: python3-l10n-lint (= 1.23.39-1)
+Filename: pool/main/l/l10n-lint/l10n-lint_1.23.39-1_all.deb
+Size: 132536
+MD5sum: 714991334c11b734792dcc1db5214839
+SHA1: 3bd727c3e8cbb96011f44ceeb17de74455791638
+SHA256: 2bf8fdd095c1714980312fb8b51a88acacfc09f671dcc2b149c1c7fa6ddc1563
 Section: devel
 Priority: optional
 Homepage: https://github.com/yeager/l10n-lint

@@ -657,11 +657,11 @@
   },
   {
     "repo": "yeager/l10n-lint",
-    "tag": "v1.23.38",
-    "name": "l10n-lint_1.23.38-1_all.deb",
-    "size": 132504,
-    "url": "https://github.com/yeager/l10n-lint/releases/download/v1.23.38/l10n-lint_1.23.38-1_all.deb",
-    "sha256": "765e679339276521f1a01ace1a59893f518c74924e91ea63af6135ca0755b0e5"
+    "tag": "v1.23.39",
+    "name": "l10n-lint_1.23.39-1_all.deb",
+    "size": 132536,
+    "url": "https://github.com/yeager/l10n-lint/releases/download/v1.23.39/l10n-lint_1.23.39-1_all.deb",
+    "sha256": "2bf8fdd095c1714980312fb8b51a88acacfc09f671dcc2b149c1c7fa6ddc1563"
   },
   {
     "repo": "yeager/svlang",
