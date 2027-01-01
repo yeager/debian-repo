@@ -2353,21 +2353,24 @@ Priority: optional
 Description: StoryMaker - Interactive stories for children with Piper TTS
 
 Package: svlang
-Version: 0.3.7-1
+Version: 0.3.7-2
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Depends: python3 (>= 3.10)
-Filename: pool/main/s/svlang/svlang_0.3.7-1_all.deb
-Size: 1127946
-MD5sum: f008ddb001ee9ee27d3996adf794dabd
-SHA1: e0cac6565f986bfce30242de2cde70c9a37a571f
-SHA256: 3e6f7e8612ee37c5cebf697fcacbff96a49f041fe3a89604fac5b013a69f02fa
+Depends: python3 (>= 3.10), python3-fluent-syntax (>= 0.19)
+Breaks: python3-svlang (<< 0.3.6)
+Replaces: python3-svlang (<< 0.3.6)
+Provides: python3-svlang (= 0.3.7-2)
+Filename: pool/main/s/svlang/svlang_0.3.7-2_all.deb
+Size: 1127122
+MD5sum: 55d84a299e407af07f33b6dac2f31902
+SHA1: e64b826ffa0fdde56ead1ceb56ad8b091c363073
+SHA256: 5173b78f95ae2e5ab741ec294dd31cb42a823a95889dc903d7122291b0a1a4d5
 Section: text
 Priority: optional
 Homepage: https://github.com/yeager/svlang
 Description: Swedish NLP toolkit for translators
  svlang checks Swedish text for svengelska, consistency issues,
- compound word errors, and readability (LIX score).
+ compound word errors, and readability.
 
 Package: swedish-foss-terminology
 Version: 20261229-1
