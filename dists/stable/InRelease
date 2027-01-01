@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Fri, 01 Jan 2027 06:39:47 +0000
+Date: Fri, 01 Jan 2027 11:28:21 +0000
 MD5Sum:
  aa0dcb0578970bf52a83abe5a383e443 112182 main/binary-amd64/Packages
  0c08440ab62229e0fa2d19c98b20e7c1 30372 main/binary-amd64/Packages.gz
@@ -56,17 +56,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAms3SjMACgkQ17Re0nue
-u2MCQBAAsn6IFXiNe/5ziOfmUdiyVhRBcUAwl1AaKnpOJV0nMSoHmVpW4egZtpLP
-x7A4MNB6tlocog5Jc81/5HkfQ/+HLFbNlh/DkfhYdpFEmlgKXoJcg9vIs3yV7AMg
-pfB9cHl7LL9xwSO2sc9VViXRR8XCE7eNorAFdePSQApEAFEWUwvpuhwayz5GseUT
-vPuVcFc6Fdp4Yui3zcm8q7vATY6Y1JyowOfGP3wiYyMl43uhcm1sYYUwyfDcdlq2
-xYfl9/eeNX4CGUWHY/+b4zXgLW80m7cirnfVYyCPjQIv1Lv9OF3AGJKyx//AXalZ
-JNypHYfC5/3INtefZDwz4o3mLvgXWT+3kWtV0aZEpBr2ORnbnbmW9LwYBFzcQOxn
-3TBJOLHigMgAaCNKHrJwYkKSS8qRSrkO08rLrV8K0djFLUiQCiVJgv+3oCmw8luc
-tesaGcVG+ieLpIb/zVCLNJK6VeHKriq/zpPtLh76ah+KHmcR5mZ/YW1366mbULfb
-FRExQNN3UpJIyk8qd9GvnmA5iTfhP3vyJtKm0ZMYk8x0GBbN3uvi1AzoLogPmjBh
-YZ3KQu4n6kFgLU5CSilJCGU1SNQ38yq7LXNiyxaSMZhq6AJB14AlMm0eQAqGdQab
-NKcNvycbBYQtaRzDwy+UsyDByi5yYfpfK4XczylCf2vme+9BV34=
-=po7x
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAms3jdYACgkQ17Re0nue
+u2N4mxAAyDlmHGRbib5DM7tO0GB7OO3eIv5O6/O8z0+japLI3IlhC2k5hakWQY9n
+Q0IRridUFv57VZCCP4zYenxWzPfhZAfaw4rRdK/4czJNUBIF6Nrv9398W6cyDbK5
+ShVGIah7cU5IF5itfbvFrYt8qR6Y7N7h4eSxXgTZeqMdsEGnkivP1buLaRSypLFA
+Z9s/FP6QQQ5MEsMqNSX31SVcErd3zZ3WC8EjFoQROZRgPS8Do4emNT22LnQwcQV+
+9+CA+tFk2Jq9ek1xxONKoazQIiE0bftiXzYpsjxFkGsXoZeiU4KljeQPFDAlb1KK
+sPxRj5fHXWHWxXf0mwTMtsthLq0dMwxVAt5ia35/He7dUvIxuOmlntdhpAo/lC5W
+rKZ6VkJavugn1LqL2UBNQwb9CUTL4knCfhZE01U4ebJIgLySuEzrLcKB/gOKSRjd
+8JcF63jKzw8dDgbM0YQid0gJWt1fWkqaGSnY2gjqN397bsj1gdYx6RNZ8f06VWod
+jyOJtLZZO5S2aUv+9+2TvJtiujfFBPCOv0EH/oSxo2GNj9Z3GaNeeA3rr4DRotPP
+HKf2KgBd+BEcfNiRqde/+jkgSBU1yfQzxhjK2JtvIexA4clv2TLKtmZlby5HJHA7
+43kG9TMHGqHClONiT9uxcig/FuL6K0ZW3WznyMd56D0H5XqqKw8=
+=StdB
 -----END PGP SIGNATURE-----
