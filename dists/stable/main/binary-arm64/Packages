@@ -2207,16 +2207,16 @@ Description: SensorySafe - GTK4 accessibility application
  SensorySafe is a GTK4 application designed for accessibility.
 
 Package: signal-lantern
-Version: 0.1.0-1
+Version: 0.1.1-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Installed-Size: 117
+Installed-Size: 150
 Depends: gir1.2-adw-1, gir1.2-gtk-4.0, iproute2, iputils-ping, network-manager, python3-gi, python3-gi-cairo
-Filename: pool/main/s/signal-lantern/signal-lantern_0.1.0-1_all.deb
-Size: 22444
-MD5sum: fa3409951e761e336710aa5ffcbdbe82
-SHA1: 0f621b0973f134447ea8f0e35a0d988ebcfe9dba
-SHA256: c07ced80e94cd521673fdf7d65c79f132696629ec3b38d098e1a365b3b2e370e
+Filename: pool/main/s/signal-lantern/signal-lantern_0.1.1-1_all.deb
+Size: 29860
+MD5sum: a88eeeb2f96d5499e0cecce2aec8b8d5
+SHA1: c151504d9f6e22a4d0e4cc7693bedb3b8c2f444f
+SHA256: 815fb3f6dda692affc0ce70087a595e31b76fd7c0c0deea4eff521d404f21b25
 Section: utils
 Priority: optional
 Homepage: https://github.com/yeager/signal-lantern

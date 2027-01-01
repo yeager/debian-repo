@@ -167,7 +167,7 @@ Package mirror links point to the packaged file when no public source repository
 | `gnomojo` | `1.0.12` | `all` | GNOME camera studio with live effects, scene backgrounds and virtual camera output | [yeager/gnomojo](https://github.com/yeager/gnomojo) |
 | `grammarbuddy` | `0.1.0-1` | `all` | Practice Swedish grammar with explained corrections | [yeager/GrammarBuddy](https://github.com/yeager/GrammarBuddy) |
 | `ha-l10n` | `0.2.5` | `all` | Home Assistant translation status dashboard | [yeager/ha-l10n](https://github.com/yeager/ha-l10n) |
-| `harbortown` | `0.3.12+apt1` | `amd64` | Harbor Town Rollabout driving game | [yeager/harbortownrollabout](https://github.com/yeager/harbortownrollabout) |
+| `harbortown` | `0.3.13+apt1` | `amd64` | Harbor Town Rollabout driving game | [yeager/harbortownrollabout](https://github.com/yeager/harbortownrollabout) |
 | `hardware` | `0.2.2-1` | `all` | GNOME app for hardware and driver inventory | [yeager/hardware](https://github.com/yeager/hardware) |
 | `homehelper` | `0.1.0-1` | `all` | Visual instructions for household tasks | [yeager/HomeHelper](https://github.com/yeager/HomeHelper) |
 | `hunspell-sv` | `3:2026.12.29-1` | `all` | Swedish spelling dictionary for Hunspell | [yeager/hunspell-sv](https://github.com/yeager/hunspell-sv) |
@@ -246,7 +246,7 @@ Package mirror links point to the packaged file when no public source repository
 | `samtalsstod` | `0.1.0-1` | `all` | Visual conversation support cards for children with autism | [yeager/samtalsstod](https://github.com/yeager/samtalsstod) |
 | `scummvm-gtk` | `0.2.3` | `all` | GTK4/Adwaita frontend for ScummVM | [yeager/scummvm-gtk](https://github.com/yeager/scummvm-gtk) |
 | `sensorysafe` | `0.1.0-1` | `all` | Map places with high levels of noise, light or crowding | [yeager/SensorySafe](https://github.com/yeager/SensorySafe) |
-| `signal-lantern` | `0.1.0-1` | `all` | GTK 4 system health helper for common Linux desktop problems | [yeager/signal-lantern](https://github.com/yeager/signal-lantern) |
+| `signal-lantern` | `0.1.1-1` | `all` | GTK 4 system health helper for common Linux desktop problems | [yeager/signal-lantern](https://github.com/yeager/signal-lantern) |
 | `signbridge` | `0.1.0-1` | `all` | Camera-based sign recognition and text display | [yeager/SignBridge](https://github.com/yeager/SignBridge) |
 | `simplemail` | `0.1.0-1` | `all` | Email client with pictograms and text-to-speech | [yeager/SimpleMail](https://github.com/yeager/SimpleMail) |
 | `skoldagen` | `1.0.0-1` | `all` | School Day Builder - Visual schedule builder | [yeager/skoldagen](https://github.com/yeager/skoldagen) |
