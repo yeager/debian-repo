@@ -1,13 +1,5 @@
 [
   {
-    "repo": "yeager/OpenCaptive",
-    "tag": "v1.1.127",
-    "name": "opencaptive_1.1.127_amd64.deb",
-    "size": 5494492,
-    "url": "https://github.com/yeager/OpenCaptive/releases/download/v1.1.127/opencaptive_1.1.127_amd64.deb",
-    "sha256": "95762869167763113a483f8fbc1cc55eea3d528a8b90d1e0a7de626a83b7af32"
-  },
-  {
     "repo": "yeager/anpr-viewer",
     "tag": "v0.4.1",
     "name": "anpr-viewer_0.4.1-1_all.deb",
@@ -256,6 +248,14 @@
     "sha256": "2f5fd2464abaf62d3f81bbbce7c8d719fdb1629da7b92105c19ef5638253bca5"
   },
   {
+    "repo": "yeager/hunspell-sv",
+    "tag": "v2026.12.29",
+    "name": "hunspell-sv_2026.12.29-1_all.deb",
+    "size": 1332722,
+    "url": "https://github.com/yeager/hunspell-sv/releases/download/v2026.12.29/hunspell-sv_2026.12.29-1_all.deb",
+    "sha256": "fbc99ed6d2c035f7d270efb4ba6a3e47be5480e4619080d7ea67c84833126657"
+  },
+  {
     "repo": "yeager/iphone-import",
     "tag": "v0.1.1",
     "name": "iphone-import_0.1.1_all.deb",
@@ -272,12 +272,28 @@
     "sha256": "814f844763f5fb41b8b2cf62c03129c23b48d0c46f56b4fe241752bf2f75198b"
   },
   {
+    "repo": "yeager/l10n-conv",
+    "tag": "v1.0.11",
+    "name": "l10n-conv_1.0.11-2_all.deb",
+    "size": 16888,
+    "url": "https://github.com/yeager/l10n-conv/releases/download/v1.0.11/l10n-conv_1.0.11-2_all.deb",
+    "sha256": "32b059e3ddbef7c2a0d4b4bc62e8ddfb1002dbf52fa428770e592eb71f45d270"
+  },
+  {
     "repo": "yeager/l10n-glossary",
     "tag": "v0.2.11",
     "name": "l10n-glossary_0.2.11-1_all.deb",
     "size": 28846,
     "url": "https://github.com/yeager/l10n-glossary/releases/download/v0.2.11/l10n-glossary_0.2.11-1_all.deb",
     "sha256": "3cdeacc2d4d29b6be39aabef53ad32053e8dbe85fff983981b6792b6b426fd3d"
+  },
+  {
+    "repo": "yeager/l10n-lint",
+    "tag": "v1.23.39",
+    "name": "l10n-lint_1.23.39-1_all.deb",
+    "size": 132536,
+    "url": "https://github.com/yeager/l10n-lint/releases/download/v1.23.39/l10n-lint_1.23.39-1_all.deb",
+    "sha256": "2bf8fdd095c1714980312fb8b51a88acacfc09f671dcc2b149c1c7fa6ddc1563"
   },
   {
     "repo": "yeager/l10n-preview",
@@ -432,6 +448,14 @@
     "sha256": "21c4fefa9ff8f6c6321c65b5bbc7dd3cce53aa50f4ef978d319593842d2cd997"
   },
   {
+    "repo": "yeager/OpenCaptive",
+    "tag": "v1.1.127",
+    "name": "opencaptive_1.1.127_amd64.deb",
+    "size": 5494492,
+    "url": "https://github.com/yeager/OpenCaptive/releases/download/v1.1.127/opencaptive_1.1.127_amd64.deb",
+    "sha256": "95762869167763113a483f8fbc1cc55eea3d528a8b90d1e0a7de626a83b7af32"
+  },
+  {
     "repo": "yeager/ordbyggaren",
     "tag": "v0.2.5",
     "name": "ordbyggaren_0.2.5-1_all.deb",
@@ -513,11 +537,11 @@
   },
   {
     "repo": "yeager/signal-lantern",
-    "tag": "v0.1.0",
-    "name": "signal-lantern_0.1.0-1_all.deb",
-    "size": 22444,
-    "url": "https://github.com/yeager/signal-lantern/releases/download/v0.1.0/signal-lantern_0.1.0-1_all.deb",
-    "sha256": "c07ced80e94cd521673fdf7d65c79f132696629ec3b38d098e1a365b3b2e370e"
+    "tag": "v0.1.1",
+    "name": "signal-lantern_0.1.1-1_all.deb",
+    "size": 29860,
+    "url": "https://github.com/yeager/signal-lantern/releases/download/v0.1.1/signal-lantern_0.1.1-1_all.deb",
+    "sha256": "815fb3f6dda692affc0ce70087a595e31b76fd7c0c0deea4eff521d404f21b25"
   },
   {
     "repo": "yeager/snap-l10n",
@@ -542,6 +566,22 @@
     "size": 16600,
     "url": "https://github.com/yeager/svlang/releases/download/v0.3.6/python3-fluent-syntax_0.19.0-1_all.deb",
     "sha256": "e918b6457448fc6dbd9075c07f412e120be66566387cdeaac391dfa12f607eb2"
+  },
+  {
+    "repo": "yeager/svlang",
+    "tag": "v0.3.8",
+    "name": "svlang_0.3.8-1_all.deb",
+    "size": 1127894,
+    "url": "https://github.com/yeager/svlang/releases/download/v0.3.8/svlang_0.3.8-1_all.deb",
+    "sha256": "4fbf23aac68ee847792fdbeed31965a05e5f55d3f4542918dc8a892c874bea85"
+  },
+  {
+    "repo": "yeager/swedish-foss-terminology",
+    "tag": "v1.1.7",
+    "name": "swedish-foss-terminology_20261229-1_all.deb",
+    "size": 28282516,
+    "url": "https://github.com/yeager/swedish-foss-terminology/releases/download/v1.1.7/swedish-foss-terminology_20261229-1_all.deb",
+    "sha256": "2beb760103ab229631f411b4b3ba1f298a4b33891eda87c4cc42afcec8e838c5"
   },
   {
     "repo": "yeager/swedish-tm",
@@ -654,45 +694,5 @@
     "size": 11868,
     "url": "https://github.com/yeager/zigbee-manager/releases/download/v0.1.5/zigbee-manager_0.1.5-1_all.deb",
     "sha256": "7deadfaea4032c852b2b9d0417c71c1bee3bec67060336dfb2e39d06010466f3"
-  },
-  {
-    "repo": "yeager/l10n-lint",
-    "tag": "v1.23.39",
-    "name": "l10n-lint_1.23.39-1_all.deb",
-    "size": 132536,
-    "url": "https://github.com/yeager/l10n-lint/releases/download/v1.23.39/l10n-lint_1.23.39-1_all.deb",
-    "sha256": "2bf8fdd095c1714980312fb8b51a88acacfc09f671dcc2b149c1c7fa6ddc1563"
-  },
-  {
-    "repo": "yeager/svlang",
-    "tag": "v0.3.8",
-    "name": "svlang_0.3.8-1_all.deb",
-    "size": 1127894,
-    "url": "https://github.com/yeager/svlang/releases/download/v0.3.8/svlang_0.3.8-1_all.deb",
-    "sha256": "4fbf23aac68ee847792fdbeed31965a05e5f55d3f4542918dc8a892c874bea85"
-  },
-  {
-    "repo": "yeager/hunspell-sv",
-    "tag": "v2026.12.29",
-    "name": "hunspell-sv_2026.12.29-1_all.deb",
-    "size": 1332722,
-    "url": "https://github.com/yeager/hunspell-sv/releases/download/v2026.12.29/hunspell-sv_2026.12.29-1_all.deb",
-    "sha256": "fbc99ed6d2c035f7d270efb4ba6a3e47be5480e4619080d7ea67c84833126657"
-  },
-  {
-    "repo": "yeager/swedish-foss-terminology",
-    "tag": "v1.1.7",
-    "name": "swedish-foss-terminology_20261229-1_all.deb",
-    "size": 28282516,
-    "url": "https://github.com/yeager/swedish-foss-terminology/releases/download/v1.1.7/swedish-foss-terminology_20261229-1_all.deb",
-    "sha256": "2beb760103ab229631f411b4b3ba1f298a4b33891eda87c4cc42afcec8e838c5"
-  },
-  {
-    "repo": "yeager/l10n-conv",
-    "tag": "v1.0.11",
-    "name": "l10n-conv_1.0.11-2_all.deb",
-    "size": 16888,
-    "url": "https://github.com/yeager/l10n-conv/releases/download/v1.0.11/l10n-conv_1.0.11-2_all.deb",
-    "sha256": "32b059e3ddbef7c2a0d4b4bc62e8ddfb1002dbf52fa428770e592eb71f45d270"
   }
 ]
