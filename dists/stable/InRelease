@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Fri, 01 Jan 2027 20:05:52 +0000
+Date: Sat, 02 Jan 2027 01:20:25 +0000
 MD5Sum:
  3f786d7335d664330a467141cee92cfe 112182 main/binary-amd64/Packages
  5675c93051c62521fe5ca5f342cbb9f5 30370 main/binary-amd64/Packages.gz
@@ -56,17 +56,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAms4ByAACgkQ17Re0nue
-u2OsRA//XtI6JV/1RgshVr9kJN8KBukG6ki7TbeJjVAM3i+KWGnOREBgasWjxMeD
-bqRtEIRRI0DjvTqJKQs9i9PbjQH2dseuBi1otImidXEeNuzUSxmv4tcSlyYycNei
-Am3b/7sHbl7oOB5v6nR7+rh68/74AGOcLq75yFzn83MZrl8pPlzrJGh1eFSbavOk
-T/zMDogy5WpuMLaDMkekMoH+qcIEPv0rygBGymc7UWecrUKDDPd3Uc/NBwSI5Ur3
-LwLE0jcdxBvmzJePx2xYfVnVLCN0hdU/eCMsLoaG/1TwwhNXHtoMZ9woZhMIkLwz
-JSz4cVilGtVPmREK8P0LIcrsboaL0XTVfPle8hg8vag8oUAhfH6s0BHyaOK6pCvz
-Clbmgr0TM1VK/giut5pKedw9FlGP0yq9hXD9Wek5C72QSYQrSy/9VUw9iQfmJw/p
-md/vdCbmY7+56jXfGLCBLKHuNdcM711ULbEkUiF5Z+R8NM7H9G7o3JO7szn4POWd
-oTnmswkYbHZg2RJFKn/RELALQopmh/DRpTIjylAvXZ0UjNycWz33UNbX45EEVhnm
-ancLe7rdZySnWVV51cYhw0KgMH3UPKXLZ5zojkjdC9uDdlzTANDPLxGSgSlUCfDt
-6x+zF6bWZ0fV2gD9gPyAVHRXkBb6nsRdJEYunufR8kyw1UQZMqM=
-=wvAm
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAms4UNkACgkQ17Re0nue
+u2Mj+w/9GjbWm1CQOzSMxImkOQ0o91WqzqMLbsXUdY/6ARK69uIvgvwAIeniOHts
+I45gjoP2vaTIRmB5/zz6uHsof9WVZo+z4PHIiDHTmnjUN5e3u+RNDXZ8uIumDmsE
+LNajykqAAcsKU8chojoa75aTCoTCjmbvsFyGn4n8R/QnJ3f5fxiG3B5I6HruOMW1
+fbqe3hgeq9wLPSt4HfM1lxL2d6CG4d5ggnqXx6RqbqgIERdtusxCgcEbNOd+r3+X
+zpih+2MsEtbhwl9uBHWvgXFKUCKwBYvBwM6QLZh2ezFjigWhfss7E51p5KNaE5Qb
+UGLJhbgmpfUb+ywxfOj0/uLhGEdoMlSdnCCMYxCcoTiNLPMgtxiR1u/HNC8JPucx
+1U7TPm3KVBbRyCjUEFAHB94Ygz9w7CLWA7IbPWvcFXv6F5S1abjhEFvKGczRFsLq
+bwyGD3AeVaB3On3X0roOS3H3eVz14gYk14aE/0L/2RClH2kwVN2p+GMYm7gD0u+s
+UHABaaJaDRK67uxN2HwwtUeVtE0PXkgzpWqXawHyClxAfw1pHGnSK/VTGx9l+zz6
+oHuyLZjSfEMdq172JNlfRy5x7k6/6wK+E2siQQoGve5dYvaQVM1u6dnpC2Qihprk
+aurcZi6emRKJm92z48v7c4IEpm7CLl9bbNAEwvlLSFJl8Dd6LN8=
+=k+BO
 -----END PGP SIGNATURE-----
