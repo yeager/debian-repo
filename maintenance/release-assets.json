@@ -513,11 +513,11 @@
   },
   {
     "repo": "yeager/signal-lantern",
-    "tag": "v0.1.1",
-    "name": "signal-lantern_0.1.1-1_all.deb",
-    "size": 29860,
-    "url": "https://github.com/yeager/signal-lantern/releases/download/v0.1.1/signal-lantern_0.1.1-1_all.deb",
-    "sha256": "815fb3f6dda692affc0ce70087a595e31b76fd7c0c0deea4eff521d404f21b25"
+    "tag": "v0.3.0",
+    "name": "signal-lantern_0.3.0-1_all.deb",
+    "size": 88756,
+    "url": "https://github.com/yeager/signal-lantern/releases/download/v0.3.0/signal-lantern_0.3.0-1_all.deb",
+    "sha256": "4aa1b7d2f20b07f55de777d9e5feb70017e79e6ca8b3ff3ba3e3a97fd0c802f6"
   },
   {
     "repo": "yeager/snap-l10n",
