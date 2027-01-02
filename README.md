@@ -246,7 +246,7 @@ Package mirror links point to the packaged file when no public source repository
 | `samtalsstod` | `0.1.0-1` | `all` | Visual conversation support cards for children with autism | [yeager/samtalsstod](https://github.com/yeager/samtalsstod) |
 | `scummvm-gtk` | `0.2.3` | `all` | GTK4/Adwaita frontend for ScummVM | [yeager/scummvm-gtk](https://github.com/yeager/scummvm-gtk) |
 | `sensorysafe` | `0.1.0-1` | `all` | Map places with high levels of noise, light or crowding | [yeager/SensorySafe](https://github.com/yeager/SensorySafe) |
-| `signal-lantern` | `0.1.1-1` | `all` | GTK 4 system health helper for common Linux desktop problems | [yeager/signal-lantern](https://github.com/yeager/signal-lantern) |
+| `signal-lantern` | `0.3.0-1` | `all` | GTK 4 system health helper for common Linux desktop problems | [yeager/signal-lantern](https://github.com/yeager/signal-lantern) |
 | `signbridge` | `0.1.0-1` | `all` | Camera-based sign recognition and text display | [yeager/SignBridge](https://github.com/yeager/SignBridge) |
 | `simplemail` | `0.1.0-1` | `all` | Email client with pictograms and text-to-speech | [yeager/SimpleMail](https://github.com/yeager/SimpleMail) |
 | `skoldagen` | `1.0.0-1` | `all` | School Day Builder - Visual schedule builder | [yeager/skoldagen](https://github.com/yeager/skoldagen) |

@@ -2339,23 +2339,27 @@ Description: SensorySafe - GTK4 accessibility application
  SensorySafe is a GTK4 application designed for accessibility.
 
 Package: signal-lantern
-Version: 0.1.1-1
+Version: 0.3.0-1
 Architecture: all
 Maintainer: Daniel Nylander <daniel@danielnylander.se>
-Installed-Size: 150
-Depends: gir1.2-adw-1, gir1.2-gtk-4.0, iproute2, iputils-ping, network-manager, python3-gi, python3-gi-cairo
-Filename: pool/main/s/signal-lantern/signal-lantern_0.1.1-1_all.deb
-Size: 29860
-MD5sum: a88eeeb2f96d5499e0cecce2aec8b8d5
-SHA1: c151504d9f6e22a4d0e4cc7693bedb3b8c2f444f
-SHA256: 815fb3f6dda692affc0ce70087a595e31b76fd7c0c0deea4eff521d404f21b25
+Installed-Size: 397
+Depends: gir1.2-adw-1 (>= 1.5), gir1.2-gtk-4.0, iproute2, iputils-ping, librsvg2-common, network-manager, python3-gi, python3-gi-cairo
+Recommends: lm-sensors, udisks2
+Suggests: gnome-shell-extension-appindicator
+Filename: pool/main/s/signal-lantern/signal-lantern_0.3.0-1_all.deb
+Size: 88756
+MD5sum: c2fc112e6388254143898f8411cf3a30
+SHA1: 1cbe986d15c08b96b273890e7335386c229bcc66
+SHA256: 4aa1b7d2f20b07f55de777d9e5feb70017e79e6ca8b3ff3ba3e3a97fd0c802f6
 Section: utils
 Priority: optional
 Homepage: https://github.com/yeager/signal-lantern
 Description: GTK 4 system health helper for common Linux desktop problems
  Signal Lantern is a GTK 4 and libadwaita desktop helper that watches
  common Linux network and system problems, explains them in plain language,
- and suggests practical next steps for the user.
+ and suggests practical next steps for the user. It also shows live and
+ historical graphs of load, temperatures, disks and network traffic, and
+ can run from the system tray.
 
 Package: signbridge
 Version: 0.1.0-1
