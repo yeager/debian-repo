@@ -8,7 +8,7 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: Daniel Nylander's localization and development packages
-Date: Sat, 02 Jan 2027 07:54:27 +0000
+Date: Sat, 02 Jan 2027 15:32:07 +0000
 MD5Sum:
  dba9d664b474556c833e1599235ca00f 112412 main/binary-amd64/Packages
  3d7d1d4e2c8c92402846025a5957aaa7 30488 main/binary-amd64/Packages.gz
@@ -56,17 +56,17 @@ SHA256:
  42b412adf12a3ff259b30424b1d7523005431c3aeec19035b0978faf5237fa8d 17092 main/binary-i386/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAms4rTMACgkQ17Re0nue
-u2PDkBAAn4nhD92JLbqMK2Ycq80QIUGsd4/EG4LvrWblORk2XX2hk++mWgMVtPs8
-iSEvgKil6nbwR+9gzmeTTo6sXOWb7WwollUDh0LMKMO0/yAd9j67HZEFc/h/MlN1
-g/L30tC80SyGHM25W7jaHw9Y7VjsAw4e9FWHupe/rqXvv2RTCcKSuE2QkF13Tt4t
-8mndQwvPVe0hzkp+dNRqIg5HGLklPGLK6vui3yG0b7PZ3K5GQG4AuPkDhV7KxY7Z
-qadvXCkBRh7iQ7lioww8076l+2l42BKDZjSRcy9mbF9iLtOQ1VQ2+9eXI+OJ7zJ0
-98SWIsx2EXEAEjGdG4fTv5TnNjooga990TIDhf+8kpIRwNIlBrcVrAvZ/9aG+oyP
-TYYIz6qEO9Jd4g7/fMjLhMXax4zH1PMgdUWi4zTbAW1LS4iqFw4M3gXvPsk5XGM+
-fDlmFVBDKoPAkPpcA+gY4o+SE5kX0d6IifFpmjPEha42Wlz2ifk1H/Qhf8qIbZdd
-csTdqhZ0EK55NofLEtcoUCrjs+vYX2UESCexlt+6RgLp6ubMNyUEJ3jTbLylMtli
-hMPLAlaexki+rLL2f0DGbPAyg94SGN8ajvF0c7GoEaeYvk8wvj6rlXd6PlyPUyej
-sYs9GZ91yc5ihu1O5dWJUQxg1Wmm74Fkp45eh5+wIX+L3ByCh1g=
-=zV5U
+iQIzBAEBCgAdFiEEx5gladHcxUaKBy2U17Re0nueu2MFAms5GHgACgkQ17Re0nue
+u2MX5BAAwqiQb4CLcmoYMEN6c9Usmq3w5qo56+q4WPRsuz3enV70J7fcRm7iAYUr
+dYb6SSihR8fWijRPzImSikJqZa5VUXW8fQcw1zpESjhW209fmUkzmruuB9e4zeXU
+BgDQPdQaAfI8rVjBnf50j5z9bsyV1MHMFNuEev9r8KNIXPa1pIgdD0poejaijr/H
+ennE9DDtXV8gFDKpTJVDgbruHBXvLzvP7vFSYvKG8F9TlKtrFj/336D0mmkuAI69
+uKL+4tFQ5701BRy+7YjvW1A9y0Lt/d5KKhEz2Hm/lC8wyU1+FCK9idJ5KSu+2xuT
+pW9QT5H7VvgX7UKrYJMrJUUwMhLiUJ0lOlcK9Tf0F5dI+priFqTYoBxdiCpZR37s
+bt9h/XsXGcesbemT91cBcVoKNzDd+bTThZWE8XM++c43DvtVpeKo52S8y1nszSBQ
+7Zr0voIhoaSYRHqwJnbMylqiqGo68eoN19NbuvSmVtPZ+DXKp/Lhx5vZNyYaOOFH
+ZxM7+0a1kAH2gRX2T6lima/RGTfAOpvFN9N3qwjOYN0X9axWTET9TlRrPkARK2yr
+dv/Oo/vzLRJlOTfbDDorcEfBHGgJj3EmGMJ+4j6c9aW6ODoyqrqheqvwWc/C5Url
+4r8433Nxt2oNg94jwi2FY6tGsnwwI7nGZZJIe0J8sTXpzcRdVwE=
+=Utkv
 -----END PGP SIGNATURE-----
